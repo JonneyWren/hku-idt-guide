@@ -14,7 +14,15 @@ const COLORS = ['#00573f', '#31597f', '#6b5b95', '#8a6d3b', '#7a5195', '#9c4f4f'
 
 let showAddModal = false;
 let termFilter = 'all';
-let form = { courseIndex: 0, dayIndex: 0, startTime: '18:30', endTime: '21:30', location: '' };
+let form = { courseIndex: 0, dayIndex: 0, startTime: '18:30', endTime: '21:30', location: '', term: 0 };
+
+// 手动时段的默认学期:跟随当前学期筛选,其次取所选课程的学期
+function termDefault(selection) {
+  if (form.term === 1 || form.term === 2) return form.term;
+  const c = selection[form.courseIndex];
+  if (c && c.semester === '2') return 2;
+  return termFilter === '2' ? 2 : 1;
+}
 
 function render() {
   const container = document.getElementById('page-container');
@@ -122,6 +130,7 @@ function render() {
           <div class="modal-title">添加上课时段</div>
           ${selection.length ? `
             <div class="pk-row"><span class="pk-label">课程</span><select class="pk-select" id="pk-course">${selectionNames.map((n, i) => `<option value="${i}" ${form.courseIndex === i ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
+            <div class="pk-row"><span class="pk-label">学期</span><select class="pk-select" id="pk-term">${[1, 2].map(t => `<option value="${t}" ${termDefault(selection) === t ? 'selected' : ''}>第${t === 1 ? '一' : '二'}学期</option>`).join('')}</select></div>
             <div class="pk-row"><span class="pk-label">星期</span><select class="pk-select" id="pk-day">${WEEKDAYS_ZH.map((d, i) => `<option value="${i}" ${form.dayIndex === i ? 'selected' : ''}>${d}</option>`).join('')}</select></div>
             <div class="pk-row"><span class="pk-label">开始</span><input type="time" class="pk-input" id="pk-start" value="${form.startTime}" min="08:00" max="22:00" /></div>
             <div class="pk-row"><span class="pk-label">结束</span><input type="time" class="pk-input" id="pk-end" value="${form.endTime}" min="08:00" max="22:00" /></div>
@@ -144,6 +153,7 @@ function render() {
   if (addSave) addSave.onclick = () => {
     const courseIdx = Number(document.getElementById('pk-course').value);
     const dayIdx = Number(document.getElementById('pk-day').value);
+    const term = Number(document.getElementById('pk-term').value);
     const startTime = document.getElementById('pk-start').value;
     const endTime = document.getElementById('pk-end').value;
     const location = document.getElementById('pk-loc').value;
@@ -152,12 +162,13 @@ function render() {
     if (endMin <= startMin) { showToast('结束时间需晚于开始时间'); return; }
     if (startMin < DAY_START || endMin > DAY_END) { showToast('时段需在 08:00-22:00 之间'); return; }
     const day = dayIdx + 1;
-    const clash = store.getSlots().some(s => s.day === day && !(s.endMin <= startMin || s.startMin >= endMin));
+    // 冲突判定限定在同学期,不同学期的同一时段互不影响
+    const clash = store.getSlots().some(s => (s.term || term) === term && s.day === day && !(s.endMin <= startMin || s.startMin >= endMin));
     if (clash) { showToast('该时段与已有课程冲突'); return; }
     const course = selection[courseIdx];
-    store.addSlot({ code: course.code, day, startMin, endMin, location: location.trim() });
+    store.addSlot({ code: course.code, day, startMin, endMin, location: location.trim(), term });
     showAddModal = false;
-    form = { courseIndex: courseIdx, dayIndex: dayIdx, startTime, endTime, location: '' };
+    form = { courseIndex: courseIdx, dayIndex: dayIdx, startTime, endTime, location: '', term };
     showToast('已添加');
     render();
   };

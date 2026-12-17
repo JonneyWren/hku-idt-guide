@@ -167,13 +167,13 @@ export function unenrollCourse(code, onDone) {
   onDone && onDone();
 }
 
-// 课程卡片上的时间摘要,如 "S1 周四 19:00-21:50 / S2 周一 19:00-21:50"
-export function timeSummary(code) {
-  const secs = timedSections(code);
+// 课程卡片上的时间摘要:全部学期 "S1 周四 19:00-21:50 / S2 周一 19:00-21:50",指定学期时只列该学期且省略 S 前缀
+export function timeSummary(code, term) {
+  const secs = timedSections(code).filter(s => !term || s.term === Number(term));
   if (!secs.length) return '';
   const seen = [];
   secs.forEach(s => {
-    const t = `S${s.term} ${dayText(s.day)} ${s.start}-${s.end}`;
+    const t = (term ? '' : 'S' + s.term + ' ') + dayText(s.day) + ' ' + s.start + '-' + s.end;
     if (seen.indexOf(t) < 0) seen.push(t);
   });
   return seen.slice(0, 3).join(' / ') + (seen.length > 3 ? ' …' : '');

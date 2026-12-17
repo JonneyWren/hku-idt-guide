@@ -1,5 +1,6 @@
 import { getCourse, semesterText, LIST_META, NO_DESC_TEXT } from '../data/courses.js';
-import { getSections, dayText, datesText } from '../data/timetable.js';
+import { getSections, dayText, datesText, sectionLabels } from '../data/timetable.js';
+import { SEMESTERS } from '../data/calendar.js';
 import { fmtDate } from '../utils/date.js';
 import * as store from '../utils/store.js';
 import { enrollCourse, unenrollCourse } from '../utils/enroll.js';
@@ -30,6 +31,13 @@ function render(code) {
   const hasT1 = sections.some(s => s.term === 1);
   const hasT2 = sections.some(s => s.term === 2);
   const termLabel = hasT1 && hasT2 ? '两学期' : hasT2 ? '第二学期' : '第一学期';
+  // 按学期分组展示,避免两学期的班次与时间混在同一列表里
+  const secGroups = [1, 2].map(t => ({
+    term: t,
+    sem: SEMESTERS[t - 1],
+    labels: sectionLabels(course.code, t),
+    rows: sections.filter(s => s.term === t)
+  })).filter(g => g.rows.length);
 
   // Update nav title
   document.querySelector('.nav-title').textContent = course.code;
@@ -58,10 +66,14 @@ function render(code) {
       .form-textarea{width:100%;border:1px solid #e8eaee;border-radius:8px;padding:10px 12px;font-size:13px;min-height:80px;resize:vertical;outline:none;margin-bottom:12px}
       .sec-item{padding:10px 0;border-bottom:1px solid #f0f1f4}
       .sec-item:last-of-type{border-bottom:none}
+      .term-head{display:flex;align-items:center;gap:6px;padding:10px 0 2px;border-bottom:1px solid #e8eaee}
+      .term-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+      .term-dot.t1{background:#00573f}
+      .term-dot.t2{background:#1a56b8}
+      .term-name{font-size:13px;font-weight:600;color:#14312a}
+      .term-range{font-size:10px;color:#8a8f99}
+      .term-tbc{font-size:10px;color:#b8741a;background:#fdf6e9;border-radius:4px;padding:2px 6px}
       .sec-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
-      .sec-term{flex-shrink:0;font-size:10px;font-weight:600;border-radius:4px;padding:2px 6px}
-      .sec-term.t1{background:#e8f3ef;color:#00573f}
-      .sec-term.t2{background:#e9effa;color:#1a56b8}
       .sec-name{flex-shrink:0;font-size:10px;font-weight:600;border-radius:4px;padding:2px 6px;background:#f2eef8;color:#5b4b86}
       .sec-time{font-size:12px;font-weight:600;color:#14312a}
       .sec-line{font-size:11px;color:#6b7280;line-height:1.6;margin-top:4px;word-break:break-word}
@@ -80,7 +92,9 @@ function render(code) {
       <div class="hero-chips">
         <span class="hero-chip">${course.list === 'training' ? '非学分必修活动' : course.credits + ' 学分'}</span>
         <span class="hero-chip">${semText}</span>
-        ${course.sections && course.sections.length ? `<span class="hero-chip">班次 ${course.sections.join('/')}</span>` : ''}
+        ${secGroups.length > 1
+          ? secGroups.map(g => (g.labels.length ? `<span class="hero-chip">S${g.term} 班次 ${g.labels.join('/')}</span>` : '')).join('')
+          : (course.sections && course.sections.length ? `<span class="hero-chip">班次 ${course.sections.join('/')}</span>` : '')}
         ${course.cef ? '<span class="hero-chip">CEF 可报销</span>' : ''}
         ${sum.count > 0 ? `<span class="hero-chip">★ ${sum.avg}(${sum.count})</span>` : ''}
       </div>
@@ -90,17 +104,23 @@ function render(code) {
     ${sections.length ? `
     <div class="section-title">${course.list === 'training' ? '2026-27 第一学期活动安排(学院公布)' : `2026-27 ${termLabel}开课安排(官方课表)`}</div>
     <div class="card">
-      ${sections.map(s => `
+      ${secGroups.map(g => `
+        <div class="term-head">
+          <span class="term-dot ${g.term === 1 ? 't1' : 't2'}"></span>
+          <span class="term-name">${g.term === 1 ? '第一学期' : '第二学期'}</span>
+          <span class="term-range">${g.sem.start} 至 ${g.sem.end}</span>
+          ${g.term === 2 ? '<span class="term-tbc">课表时间待定</span>' : ''}
+        </div>
+        ${g.rows.map(s => `
         <div class="sec-item">
           <div class="sec-head">
-            <span class="sec-term ${s.term === 1 ? 't1' : 't2'}">Sem ${s.term}</span>
             ${s.section ? `<span class="sec-name">班次 ${s.section}</span>` : ''}
             <span class="sec-time">${s.day ? `${dayText(s.day)} ${s.start}-${s.end}` : '时间待定'}</span>
           </div>
           ${s.venue ? `<div class="sec-line">📍 ${s.venue}</div>` : ''}
           ${s.instructor ? `<div class="sec-line">👤 ${s.instructor}</div>` : ''}
           ${datesText(s) ? `<div class="sec-date">🗓 指定日期:${datesText(s)}</div>` : ''}
-        </div>
+        </div>`).join('')}
       `).join('')}
       ${course.note ? `<div class="note-box">${course.note}</div>` : ''}
       <div style="margin-top:8px;font-size:10px;color:#8a8f99">${course.list === 'training' ? '数据取自学院公布的必修培训活动安排,场次日期与地点以学院最新通知为准' : `数据取自官方课表:第一学期为《MSc(Eng) Class Timetable 2026-27 Sem 1》(2026-08-28 版)${hasT2 ? ';第二学期课表时间待定,暂以 2026-09-02 版全校课表为准,正式课表公布后更新' : ''}。教师信息仅供参考且可能调整,以选课系统与开课院系公布为准`}</div>

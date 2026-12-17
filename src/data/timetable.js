@@ -690,6 +690,16 @@ export function dayText(day) {
   return DAY_ZH[day] || '';
 }
 
+// 指定学期课表标注的班次字母(去重,按出现顺序;并班 A/B 拆开)。term 省略时为全部学期
+export function sectionLabels(code, term) {
+  const out = [];
+  getSections(code).forEach(s => {
+    if (term && s.term !== Number(term)) return;
+    (s.section || '').split('/').forEach(x => { if (x && out.indexOf(x) < 0) out.push(x); });
+  });
+  return out;
+}
+
 
 const MONTH_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 

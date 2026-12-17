@@ -1,5 +1,5 @@
 import { COURSES, DEGREE_RULES, LIST_META, semesterText, isElective } from '../data/courses.js';
-import { TIMETABLE } from '../data/timetable.js';
+import { TIMETABLE, sectionLabels } from '../data/timetable.js';
 import * as store from '../utils/store.js';
 import { enrollCourse, unenrollCourse, timeSummary } from '../utils/enroll.js';
 import { navigate } from '../router.js';
@@ -12,17 +12,20 @@ let creditFilter = null;
 let dayFilter = 'all';
 
 const TAG_CLASS = { A: '', B: 'tag-gray', XC: 'tag-xc', XD: 'tag-xd', capstone: 'tag-warn', training: 'tag-training' };
-const countOf = (k) => COURSES.filter((c) => c.list === k).length;
+// 分类计数跟随学期筛选,避免「第一学期」视图里出现只开第二学期的课程数
+const inSem = (c, term) => !term || c.semester === '1&2' || c.semester === 'full' || c.semester === term;
+const countOf = (k, term) => COURSES.filter((c) => c.list === k && inSem(c, term)).length;
 
 const DAYS = [
   { key: 'MON', label: 'Mon.' }, { key: 'TUE', label: 'Tue.' }, { key: 'WED', label: 'Wed.' },
   { key: 'THU', label: 'Thu.' }, { key: 'FRI', label: 'Fri.' }, { key: 'SAT', label: 'Sat.' }, { key: 'SUN', label: 'Sun.' }
 ];
-// 各星期有排课的课程代码集合(星期搜索用)
-const DAY_CODES = DAYS.reduce((m, d) => {
-  m[d.key] = COURSES.filter(cc => (TIMETABLE[cc.code] || []).some(s => s.day === d.key)).map(cc => cc.code);
+// 各星期有排课的课程代码集合(星期搜索用),按学期分开,避免第一学期视图命中只在第二学期上课的课程
+const dayCodesOf = (term) => DAYS.reduce((m, d) => {
+  m[d.key] = COURSES.filter(cc => (TIMETABLE[cc.code] || []).some(s => s.day === d.key && (!term || s.term === Number(term)))).map(cc => cc.code);
   return m;
 }, {});
+const DAY_CODES = { all: dayCodesOf(null), 1: dayCodesOf(1), 2: dayCodesOf(2) };
 
 const CREDIT_META = {
   'A': 'List A',
@@ -40,33 +43,40 @@ function matchCredit(c) {
   return true;
 }
 
-function toView(c, selection, ratings) {
+function toView(c, selection, ratings, term) {
   const rs = ratings[c.code] || [];
   const avg = rs.length ? Math.round((rs.reduce((s, r) => s + (r.rating || 0), 0) / rs.length) * 10) / 10 : 0;
-  return { ...c, semText: semesterText(c.semester), timeText: timeSummary(c.code), ratingAvg: avg, ratingCount: rs.length, selected: selection.indexOf(c.code) >= 0 };
+  const labels = term ? sectionLabels(c.code, term) : [];
+  return {
+    ...c, semText: semesterText(c.semester),
+    timeText: timeSummary(c.code, term),
+    secText: labels.length ? labels.join('/') : (term ? '' : (c.sections || []).join('/')),
+    ratingAvg: avg, ratingCount: rs.length, selected: selection.indexOf(c.code) >= 0
+  };
 }
 
 function filteredCourses() {
   const selection = store.getSelection();
   const ratings = store.getAllReviews();
+  const term = semFilter === 'all' ? null : semFilter;
   if (creditFilter) {
     return selection
       .map(code => COURSES.find(x => x.code === code))
       .filter(c => c && matchCredit(c))
-      .map(c => toView(c, selection, ratings));
+      .map(c => toView(c, selection, ratings, term));
   }
   const kw = keyword.trim().toLowerCase();
   const base = COURSES.filter(c => {
     if (listFilter !== 'all' && c.list !== listFilter) return false;
-    if (semFilter !== 'all' && c.semester !== '1&2' && c.semester !== 'full' && c.semester !== semFilter) return false;
-    if (dayFilter !== 'all' && DAY_CODES[dayFilter].indexOf(c.code) < 0) return false;
+    if (term && c.semester !== '1&2' && c.semester !== 'full' && c.semester !== term) return false;
+    if (dayFilter !== 'all' && DAY_CODES[term || 'all'][dayFilter].indexOf(c.code) < 0) return false;
     return true;
   });
-  if (!kw) return base.map(c => toView(c, selection, ratings));
+  if (!kw) return base.map(c => toView(c, selection, ratings, term));
   // 课程代码前缀优先：搜 COMP 只出 COMP 系列；无前缀命中时回退全文（代码/中英文名）检索
   const codeHits = base.filter(c => c.code.toLowerCase().startsWith(kw));
   const hits = codeHits.length ? codeHits : base.filter(c => (c.code + c.title + c.titleZh).toLowerCase().indexOf(kw) >= 0);
-  return hits.map(c => toView(c, selection, ratings));
+  return hits.map(c => toView(c, selection, ratings, term));
 }
 
 function courseCard(c) {
@@ -80,7 +90,7 @@ function courseCard(c) {
         </div>
         <div class="course-title">${c.titleZh}</div>
         <div class="course-en">${c.title}</div>
-        <div class="course-meta">${c.list === 'training' ? '非学分必修活动' : c.credits + ' 学分'} · ${c.semText}${c.sections && c.sections.length ? ' · 班次 ' + c.sections.join('/') : ''}${c.cef ? ' · <span style="color:#b8741a">CEF 可报销</span>' : ''}</div>
+        <div class="course-meta">${c.list === 'training' ? '非学分必修活动' : c.credits + ' 学分'} · ${c.semText}${c.secText ? ' · 班次 ' + c.secText : ''}${c.cef ? ' · <span style="color:#b8741a">CEF 可报销</span>' : ''}</div>
         <div class="course-time">${c.timeText ? '🕒 ' + c.timeText : c.semester === '1' ? '🕒 官方课表未列出排课' : '🕒 排课时间待定'}</div>
         <div class="course-foot">
           <div>${c.ratingCount > 0 ? `<span class="star star-on">★</span> <span style="font-size:13px;font-weight:600;color:#f5a623;margin:0 4px">${c.ratingAvg}</span><span style="font-size:11px;color:#8a8f99">(${c.ratingCount} 条评价)</span>` : '<span style="font-size:11px;color:#8a8f99">暂无评价,去抢沙发</span>'}</div>
@@ -137,14 +147,15 @@ function render() {
     if (isElective(c.list)) elective += c.credits;
   });
 
+  const semFilterTerm = semFilter === 'all' ? null : semFilter;
   const listTabs = [
-    { key: 'all', label: `全部 ${COURSES.length}` },
-    { key: 'A', label: `List A 核心 ${countOf('A')}` },
-    { key: 'B', label: `List B 选修 ${countOf('B')}` },
-    { key: 'XC', label: `List C ${countOf('XC')}` },
-    { key: 'XD', label: `List D ${countOf('XD')}` },
-    { key: 'capstone', label: `毕业论文 ${countOf('capstone')}` },
-    { key: 'training', label: `必修培训 ${countOf('training')}` }
+    { key: 'all', label: `全部 ${COURSES.filter(c => inSem(c, semFilterTerm)).length}` },
+    { key: 'A', label: `List A 核心 ${countOf('A', semFilterTerm)}` },
+    { key: 'B', label: `List B 选修 ${countOf('B', semFilterTerm)}` },
+    { key: 'XC', label: `List C ${countOf('XC', semFilterTerm)}` },
+    { key: 'XD', label: `List D ${countOf('XD', semFilterTerm)}` },
+    { key: 'capstone', label: `毕业论文 ${countOf('capstone', semFilterTerm)}` },
+    { key: 'training', label: `必修培训 ${countOf('training', semFilterTerm)}` }
   ];
   const semTabs = [{ key: 'all', label: '全部学期' }, { key: '1', label: '第一学期' }, { key: '2', label: '第二学期' }];
   const rules = DEGREE_RULES;
@@ -181,7 +192,7 @@ function render() {
     <div class="filter-row">
       <select class="fsel ${listFilter !== 'all' ? 'on' : ''}" data-list>${listTabs.map(t => `<option value="${t.key}" ${listFilter === t.key ? 'selected' : ''}>${t.label}</option>`).join('')}</select>
       <select class="fsel ${semFilter !== 'all' ? 'on' : ''}" data-sem>${semTabs.map(t => `<option value="${t.key}" ${semFilter === t.key ? 'selected' : ''}>${t.label}</option>`).join('')}</select>
-      <select class="fsel ${dayFilter !== 'all' ? 'on' : ''}" data-day><option value="all" ${dayFilter === 'all' ? 'selected' : ''}>全部星期</option>${DAYS.map(d => `<option value="${d.key}" ${dayFilter === d.key ? 'selected' : ''}>${d.label} ${DAY_CODES[d.key].length}</option>`).join('')}</select>
+      <select class="fsel ${dayFilter !== 'all' ? 'on' : ''}" data-day><option value="all" ${dayFilter === 'all' ? 'selected' : ''}>全部星期</option>${DAYS.map(d => `<option value="${d.key}" ${dayFilter === d.key ? 'selected' : ''}>${d.label} ${DAY_CODES[semFilter][d.key].length}</option>`).join('')}</select>
     </div>
     <div id="course-list"></div>
     ${selection.length ? `

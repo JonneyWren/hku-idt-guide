@@ -16,9 +16,12 @@ export default function homePage() {
   const weekInfo = getSemesterWeek(t);
   const rules = DEGREE_RULES;
 
-  const sem1 = COURSES.filter(c => (c.semester === '1' || c.semester === '1&2') && c.list !== 'training');
-  const sem2 = COURSES.filter(c => (c.semester === '2' || c.semester === '1&2') && c.list !== 'training');
+  // 全年课程两学期均计,与「课程」页学期筛选的口径保持一致
+  const inTerm = (c, t) => c.semester === t || c.semester === '1&2' || c.semester === 'full';
+  const sem1 = COURSES.filter(c => inTerm(c, '1') && c.list !== 'training');
+  const sem2 = COURSES.filter(c => inTerm(c, '2') && c.list !== 'training');
   const both = COURSES.filter(c => c.semester === '1&2');
+  const fullCount = COURSES.filter(c => c.semester === 'full').length;
   const trainingCount = COURSES.filter(c => c.list === 'training').length;
   const cnt = (list) => sem1.filter(c => c.list === list).length;
   const cnt2 = (list) => sem2.filter(c => c.list === list).length;
@@ -83,9 +86,9 @@ export default function homePage() {
       </div>
       <div class="fold-body ${foldState.data ? 'open' : ''}">
       <div style="font-size:12px;color:#5b5f66;line-height:1.8">
-        · 课程库覆盖官方两学期在线选课清单:第一学期 ${sem1.length} 门、第二学期 ${sem2.length} 门,其中 ${both.length} 门两学期均开<br>
-        · 第一学期清单分五类:List A 学科核心课 ${cnt('A')} 门、List B 学科选修课 ${cnt('B')} 门、List C ${cnt('XC')} 门、List D ${cnt('XD')} 门、毕业论文 ${cnt('capstone')} 门<br>
-        · 第二学期清单分四类:List A ${cnt2('A')} 门、List B ${cnt2('B')} 门、List C ${cnt2('XC')} 门、List D ${cnt2('XD')} 门(Dissertation 部分本轮清单为空)<br>
+        · 课程库覆盖官方两学期在线选课清单,并收录 CDS 学院课表单独公布的计算机系课程:第一学期 ${sem1.length} 门、第二学期 ${sem2.length} 门,其中 ${both.length} 门两学期均开、${fullCount} 门全年进行(计入学年两个学期)<br>
+        · 第一学期分五类:List A 学科核心课 ${cnt('A')} 门、List B 学科选修课 ${cnt('B')} 门、List C ${cnt('XC')} 门、List D ${cnt('XD')} 门、毕业论文 ${cnt('capstone')} 门<br>
+        · 第二学期分四类:List A ${cnt2('A')} 门、List B ${cnt2('B')} 门、List C ${cnt2('XC')} 门、List D ${cnt2('XD')} 门,另含毕业论文 ${cnt2('capstone')} 门<br>
         · 排课时间:第一学期取自工学院与 CDS 学院 2026-08-28 版课表;第二学期课表时间待定,暂以 2026-09-02 版全校课表为准,正式课表公布后更新<br>
         · 另收录非学分必修培训活动 ${trainingCount} 条(英语工作坊、实验室安全培训讲座与考试),按学院公布的具体日期开展,不计入 72 学分<br>
         · 总学分要求统一为 72 学分(课程 48 + 毕业论文 24)
