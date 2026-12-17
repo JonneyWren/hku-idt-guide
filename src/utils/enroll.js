@@ -27,11 +27,14 @@ function toSlot(code, sec) {
   };
 }
 
-function secText(s) {
-  const sec = s.section ? ` · 班次 ${s.section}` : '';
-  const dnt = datesText(s);
-  const dn = dnt ? ` · 指定日期 ${dnt}` : '';
-  return `Sem ${s.term}${sec} · ${dayText(s.day)} ${s.start}-${s.end}${s.venue ? ' · ' + s.venue : ''}${s.instructor ? ' · ' + s.instructor : ''}${dn}`;
+// 班次文本:一个班次可能对应多条上课时段(密集课程的周一至周五、讲座与实验分场等)
+function groupText(g) {
+  const sec = g.section ? ` · 班次 ${g.section}` : '';
+  return `Sem ${g.term}${sec}` + g.secs.map(s => {
+    const dnt = datesText(s);
+    const dn = dnt ? ` · 指定日期 ${dnt}` : '';
+    return `<br>&nbsp;&nbsp;· ${dayText(s.day)} ${s.start}-${s.end}${s.venue ? ' · ' + s.venue : ''}${s.instructor ? ' · ' + s.instructor : ''}${dn}`;
+  }).join('');
 }
 
 // 与已有课表时段的冲突:同一天时间重叠,且学期兼容(手动添加的时段无 term,视为两学期都占用)
@@ -43,22 +46,24 @@ function findClashes(newSlot) {
   );
 }
 
-function doAdd(code, slot) {
+function doAdd(code, slots) {
   store.addCourse(code);
-  if (slot) store.addSlot(slot);
-  showToast(slot ? '已选课,时间已同步到课表' : '已加入选课');
+  (slots || []).forEach(s => store.addSlot(s));
+  showToast(slots && slots.length ? '已选课,时间已同步到课表' : '已加入选课');
 }
 
-// 冲突检查 → 确认取代 → 写入
-function commitEnroll(code, slot, onDone) {
-  if (!slot) { doAdd(code, null); onDone && onDone(); return; }
-  const clashes = findClashes(slot);
-  if (!clashes.length) { doAdd(code, slot); onDone && onDone(); return; }
+// 冲突检查 → 确认取代 → 写入;slots 为所选班次在各学期的全部上课时段
+function commitEnroll(code, slots, onDone) {
+  if (!slots || !slots.length) { doAdd(code, []); onDone && onDone(); return; }
+  const isDated = (s) => !!(s.dates && s.dates.length);
+  const clashes = [];
+  slots.forEach(s => findClashes(s).forEach(c => { if (clashes.indexOf(c) < 0) clashes.push(c); }));
+  if (!clashes.length) { doAdd(code, slots); onDone && onDone(); return; }
 
-  const datedNew = !!(slot.dates && slot.dates.length);
+  const datedNew = slots.every(isDated);
   // 指定日期场次(必修培训等)只在当日占用,永不参与取代;新课自身为指定日期场次时也不移除任何既有安排
-  const replaceable = datedNew ? [] : clashes.filter(s => !(s.dates && s.dates.length));
-  const coexist = datedNew ? clashes : clashes.filter(s => s.dates && s.dates.length);
+  const replaceable = datedNew ? [] : clashes.filter(s => !isDated(s));
+  const coexist = clashes.filter(s => replaceable.indexOf(s) < 0);
 
   const codesOf = (list) => { const a = []; list.forEach(s => { if (a.indexOf(s.code) < 0) a.push(s.code); }); return a; };
   const nameOf = (c) => { const cc = getCourse(c); return cc ? `${c} ${cc.titleZh}` : c; };
@@ -68,13 +73,16 @@ function commitEnroll(code, slot, onDone) {
   };
 
   // 仅与指定日期活动重叠:两者并存,不移除任何课程
+  const datedTip = datedNew
+    ? `仅在指定日期上课(${slots.map(s => datesText(s)).filter(Boolean).join('、')})`
+    : '为每周上课课程';
   if (!replaceable.length) {
     showModal({
       title: '该时段已有安排',
-      content: `<b>${code}</b> ${datedNew ? `仅在指定日期上课(${datesText(slot)})` : '为每周上课课程'},与以下安排的时段重叠:<div style="margin:8px 0">${coexist.map(lineOf).join('')}</div>涉及:<b>${codesOf(coexist).map(nameOf).join('、')}</b><br/>两者可并存,不会互相移除;周课表上并排显示,请留意当日实际安排。`,
+      content: `<b>${code}</b> ${datedTip},与以下安排的时段重叠:<div style="margin:8px 0">${coexist.map(lineOf).join('')}</div>涉及:<b>${codesOf(coexist).map(nameOf).join('、')}</b><br/>两者可并存,不会互相移除;周课表上并排显示,请留意当日实际安排。`,
       confirmText: '仍要加入',
       cancelText: '取消',
-      onConfirm: () => { doAdd(code, slot); onDone && onDone(); },
+      onConfirm: () => { doAdd(code, slots); onDone && onDone(); },
       onCancel: () => { showToast('已取消,课表未变动'); onDone && onDone(); }
     });
     return;
@@ -95,7 +103,7 @@ function commitEnroll(code, slot, onDone) {
         if (c !== code) store.removeCourse(c);
         store.removeSlotsByCode(c);
       });
-      doAdd(code, slot);
+      doAdd(code, slots);
       onDone && onDone();
     },
     onCancel: () => { showToast('已取消,课表未变动'); onDone && onDone(); }
@@ -105,7 +113,7 @@ function commitEnroll(code, slot, onDone) {
 const WEEK_ZH_NUM = ['', '周一', '周二', '周三', '周四', '周五', '周六', '周日'];
 function dayTextNum(day) { return WEEK_ZH_NUM[day] || ''; }
 
-// 选课入口:0 个班次直接加入;1 个班次直接同步;多个班次弹窗选班
+// 选课入口:按 (学期, 班次) 归组;同学期班次互斥,不同学期可并存
 export function enrollCourse(code, onDone) {
   const secs = timedSections(code);
   if (!secs.length) {
@@ -114,27 +122,40 @@ export function enrollCourse(code, onDone) {
     onDone && onDone();
     return;
   }
-  if (secs.length === 1) {
-    commitEnroll(code, toSlot(code, secs[0]), onDone);
+  const groups = [];
+  secs.forEach(s => {
+    const g = groups.find(x => x.term === s.term && (x.section || '') === (s.section || ''));
+    if (g) g.secs.push(s);
+    else groups.push({ term: s.term, section: s.section || '', secs: [s] });
+  });
+  const slotsOf = (g) => g.secs.map(s => toSlot(code, s));
+  if (groups.length === 1) {
+    commitEnroll(code, slotsOf(groups[0]), onDone);
     return;
   }
-  // 多班次:radio 选择
-  let chosen = 0;
-  const radios = secs.map((s, i) =>
-    `<label style="display:flex;align-items:flex-start;gap:8px;padding:7px 0;border-bottom:1px solid #f0f1f4;cursor:pointer">
-      <input type="radio" name="enroll-sec" value="${i}" ${i === 0 ? 'checked' : ''} style="margin-top:2px" />
-      <span style="font-size:12px;color:#14312a;line-height:1.5">${secText(s)}</span>
-    </label>`
-  ).join('');
+  // 多班次:每学期一组 radio,确认时把各学期所选班次的时间一并写入课表
+  const terms = [];
+  groups.forEach(g => { if (terms.indexOf(g.term) < 0) terms.push(g.term); });
+  const pick = {};
+  terms.forEach(tm => { pick[tm] = groups.findIndex(g => g.term === tm); });
+  const body = terms.map(tm => {
+    const list = groups.map((g, i) => ({ g, i })).filter(x => x.g.term === tm);
+    return `<div style="font-size:11px;color:#8a8f99;margin:8px 0 2px">第 ${tm} 学期</div>` + list.map(x =>
+      `<label style="display:flex;align-items:flex-start;gap:8px;padding:7px 0;border-bottom:1px solid #f0f1f4;cursor:pointer">
+        <input type="radio" name="enroll-sec-${tm}" value="${x.i}" ${pick[tm] === x.i ? 'checked' : ''} style="margin-top:2px" />
+        <span style="font-size:12px;color:#14312a;line-height:1.5">${groupText(x.g)}</span>
+      </label>`
+    ).join('');
+  }).join('');
   showModal({
     title: `选择 ${code} 的班次`,
-    content: `<div style="max-height:260px;overflow-y:auto">${radios}</div>`,
+    content: `<div style="max-height:260px;overflow-y:auto">${body}</div>`,
     confirmText: '确定选课',
     cancelText: '取消',
-    onConfirm: () => commitEnroll(code, toSlot(code, secs[chosen]), onDone)
+    onConfirm: () => commitEnroll(code, terms.reduce((a, tm) => a.concat(slotsOf(groups[pick[tm]])), []), onDone)
   });
-  document.querySelectorAll('input[name="enroll-sec"]').forEach(el => {
-    el.onchange = () => { chosen = Number(el.value); };
+  document.querySelectorAll('input[name^="enroll-sec-"]').forEach(el => {
+    el.onchange = () => { pick[el.name.replace('enroll-sec-', '')] = Number(el.value); };
   });
 }
 

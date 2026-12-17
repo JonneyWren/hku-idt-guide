@@ -1,0 +1,472 @@
+===== PAGE 1 =====
+Enrol Course Code Semester Subclass Credit Course Title
+ 
+Dissertation (Diss)
+ 
+List-A Discipline Core Course (DscpA)
+ IDAT7211 2 A 6 Innovation and R & D principle    
+ 
+Online enrolment for this course is now closed.
+ 
+ IDAT7212 2 A 6 Mechatronic systems engineering    
+ 
+Online enrolment for this course is now closed.
+ 
+ IDAT7213 2 A 6 UAV design, navigation and control    
+ 
+Online enrolment for this course is now closed.
+ 
+ IDAT7213 2 B 6 UAV design, navigation and control    
+ 
+Online enrolment for this course is now closed.
+ 
+ IDAT7214 2 A 6 Advanced technologies and materials for product development    
+ 
+Online enrolment for this course is now closed.
+ 
+ IDAT7221 2 A 6 Data analytics and artificial intelligence for design engineering and business    
+ 
+Online enrolment for this course is now closed.
+ 
+ IDAT7225 2 A 6 Fundamentals of AI for object detection and classification    
+ 
+Online enrolment for this course is now closed.
+ 
+
+===== PAGE 2 =====
+ 
+List-B Discipline Elective Course (DscpB)
+ CIVL7006 2 A 6 Optimization techniques for transportation applications    
+ 
+Online enrolment for this course is now closed.
+ 
+ COMP7503 2 B 6 Multimedia technologies   
+[Topic: Multimedia technologies] 
+ 
+Online enrolment for this course is now closed.
+ 
+ COMP7901 2 A 6 Legal protection of digital property   
+[Topic: Legal protection of digital propert y] 
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7034 2 C 6 Operational research    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7128 2 A 6 Human factors engineering    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7139 2 B 6 Cyber-physical systems    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC6098 2 C 6 Electronic and mobile commerce   
+[Topic: Electronic and mobile commerce] 
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC6603 2 C 6 Success in industrial entrepreneurship   
+[Topic: Success in industrial entrepreneurship] 
+ 
+Online enrolment for this course is now closed.
+ 
+ IDAT7218 2 A 6 Advanced topics in innovative design and technology B    
+ 
+Online enrolment for this course is now closed.
+ 
+ IDAT7220 2 A 6 STEM education    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH6010 2 A 6 Service behaviour of materials    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH6034 2 A 6 Computer-aided product development (CAPD)    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH6046 2 A 6 Microsystems for energy, biomedical and consumer electronics applications    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH7010 2 A 6 Contemporary robotics    
+ 
+Online enrolment for this course is now closed.
+ 
+===== PAGE 3 =====
+ TDLL6332 2 A 6 Digital resources for learning    
+ 
+Online enrolment for this course is now closed.
+ 
+ TDLL6333 2 A 6 Mobile and ubiquitous technology in education    
+ 
+Online enrolment for this course is now closed.
+ 
+ URBA6002 2 A 6 Urban big data analytics    
+ 
+Online enrolment for this course is now closed.
+ 
+ URBA6009 2 B 6 Artificial intelligence for future cities    
+ 
+Online enrolment for this course is now closed.
+ 
+ 
+Cross Curriculum Elective Course (ElectXC)
+ LATX7515 2 A 6 Aeronautical materials and manufacturing    
+ 
+Online enrolment for this course is now closed.
+ 
+ LATX7519 2 A 6 Law and governance of the low- altitude economy    
+ 
+Online enrolment for this course is now closed.
+ 
+ LATX7524 2 A 6 Aviation power system    
+ 
+Online enrolment for this course is now closed.
+ 
+ LATX7526 2 A 6 Aerial vehicle design by simulation and AI    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH7011 2 A 6 Applied thermodynamics and power plant technology    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH7014 2 A 6 Railway engineering - metro and high-speed rail    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH7015 2 A 6 Rail accident investigation and derailment    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH7017 2 A 6 Robotic Control    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH7023 2 A 6 Battery technology    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH7027 2 A 6 Material characterization fundamentals    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH7028 2 A 6 Sustainable combustion and energy systems    
+ 
+Online enrolment for this course is now closed.
+ 
+===== PAGE 4 =====
+ MECH7029 2 A 6 Aeroacoustics and noise control with machine learning    
+ 
+Online enrolment for this course is now closed.
+ 
+ MECH7030 2 A 6 Intelligent computation for aerodynamics and structural mechanics    
+ 
+Online enrolment for this course is now closed.
+ 
+ MEST7413 2 A 6 Semiconductor devices    
+ 
+Online enrolment for this course is now closed.
+ 
+ MEST7414 2 A 6 Advanced micro/nanofabrication    
+ 
+Online enrolment for this course is now closed.
+ 
+ MEST7416 2 A 6 Advanced topics in microelectronics technologies A    
+ 
+Online enrolment for this course is now closed.
+ 
+ MEST7422 2 A 6 Semiconductor sensors and detectors    
+ 
+Online enrolment for this course is now closed.
+ 
+ 
+Cross Department Elective Course (ElectXD)
+ CIVL6003 2 A 6 Advanced reinforced concrete structure design    
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL6027 2 A 6 Foundation engineering    
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL6063 2 A 6 Special topic in structural engineering A   
+[Topic: Applied deep learning for engineers] 
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL6064 2 A 6 Special topic in structural engineering B   
+[Topic: Composite structures and technologies] 
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL6079 2 A 6 Slope engineering    
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL6080 2 A 6 Fire engineering design of structures    
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL6081 2 A 6 Recent advances in water and environmental engineering   
+[Topic: Coastal dynamics and engineering design] 
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL7015 2 A 6 Durability design of concrete structures    
+ 
+Online enrolment for this course is now closed.
+ 
+===== PAGE 5 =====
+ CIVL7018 2 A 6 Data science for civil engineering    
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL7020 2 A 6 Advanced prestressed concrete    
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL7022 2 A 6 Carbon neutral engineering    
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL7025 2 A 6 IoT solutions for infrastructure diagnosis and prognosis    
+ 
+Online enrolment for this course is now closed.
+ 
+ CIVL7028 2 A 6 NEC contract management II    
+ 
+Online enrolment for this course is now closed.
+ 
+ COMP7308 2 A 6 Introduction to unmanned systems   
+[Topic: Introduction to unmanned systems] 
+ 
+Online enrolment for this course is now closed.
+ 
+ COMP7507 2 B 6 Visualization and visual analytics   
+[Topic: Visualization and Visual Analytics] 
+ 
+Online enrolment for this course is now closed.
+ 
+ COMP7903 2 A 6 Digital investigation and forensics   
+[Topic: Digital in vestigation and forensics] 
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7015 2 C 6 Engineering economics and finance    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7020 2 C 6 Supply chain management    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7119 2 B 6 Digital enterprises and e-commerce    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7140 2 C 6 Machine learning and applications    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7141 2 B 6 Advanced digital twin and applications    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7142 2 B 6 Advanced computational methods    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7143 2 B 6 The internet of things    
+ 
+===== PAGE 6 =====
+Online enrolment for this course is now closed.
+ 
+ DASE7154 2 A 6 Intelligent technologies for systems engineering A  #  
+ 
+# Semester 2 intensive course
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7155 2 A 6 Intelligent technologies for systems engineering B  #  
+ 
+# Semester 2 intensive course
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7158 2 A 6 Human-computer interaction    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7212 2 A 6 Physical internet  #  
+ 
+# Semester 2 intensive course
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7222 2 A 6 Decision analytics in global logistics    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7251 2 A 6 Fundamentals of law for logistics    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7337 2 A 6 Operational risk management    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7341 2 B 6 Technology innovation and entrepreneurship    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7501 2 C 6 Robot modelling, planning and control    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7502 2 C 6 Robot sensing and intelligence    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7503 2 C 6 Robotic systems integration    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7504 2 A 6 Human-robot collaboration    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7505 2 A 6 Intelligent unmanned systems    
+ 
+Online enrolment for this course is now closed.
+ 
+ DASE7902 2 B 6 Project management    
+ 
+===== PAGE 7 =====
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7082 2 C 6 Artificial intelligence in finance   
+[Topic: Artificial intelligence in finance] 
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7083 2 A 6 Distributed systems    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7085 2 A 6 Advanced satellite engineering and new space economy    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7088 2 A 6 Artificial intelligence computing by edge processor    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7089 2 A 6 Human-computer interaction for AI/ML applications    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7405 2 A 6 Advanced signaling systems for railway    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7408 2 A 6 Power, control and signalling facilities for high-speed trains    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7456 2 A 6 Advanced power system operation    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7466 2 A 6 Advanced topics in power system engineering    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7466 2 B 6 Advanced topics in power system engineering    
+ 
+Online enrolment for this course is now closed.
+ 
+ ELEC7470 2 A 6 Advanced optimization and control strategies in modern power systems    
+ 
+Online enrolment for this course is now closed.
+ 
+ EMEE6002 2 C 6 Sustainability and climate change    
+ 
+Online enrolment for this course is now closed.
+ 
+ EMEE6004 2 A 6 Energy conservation and management    
+ 
+Online enrolment for this course is now closed.
+ 
+ EMEE6006 2 A 6 Renewable energy technology II: Advanced    
+ 
+Online enrolment for this course is now closed.
+ 
+ EMEE6010 2 A 6 Electricity quality and energy efficiency    
+ 
+===== PAGE 8 =====
+Online enrolment for this course is now closed.
+ 
+ EMEE7014 2 A 6 Building information modelling for E&M engineers    
+ 
+Online enrolment for this course is now closed.
+ 
+ ICES7002 2 A 6 Mixed-signal integrated circuit    
+ 
+Online enrolment for this course is now closed.
+ 
+ ICES7003 2 A 6 Computer system architecture    
+ 
+Online enrolment for this course is now closed.
+ 
+ ICES7004 2 A 6 Power management integrated circuit    
+ 
+Online enrolment for this course is now closed.
+ 
+ ICES7004 2 B 6 Power management integrated circuit    
+ 
+Online enrolment for this course is now closed.
+ 
+ ICES7005 2 A 6 Advanced power electronics technology    
+ 
+Online enrolment for this course is now closed.
+ 
+ ICES7006 2 A 6 Integrated memory device technology    
+ 
+Online enrolment for this course is now closed.
+ 
+ ICES7010 2 A 6 Flexible electronics technology   
+[Topic: Flexible electronics technology] 
+ 
+Online enrolment for this course is now closed.
+ 
+ MEBS6000 2 A 6 Utility services    
+ 
+Online enrolment for this course is now closed.
+ 
+ MEBS6003 2 A 6 Project management    
+ 
+Online enrolment for this course is now closed.
+ 
+ MEBS6016 2 A 6 Energy performance of buildings    
+ 
+Online enrolment for this course is now closed.
+ 
+ MEBS7010 2 A 6 Vertical transportation and drive    
+ 
+Online enrolment for this course is now closed.
+ 
+ MEBS7012 2 A 6 Air conditioning and refrigeration    
+ 
+Online enrolment for this course is now closed.
+ 
+ MEBS7015 2 A 6 Fire science and smoke control    
+ 
+Online enrolment for this course is now closed.
+ 
+Submit     Clear     Exit   

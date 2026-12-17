@@ -5,6 +5,9 @@ import { parseDate, minToTime, todayStr, WEEKDAYS_ZH } from './date.js';
 
 function pad2(n) { return String(n).padStart(2, '0'); }
 
+// 课表未公布地点(TBC)时,日历里落到校本部
+function locOf(s) { return s.location && s.location !== 'TBC' ? s.location : '香港大学'; }
+
 function toICSDate(d) {
   return `${d.getFullYear()}${pad2(d.getMonth()+1)}${pad2(d.getDate())}T${pad2(d.getHours())}${pad2(d.getMinutes())}00`;
 }
@@ -14,12 +17,11 @@ export function generateICS() {
   if (!slots.length) return null;
 
   const t = todayStr();
-  const sem = SEMESTERS.find(s => t >= s.start && t <= s.end)
+  // 手动添加的时段无 term,按当天所属学期(或其后的第一个学期)取区间
+  const fallback = SEMESTERS.find(s => t >= s.start && t <= s.end)
     || SEMESTERS.find(s => s.start > t)
     || SEMESTERS[SEMESTERS.length - 1];
-
-  const semStart = parseDate(sem.start);
-  const semEnd = parseDate(sem.end);
+  const semOf = (s) => (s.term === 1 || s.term === 2) ? SEMESTERS[s.term - 1] : fallback;
 
   let ics = 'BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//HKU IDT Guide//EN\r\nCALSCALE:GREGORIAN\r\n';
 
@@ -36,19 +38,22 @@ export function generateICS() {
         ics += `DTSTART:${toICSDate(sd)}\r\n`;
         ics += `DTEND:${toICSDate(ed)}\r\n`;
         ics += `SUMMARY:${dTitle}\r\n`;
-        ics += `LOCATION:${s.location || '香港大学'}\r\n`;
+        ics += `LOCATION:${locOf(s)}\r\n`;
         ics += `DESCRIPTION:${iso} 指定日期场次 - HKU IDT Guide\r\n`;
         ics += 'END:VEVENT\r\n';
       });
       return;
     }
 
+    const sem = semOf(s);
     const target = s.day % 7; // JS getDay: 0=Sun
-    const d = new Date(semStart);
+    const d = parseDate(sem.start);
+
     while (d.getDay() !== target) d.setDate(d.getDate() + 1);
 
     const startDT = new Date(d.getFullYear(), d.getMonth(), d.getDate(), Math.floor(s.startMin/60), s.startMin%60);
     const endDT = new Date(d.getFullYear(), d.getMonth(), d.getDate(), Math.floor(s.endMin/60), s.endMin%60);
+    const semEnd = parseDate(sem.end);
     const untilDT = new Date(semEnd.getFullYear(), semEnd.getMonth(), semEnd.getDate(), 23, 59);
 
     const c = getCourse(s.code);
@@ -59,7 +64,7 @@ export function generateICS() {
     ics += `DTEND:${toICSDate(endDT)}\r\n`;
     ics += `RRULE:FREQ=WEEKLY;UNTIL=${toICSDate(untilDT)}\r\n`;
     ics += `SUMMARY:${title}\r\n`;
-    ics += `LOCATION:${s.location || '香港大学'}\r\n`;
+    ics += `LOCATION:${locOf(s)}\r\n`;
     ics += `DESCRIPTION:${sem.name} - HKU IDT Guide\r\n`;
     ics += 'END:VEVENT\r\n';
   });

@@ -1,0 +1,1301 @@
+[
+ {
+  "section": "A",
+  "code": "IDAT7211",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Innovation and R & D principle",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "A",
+  "code": "IDAT7212",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Mechatronic systems engineering",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "A",
+  "code": "IDAT7213",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "UAV design, navigation and control",
+  "subs": [
+   "A",
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "A",
+  "code": "IDAT7214",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced technologies and materials for product development",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "A",
+  "code": "IDAT7221",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Data analytics and artificial intelligence for design engineering and business",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "A",
+  "code": "IDAT7225",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Fundamentals of AI for object detection and classification",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "CIVL7006",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Optimization techniques for transportation applications",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "COMP7503",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "Multimedia technologies",
+  "topic": "Multimedia technologies",
+  "subs": [
+   "B"
+  ],
+  "topics": [
+   "Multimedia technologies"
+  ]
+ },
+ {
+  "section": "B",
+  "code": "COMP7901",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Legal protection of digital property",
+  "topic": "Legal protection of digital propert y",
+  "subs": [
+   "A"
+  ],
+  "topics": [
+   "Legal protection of digital propert y"
+  ]
+ },
+ {
+  "section": "B",
+  "code": "DASE7034",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Operational research",
+  "subs": [
+   "C"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "DASE7128",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Human factors engineering",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "DASE7139",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "Cyber-physical systems",
+  "subs": [
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "ELEC6098",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Electronic and mobile commerce",
+  "topic": "Electronic and mobile commerce",
+  "subs": [
+   "C"
+  ],
+  "topics": [
+   "Electronic and mobile commerce"
+  ]
+ },
+ {
+  "section": "B",
+  "code": "ELEC6603",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Success in industrial entrepreneurship",
+  "topic": "Success in industrial entrepreneurship",
+  "subs": [
+   "C"
+  ],
+  "topics": [
+   "Success in industrial entrepreneurship"
+  ]
+ },
+ {
+  "section": "B",
+  "code": "IDAT7218",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced topics in innovative design and technology B",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "IDAT7220",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "STEM education",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "MECH6010",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Service behaviour of materials",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "MECH6034",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Computer-aided product development (CAPD)",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "MECH6046",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Microsystems for energy, biomedical and consumer electronics applications",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "MECH7010",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Contemporary robotics",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "TDLL6332",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Digital resources for learning",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "TDLL6333",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Mobile and ubiquitous technology in education",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "URBA6002",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Urban big data analytics",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "B",
+  "code": "URBA6009",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "Artificial intelligence for future cities",
+  "subs": [
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "LATX7515",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Aeronautical materials and manufacturing",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "LATX7519",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Law and governance of the low- altitude economy",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "LATX7524",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Aviation power system",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "LATX7526",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Aerial vehicle design by simulation and AI",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MECH7011",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Applied thermodynamics and power plant technology",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MECH7014",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Railway engineering - metro and high-speed rail",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MECH7015",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Rail accident investigation and derailment",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MECH7017",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Robotic Control",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MECH7023",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Battery technology",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MECH7027",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Material characterization fundamentals",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MECH7028",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Sustainable combustion and energy systems",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MECH7029",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Aeroacoustics and noise control with machine learning",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MECH7030",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Intelligent computation for aerodynamics and structural mechanics",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MEST7413",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Semiconductor devices",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MEST7414",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced micro/nanofabrication",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MEST7416",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced topics in microelectronics technologies A",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XC",
+  "code": "MEST7422",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Semiconductor sensors and detectors",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL6003",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced reinforced concrete structure design",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL6027",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Foundation engineering",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL6063",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Special topic in structural engineering A",
+  "topic": "Applied deep learning for engineers",
+  "subs": [
+   "A"
+  ],
+  "topics": [
+   "Applied deep learning for engineers"
+  ]
+ },
+ {
+  "section": "XD",
+  "code": "CIVL6064",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Special topic in structural engineering B",
+  "topic": "Composite structures and technologies",
+  "subs": [
+   "A"
+  ],
+  "topics": [
+   "Composite structures and technologies"
+  ]
+ },
+ {
+  "section": "XD",
+  "code": "CIVL6079",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Slope engineering",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL6080",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Fire engineering design of structures",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL6081",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Recent advances in water and environmental engineering",
+  "topic": "Coastal dynamics and engineering design",
+  "subs": [
+   "A"
+  ],
+  "topics": [
+   "Coastal dynamics and engineering design"
+  ]
+ },
+ {
+  "section": "XD",
+  "code": "CIVL7015",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Durability design of concrete structures",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL7018",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Data science for civil engineering",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL7020",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced prestressed concrete",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL7022",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Carbon neutral engineering",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL7025",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "IoT solutions for infrastructure diagnosis and prognosis",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "CIVL7028",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "NEC contract management II",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "COMP7308",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Introduction to unmanned systems",
+  "topic": "Introduction to unmanned systems",
+  "subs": [
+   "A"
+  ],
+  "topics": [
+   "Introduction to unmanned systems"
+  ]
+ },
+ {
+  "section": "XD",
+  "code": "COMP7507",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "Visualization and visual analytics",
+  "topic": "Visualization and Visual Analytics",
+  "subs": [
+   "B"
+  ],
+  "topics": [
+   "Visualization and Visual Analytics"
+  ]
+ },
+ {
+  "section": "XD",
+  "code": "COMP7903",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Digital investigation and forensics",
+  "topic": "Digital in vestigation and forensics",
+  "subs": [
+   "A"
+  ],
+  "topics": [
+   "Digital in vestigation and forensics"
+  ]
+ },
+ {
+  "section": "XD",
+  "code": "DASE7015",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Engineering economics and finance",
+  "subs": [
+   "C"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7020",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Supply chain management",
+  "subs": [
+   "C"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7119",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "Digital enterprises and e-commerce",
+  "subs": [
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7140",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Machine learning and applications",
+  "subs": [
+   "C"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7141",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "Advanced digital twin and applications",
+  "subs": [
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7142",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "Advanced computational methods",
+  "subs": [
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7143",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "The internet of things",
+  "subs": [
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7154",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Intelligent technologies for systems engineering A #",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7155",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Intelligent technologies for systems engineering B #",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7158",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Human-computer interaction",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7212",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Physical internet #",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7222",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Decision analytics in global logistics",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7251",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Fundamentals of law for logistics",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7337",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Operational risk management",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7341",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "Technology innovation and entrepreneurship",
+  "subs": [
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7501",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Robot modelling, planning and control",
+  "subs": [
+   "C"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7502",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Robot sensing and intelligence",
+  "subs": [
+   "C"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7503",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Robotic systems integration",
+  "subs": [
+   "C"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7504",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Human-robot collaboration",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7505",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Intelligent unmanned systems",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "DASE7902",
+  "sem": "2",
+  "sub": "B",
+  "credits": 6,
+  "title": "Project management",
+  "subs": [
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7082",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Artificial intelligence in finance",
+  "topic": "Artificial intelligence in finance",
+  "subs": [
+   "C"
+  ],
+  "topics": [
+   "Artificial intelligence in finance"
+  ]
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7083",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Distributed systems",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7085",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced satellite engineering and new space economy",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7088",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Artificial intelligence computing by edge processor",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7089",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Human-computer interaction for AI/ML applications",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7405",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced signaling systems for railway",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7408",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Power, control and signalling facilities for high-speed trains",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7456",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced power system operation",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7466",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced topics in power system engineering",
+  "subs": [
+   "A",
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ELEC7470",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced optimization and control strategies in modern power systems",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "EMEE6002",
+  "sem": "2",
+  "sub": "C",
+  "credits": 6,
+  "title": "Sustainability and climate change",
+  "subs": [
+   "C"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "EMEE6004",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Energy conservation and management",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "EMEE6006",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Renewable energy technology II: Advanced",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "EMEE6010",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Electricity quality and energy efficiency",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "EMEE7014",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Building information modelling for E&M engineers",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ICES7002",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Mixed-signal integrated circuit",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ICES7003",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Computer system architecture",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ICES7004",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Power management integrated circuit",
+  "subs": [
+   "A",
+   "B"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ICES7005",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Advanced power electronics technology",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ICES7006",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Integrated memory device technology",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "ICES7010",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Flexible electronics technology",
+  "topic": "Flexible electronics technology",
+  "subs": [
+   "A"
+  ],
+  "topics": [
+   "Flexible electronics technology"
+  ]
+ },
+ {
+  "section": "XD",
+  "code": "MEBS6000",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Utility services",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "MEBS6003",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Project management",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "MEBS6016",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Energy performance of buildings",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "MEBS7010",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Vertical transportation and drive",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "MEBS7012",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Air conditioning and refrigeration",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ },
+ {
+  "section": "XD",
+  "code": "MEBS7015",
+  "sem": "2",
+  "sub": "A",
+  "credits": 6,
+  "title": "Fire science and smoke control",
+  "subs": [
+   "A"
+  ],
+  "topics": []
+ }
+]

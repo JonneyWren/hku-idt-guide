@@ -27,6 +27,9 @@ function render(code) {
   const sections = getSections(code);
   const stars = [1, 2, 3, 4, 5];
   const meta = LIST_META[course.list] || {};
+  const hasT1 = sections.some(s => s.term === 1);
+  const hasT2 = sections.some(s => s.term === 2);
+  const termLabel = hasT1 && hasT2 ? '两学期' : hasT2 ? '第二学期' : '第一学期';
 
   // Update nav title
   document.querySelector('.nav-title').textContent = course.code;
@@ -85,7 +88,7 @@ function render(code) {
     </div>
     <div style="background:#fff;border-radius:12px;margin:12px 16px 0;padding:14px 16px;font-size:13px;font-weight:700;color:#8a8f99;line-height:1.4;box-shadow:0 2px 8px rgba(0,45,32,0.04)">· 课程信息中标 "TBC" 处为HKU未发布的待定项<br><span style="font-size:15px;font-weight:800;color:#8a8f99">· TBC = To Be Confirmed</span><br>· 如使用过程中发现timetable作出相应更新，烦请用户在群内告知开发人维护处理</div>
     ${sections.length ? `
-    <div class="section-title">${course.list === 'training' ? '2026-27 第一学期活动安排(学院公布)' : '2026-27 第一学期开课安排(官方课表)'}</div>
+    <div class="section-title">${course.list === 'training' ? '2026-27 第一学期活动安排(学院公布)' : `2026-27 ${termLabel}开课安排(官方课表)`}</div>
     <div class="card">
       ${sections.map(s => `
         <div class="sec-item">
@@ -100,11 +103,11 @@ function render(code) {
         </div>
       `).join('')}
       ${course.note ? `<div class="note-box">${course.note}</div>` : ''}
-      <div style="margin-top:8px;font-size:10px;color:#8a8f99">${course.list === 'training' ? '数据取自学院公布的必修培训活动安排,场次日期与地点以学院最新通知为准' : '数据取自官方《MSc(Eng) Class Timetable 2026-27 Sem 1》,教师信息仅供参考且可能调整,以选课系统与开课院系公布为准'}</div>
+      <div style="margin-top:8px;font-size:10px;color:#8a8f99">${course.list === 'training' ? '数据取自学院公布的必修培训活动安排,场次日期与地点以学院最新通知为准' : `数据取自官方课表:第一学期为《MSc(Eng) Class Timetable 2026-27 Sem 1》(2026-08-28 版)${hasT2 ? ';第二学期课表时间待定,暂以 2026-09-02 版全校课表为准,正式课表公布后更新' : ''}。教师信息仅供参考且可能调整,以选课系统与开课院系公布为准`}</div>
     </div>` : `
     <div class="section-title">2026-27 开课安排</div>
     <div class="card">
-      <div style="font-size:12px;color:#5b5f66;line-height:1.8">${course.semester === '1' ? '官方第一学期课表未列出本课程的固定上课时段,请咨询开课院系。' : '第二学期排课待官方文件公布。'}</div>
+      <div style="font-size:12px;color:#5b5f66;line-height:1.8">${course.semester === '1' ? '官方第一学期课表未列出本课程的固定上课时段,请咨询开课院系。' : course.semester === 'full' ? '本课程为全年项目,无固定上课时段,安排以学院与导师通知为准。' : course.semester === '1&2' ? '官方课表未列出本课程的固定上课时段,请咨询开课院系。' : '2026-09-02 版课表未列出本课程的上课时段;第二学期课表时间待定,以官方第二学期课表公布为准。'}</div>
       ${course.note ? `<div class="note-box">${course.note}</div>` : ''}
     </div>`}
     <div class="section-title">课程评价(${sum.count})</div>

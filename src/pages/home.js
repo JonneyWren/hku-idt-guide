@@ -16,10 +16,12 @@ export default function homePage() {
   const weekInfo = getSemesterWeek(t);
   const rules = DEGREE_RULES;
 
-  const sem1 = COURSES.filter(c => c.semester === '1' && c.list !== 'training');
+  const sem1 = COURSES.filter(c => (c.semester === '1' || c.semester === '1&2') && c.list !== 'training');
+  const sem2 = COURSES.filter(c => (c.semester === '2' || c.semester === '1&2') && c.list !== 'training');
+  const both = COURSES.filter(c => c.semester === '1&2');
   const trainingCount = COURSES.filter(c => c.list === 'training').length;
   const cnt = (list) => sem1.filter(c => c.list === list).length;
-  const sem2Count = COURSES.filter(c => c.semester !== '1').length;
+  const cnt2 = (list) => sem2.filter(c => c.list === list).length;
 
   const ups = upcomingEvents(3).map(ev => ({
     title: ev.title + (ev.tentative ? '(暂定)' : ''),
@@ -32,13 +34,15 @@ export default function homePage() {
     ? `${weekInfo.name} · 第 ${weekInfo.week} 周`
     : (ups.length ? `距「${ups[0].title}」还有 ${ups[0].days} 天` : '假期中,好好充电');
 
-  // 选课结束倒计时:取校历中「硕士课程选课时间(Course Selection)」的结束日期
-  const csEvent = EVENTS.find(ev => ev.type === 'adddrop' && ev.title.indexOf('Course Selection') >= 0);
+  // 选课结束倒计时:取校历中最近一轮尚未结束的「选课时间(Course Selection)」的结束日期
+  const csEvent = EVENTS
+    .filter(ev => ev.type === 'adddrop' && ev.title.indexOf('Course Selection') >= 0)
+    .find(ev => (ev.endDate || ev.date) >= t);
   const csLeft = csEvent ? daysUntil(csEvent.endDate || csEvent.date) : null;
   const heroWeek = csLeft !== null && csLeft > 0
-    ? `距「硕士课程选课时间(Course Selection)结束」还有 ${csLeft} 天`
+    ? `距「${csEvent.title}」结束还有 ${csLeft} 天`
     : csLeft === 0
-      ? '今天是「硕士课程选课时间(Course Selection)」最后一天,抓紧选课'
+      ? `今天是「${csEvent.title}」最后一天,抓紧选课`
       : fallbackHero;
 
   container.innerHTML = `
@@ -50,7 +54,7 @@ export default function homePage() {
     <div style="display:flex;flex-wrap:wrap;padding:8px 8px 0">
       <div class="entry-card" data-path="/calendar" style="background:#2e6f5c"><div class="ec-name">校历</div><div class="ec-sub">2026-27 学期节点</div></div>
       <div class="entry-card" data-path="/commute" style="background:#31597f"><div class="ec-name">港深通勤</div><div class="ec-sub">6 条路线攻略</div></div>
-      <div class="entry-card" data-path="/courses" style="background:#6b5b95"><div class="ec-name">选课评价</div><div class="ec-sub">${sem1.length} 门官方课程</div></div>
+      <div class="entry-card" data-path="/courses" style="background:#6b5b95"><div class="ec-name">选课评价</div><div class="ec-sub">${COURSES.length - trainingCount} 门官方课程</div></div>
       <div class="entry-card" data-path="/schedule" style="background:#8a6d3b"><div class="ec-name">每周课表</div><div class="ec-sub">同步手机日历</div></div>
     </div>
     <div class="card" style="padding:0;overflow:hidden">
@@ -74,15 +78,16 @@ export default function homePage() {
     </div>
     <div class="card" style="border-left:4px solid #e6a23c;padding:0;overflow:hidden">
       <div class="fold-bar" data-fold="data">
-        <div class="card-title" style="margin:0">课程数据说明(2026-27 第一学期)</div>
+        <div class="card-title" style="margin:0">课程数据说明(2026-27 两学期)</div>
         <span class="fold-arrow ${foldState.data ? 'open' : ''}">›</span>
       </div>
       <div class="fold-body ${foldState.data ? 'open' : ''}">
       <div style="font-size:12px;color:#5b5f66;line-height:1.8">
-        · 课程库与排课全部取自两份官方文件:MSc(Eng) & MSc 选课课程清单(第一学期共 ${sem1.length} 门)与全院第一学期课程时间表(30 页)<br>
+        · 课程库覆盖官方两学期在线选课清单:第一学期 ${sem1.length} 门、第二学期 ${sem2.length} 门,其中 ${both.length} 门两学期均开<br>
         · 第一学期清单分五类:List A 学科核心课 ${cnt('A')} 门、List B 学科选修课 ${cnt('B')} 门、List C ${cnt('XC')} 门、List D ${cnt('XD')} 门、毕业论文 ${cnt('capstone')} 门<br>
+        · 第二学期清单分四类:List A ${cnt2('A')} 门、List B ${cnt2('B')} 门、List C ${cnt2('XC')} 门、List D ${cnt2('XD')} 门(Dissertation 部分本轮清单为空)<br>
+        · 排课时间:第一学期取自工学院与 CDS 学院 2026-08-28 版课表;第二学期课表时间待定,暂以 2026-09-02 版全校课表为准,正式课表公布后更新<br>
         · 另收录非学分必修培训活动 ${trainingCount} 条(英语工作坊、实验室安全培训讲座与考试),按学院公布的具体日期开展,不计入 72 学分<br>
-        · 另保留 ${sem2Count} 门本专业课程(第二学期 / 全年),其 List 归属与排课待官方第二学期文件公布后再核对<br>
         · 总学分要求统一为 72 学分(课程 48 + 毕业论文 24)
       </div>
       <div style="margin-top:10px;text-align:center"><span class="btn-plain" id="go-courses-2">查看课程库</span></div>
@@ -96,7 +101,7 @@ export default function homePage() {
         <div style="font-size:12px;color:#00573f;font-weight:600;flex-shrink:0">${ev.days > 0 ? ev.days + ' 天后' : ev.days === 0 ? '今天' : '进行中'}</div>
       </div>
     `).join('')}
-    <div class="muted" style="text-align:center;padding:16px 20px 24px">数据来源:HKU 官方学年日历、MSc(Eng) 选课课程清单与第一学期课程时间表;暂定节点以官方最终公布为准</div>
+    <div class="muted" style="text-align:center;padding:16px 20px 24px">数据来源:HKU 官方学年日历、两学期 MSc(Eng) 选课课程清单与课程时间表(第二学期时间以 2026-09-02 版课表为准);暂定节点以官方最终公布为准</div>
   `;
 
   // Styles for entry cards

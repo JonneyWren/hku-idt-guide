@@ -116,7 +116,7 @@ function render() {
         <div><div style="font-size:13px;color:#1f2430">${e.title}${e.tentative ? '(暂定)' : ''}</div><div style="font-size:11px;color:#8a8f99;margin-top:2px">${e.label} · ${e.dateText}</div></div>
       </div>
     `).join('')}
-    <div class="muted" style="text-align:center;padding:16px 20px 24px">第一学期节点为官方公布;第二学期部分节点标注「暂定」,以大学最终公布为准</div>
+    <div class="muted" style="text-align:center;padding:16px 20px 24px">第一学期节点为官方公布;第二学期选课/加退选日期取自工程学院 2026-12 发布的在线选课安排,CDS 课程加退选时段以其课表为准;其余标注「暂定」的节点以大学最终公布为准</div>
   `;
 
   // Events

@@ -1,8 +1,10 @@
-// 2026-27 第一学期开课安排
+// 2026-27 两学期开课安排
 // 来源:2026-Sem1-Engg.pdf(香港大学工程学院 2026-27 第一学期全院课表,2026-08-28 版)
 //       2026-Sem1-CDS.pdf(CDS 学院 2026-27 第一学期课表,2026-08-28 版,COMP/DASC 跨系选修)
+// 第二学期:2026-27 class_timetable_20260902.xlsx(2026-09-02 版全校课表)
+//          第二学期课表时间待定,正式第二学期课表公布前暂以 9.2 版课表更新为准(2026-12-17 录入)
 // 逐页坐标解析后按「课程代码 + 星期 + 时间 + 班次」去重;同一课程出现在多个专业页时取信息最完整的一份
-// term: 1 = 第一学期。第二学期排课待官方第二学期课表公布,本文件暂不收录
+// term: 1 = 第一学期,2 = 第二学期(时间地点取自 2026-09-02 版课表,待官方第二学期课表最终确认)
 // section: 课表标注的班次字母;留空表示官方课表未标注班次
 // dateNote: 官方课表标注的指定上课日期(密集课程 / 分段授课)
 // dates: 场次的实际上课日期(ISO 数组);非学分必修培训等按具体日期开展的活动使用本字段,
@@ -10,13 +12,16 @@
 
 export const TIMETABLE = {
   IDAT7211: [
-    { term: 1, section: 'A', day: 'MON', start: '16:00', end: '18:30', venue: 'MWT2', instructor: 'Dr. Carman Xiaoyan Yu', dateNote: '' }
+    { term: 1, section: 'A', day: 'MON', start: '16:00', end: '18:30', venue: 'MWT2', instructor: 'Dr. Carman Xiaoyan Yu', dateNote: '' },
+    { term: 2, section: 'A', day: 'THU', start: '16:00', end: '18:20', venue: 'CPD-LG.07', instructor: '', dateNote: '' }
   ],
   IDAT7212: [
-    { term: 1, section: 'A', day: 'TUE', start: '19:00', end: '21:30', venue: 'LE2', instructor: 'Dr. Z. Ali', dateNote: '' }
+    { term: 1, section: 'A', day: 'TUE', start: '19:00', end: '21:30', venue: 'LE2', instructor: 'Dr. Z. Ali', dateNote: '' },
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:20', venue: 'LE5', instructor: 'Zulfiqar Ali', dateNote: '' }
   ],
   IDAT7213: [
-    { term: 1, section: 'A', day: 'WED', start: '12:00', end: '14:30', venue: 'MWT2', instructor: 'Prof. P. Lu, Prof. Fu Zhang', dateNote: '' }
+    { term: 1, section: 'A', day: 'WED', start: '12:00', end: '14:30', venue: 'MWT2', instructor: 'Prof. P. Lu, Prof. Fu Zhang', dateNote: '' },
+    { term: 2, section: 'A', day: 'FRI', start: '19:00', end: '21:20', venue: 'TBC', instructor: 'Liuping Wang, Fu Zhang', dateNote: '' }
   ],
   IDAT7215: [
     { term: 1, section: 'A', day: 'THU', start: '19:00', end: '21:30', venue: 'KKLG109', instructor: 'Dr. Z. Ali', dateNote: '' }
@@ -35,17 +40,23 @@ export const TIMETABLE = {
   ],
   DASE7034: [
     { term: 1, section: '', day: 'FRI', start: '15:00', end: '18:00', venue: 'MWT7', instructor: 'Dr JW Wang', dateNote: '' },
-    { term: 1, section: '', day: 'SAT', start: '14:30', end: '17:30', venue: 'KK202', instructor: 'Dr JW Wang', dateNote: '' }
+    { term: 1, section: '', day: 'SAT', start: '14:30', end: '17:30', venue: 'KK202', instructor: 'Dr JW Wang', dateNote: '' },
+    { term: 2, section: 'C', day: 'FRI', start: '19:00', end: '21:50', venue: 'CYCP1', instructor: 'Junwei Wang', dates: ['2027-03-12'] },
+    { term: 2, section: 'C', day: 'SAT', start: '14:00', end: '16:50', venue: 'CBA', instructor: 'Junwei Wang', dateNote: '' },
+    { term: 2, section: 'C', day: 'THU', start: '19:00', end: '21:50', venue: 'CYCP1', instructor: 'Junwei Wang', dates: ['2027-03-11'] }
   ],
   DASE7111: [
     { term: 1, section: 'A', day: 'FRI', start: '19:00', end: '22:00', venue: 'KKLG109 & HW101 (lab sessions)', instructor: 'Dr JW Wang', dateNote: '' }
   ],
   DASE7139: [
-    { term: 1, section: 'A', day: 'WED', start: '19:00', end: '22:00', venue: 'HW103, HW104A, HW104B, HW105 & HW106', instructor: 'Dr JC Chen', dateNote: '' }
+    { term: 1, section: 'A', day: 'WED', start: '19:00', end: '22:00', venue: 'HW103, HW104A, HW104B, HW105 & HW106', instructor: 'Dr JC Chen', dateNote: '' },
+    { term: 2, section: 'B', day: 'WED', start: '19:00', end: '21:50', venue: 'HW106', instructor: 'Jiangcheng Chen', dateNote: '' }
   ],
   ELEC6098: [
     { term: 1, section: 'A', day: 'MON', start: '19:00', end: '22:00', venue: 'TT404', instructor: 'Dr Victor Ng / Dr Andrew HC Wu', dateNote: '' },
-    { term: 1, section: 'B', day: 'WED', start: '16:00', end: '19:00', venue: 'Lecture room 1, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun', instructor: 'Dr Victor Ng / Dr Andrew HC Wu', dateNote: '' }
+    { term: 1, section: 'B', day: 'WED', start: '16:00', end: '19:00', venue: 'Lecture room 1, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun', instructor: 'Dr Victor Ng / Dr Andrew HC Wu', dateNote: '' },
+    { term: 2, section: 'C', day: 'SAT', start: '09:00', end: '11:50', venue: 'MB217', instructor: 'Chiu Shun Charleston Sin', dateNote: '' },
+    { term: 2, section: 'C', day: 'SAT', start: '13:00', end: '15:50', venue: 'MB217', instructor: 'Chiu Shun Charleston Sin', dateNote: '' }
   ],
   ELEC6603: [
     { term: 1, section: 'A', day: 'THU', start: '15:00', end: '18:00', venue: 'Lecture room 1&2, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun', instructor: 'Mr Vincent Wong', dateNote: '' },
@@ -59,20 +70,25 @@ export const TIMETABLE = {
     { term: 1, section: 'A', day: 'FRI', start: '15:00', end: '17:30', venue: 'MB201', instructor: 'Dr. Z. Ali', dateNote: '' }
   ],
   IDAT7220: [
-    { term: 1, section: 'A', day: 'MON', start: '19:00', end: '21:30', venue: '31/F, HK Plaza', instructor: 'Mr. Donn Gonda', dateNote: '' }
+    { term: 1, section: 'A', day: 'MON', start: '19:00', end: '21:30', venue: '31/F, HK Plaza', instructor: 'Mr. Donn Gonda', dateNote: '' },
+    { term: 2, section: 'A', day: 'SAT', start: '10:00', end: '12:20', venue: 'KK201', instructor: 'Donn Emmanuel Ventura Gonda', dateNote: '' }
   ],
   MECH6010: [
-    { term: 1, section: 'A', day: 'TUE', start: '19:00', end: '21:30', venue: 'CYPP2', instructor: 'Prof. Yue Chen, Prof. Y. Lu', dateNote: '' }
+    { term: 1, section: 'A', day: 'TUE', start: '19:00', end: '21:30', venue: 'CYPP2', instructor: 'Prof. Yue Chen, Prof. Y. Lu', dateNote: '' },
+    { term: 2, section: 'C/D', day: 'WED', start: '16:00', end: '18:20', venue: 'CBC', instructor: 'Yue Chen, Yang Lu', dateNote: '' }
   ],
   MECH6034: [
     { term: 1, section: '', day: 'TUE', start: '15:00', end: '17:30', venue: 'CYPP2', instructor: 'Prof. Y.H. Chen, Dr. C.K. Chan', dateNote: '' },
-    { term: 1, section: '', day: 'THU', start: '19:00', end: '21:30', venue: 'CYCP1', instructor: 'Prof. Y.H. Chen, Dr. C.K. Chan', dateNote: '' }
+    { term: 1, section: '', day: 'THU', start: '19:00', end: '21:30', venue: 'CYCP1', instructor: 'Prof. Y.H. Chen, Dr. C.K. Chan', dateNote: '' },
+    { term: 2, section: 'A', day: 'MON', start: '15:00', end: '17:20', venue: 'RHT', instructor: 'Chi Keung Chan', dateNote: '' }
   ],
   MECH6046: [
-    { term: 1, section: 'A', day: 'FRI', start: '17:00', end: '19:30', venue: '31/F, HK Plaza', instructor: 'Prof. Dong-Myeong Shin, Prof. Lizhi Xu', dateNote: '' }
+    { term: 1, section: 'A', day: 'FRI', start: '17:00', end: '19:30', venue: '31/F, HK Plaza', instructor: 'Prof. Dong-Myeong Shin, Prof. Lizhi Xu', dateNote: '' },
+    { term: 2, section: 'A/B', day: 'FRI', start: '19:00', end: '21:20', venue: 'MWT1', instructor: 'Dongmyeong Shin, Lizhi Xu', dateNote: '' }
   ],
   MECH7010: [
-    { term: 1, section: 'A', day: 'FRI', start: '19:00', end: '21:30', venue: 'MWT1', instructor: 'Prof. Y.H. Chen, Prof. Fu Zhang', dateNote: '' }
+    { term: 1, section: 'A', day: 'FRI', start: '19:00', end: '21:30', venue: 'MWT1', instructor: 'Prof. Y.H. Chen, Prof. Fu Zhang', dateNote: '' },
+    { term: 2, section: 'A/B', day: 'TUE', start: '19:00', end: '21:20', venue: 'KK201', instructor: 'Fu Zhang', dateNote: '' }
   ],
   RECO7605: [
     { term: 1, section: '', day: 'TUE', start: '18:30', end: '21:30', venue: 'TBC', instructor: 'Dr. Jing Wang', dateNote: 'October 20, 2026' },
@@ -105,7 +121,8 @@ export const TIMETABLE = {
     { term: 1, section: 'A', day: 'WED', start: '19:00', end: '21:30', venue: 'CPD-LG.07', instructor: 'Prof. W.D. Li, Dr. Cuiping Zhang', dateNote: '' }
   ],
   MECH7014: [
-    { term: 1, section: 'A', day: 'SAT', start: '14:30', end: '17:00', venue: 'MWT1', instructor: 'Prof. K. M. Leung', dateNote: '' }
+    { term: 1, section: 'A', day: 'SAT', start: '14:30', end: '17:00', venue: 'MWT1', instructor: 'Prof. K. M. Leung', dateNote: '' },
+    { term: 2, section: 'A/B', day: 'SAT', start: '10:00', end: '12:20', venue: 'WLGH', instructor: 'Kin Man Leung', dateNote: '' }
   ],
   MECH7016: [
     { term: 1, section: 'A', day: 'SAT', start: '10:00', end: '12:30', venue: 'MWT1', instructor: 'Prof. K. M. Leung, Mr. Andy Pang', dateNote: '' }
@@ -114,10 +131,12 @@ export const TIMETABLE = {
     { term: 1, section: 'A', day: 'MON', start: '13:00', end: '15:30', venue: '31/F, HK Plaza', instructor: 'Prof. Peng Lu, Dr. Nan Chen', dateNote: '' }
   ],
   MECH7029: [
-    { term: 1, section: 'A', day: 'WED', start: '16:00', end: '18:30', venue: '601A + 601B, MSc Student Commons', instructor: 'Prof. LX Huang', dateNote: '' }
+    { term: 1, section: 'A', day: 'WED', start: '16:00', end: '18:30', venue: '601A + 601B, MSc Student Commons', instructor: 'Prof. LX Huang', dateNote: '' },
+    { term: 2, section: 'A/B', day: 'FRI', start: '15:00', end: '17:20', venue: 'CPD-LG.10', instructor: 'Lixi Huang', dateNote: '' }
   ],
   MECH7030: [
-    { term: 1, section: 'A', day: 'MON', start: '16:00', end: '18:30', venue: '801A + 801B, MSc Student Commons', instructor: 'Prof. Penghao Duan, Prof. C.H. Liu', dateNote: '' }
+    { term: 1, section: 'A', day: 'MON', start: '16:00', end: '18:30', venue: '801A + 801B, MSc Student Commons', instructor: 'Prof. Penghao Duan, Prof. C.H. Liu', dateNote: '' },
+    { term: 2, section: 'A/B', day: 'THU', start: '19:00', end: '21:20', venue: 'CBA', instructor: 'Penghao Duan, Chun Ho Liu', dateNote: '' }
   ],
   MEST7412: [
     { term: 1, section: 'A', day: 'FRI', start: '19:00', end: '21:30', venue: 'LE2', instructor: 'Prof. Yue Chen', dateNote: '' }
@@ -163,17 +182,20 @@ export const TIMETABLE = {
   ],
   DASE7015: [
     { term: 1, section: '', day: 'MON', start: '19:00', end: '22:00', venue: 'KK201', instructor: 'Mr. Wilson Chow', dateNote: '' },
-    { term: 1, section: '', day: 'THU', start: '19:00', end: '22:00', venue: 'LE4', instructor: 'Mr. Wilson Chow', dateNote: '' }
+    { term: 1, section: '', day: 'THU', start: '19:00', end: '22:00', venue: 'LE4', instructor: 'Mr. Wilson Chow', dateNote: '' },
+    { term: 2, section: 'C', day: 'THU', start: '19:00', end: '21:50', venue: 'MWT6', instructor: 'Wilson Chow', dateNote: '' }
   ],
   DASE7020: [
     { term: 1, section: '', day: 'TUE', start: '19:00', end: '22:00', venue: 'MB237', instructor: 'Dr JWC Ng', dateNote: '' },
-    { term: 1, section: '', day: 'FRI', start: '10:00', end: '13:00', venue: 'HW103', instructor: 'Dr JWC Ng', dateNote: '' }
+    { term: 1, section: '', day: 'FRI', start: '10:00', end: '13:00', venue: 'HW103', instructor: 'Dr JWC Ng', dateNote: '' },
+    { term: 2, section: 'C', day: 'WED', start: '10:00', end: '12:50', venue: 'CPD-LG.08', instructor: 'Wing Cheong Ng', dateNote: '' }
   ],
   DASE7113: [
     { term: 1, section: 'A', day: 'MON', start: '19:00', end: '22:00', venue: 'KK202', instructor: 'Prof. JY Li', dateNote: '' }
   ],
   DASE7119: [
-    { term: 1, section: 'A', day: 'WED', start: '14:00', end: '17:00', venue: 'HW106', instructor: 'Dr SH Choi', dateNote: '' }
+    { term: 1, section: 'A', day: 'WED', start: '14:00', end: '17:00', venue: 'HW106', instructor: 'Dr SH Choi', dateNote: '' },
+    { term: 2, section: 'B', day: 'WED', start: '14:00', end: '16:50', venue: 'HW106', instructor: '', dateNote: '' }
   ],
   DASE7137: [
     { term: 1, section: '', day: 'TUE', start: '10:00', end: '13:00', venue: 'HW106', instructor: 'Dr. Leith Chan', dateNote: '' },
@@ -184,56 +206,64 @@ export const TIMETABLE = {
   ],
   DASE7140: [
     { term: 1, section: '', day: 'SAT', start: '10:00', end: '13:00', venue: 'KK202', instructor: 'Dr. SJ Qin', dateNote: '' },
-    { term: 1, section: '', day: 'SAT', start: '14:30', end: '17:30', venue: 'KK201', instructor: 'Dr. SJ Qin', dateNote: '' }
+    { term: 1, section: '', day: 'SAT', start: '14:30', end: '17:30', venue: 'KK201', instructor: 'Dr. SJ Qin', dateNote: '' },
+    { term: 2, section: 'C', day: 'SAT', start: '10:00', end: '12:50', venue: 'MB167', instructor: 'Shujia Qin', dateNote: '' }
   ],
   DASE7141: [
-    { term: 1, section: 'A', day: 'THU', start: '10:00', end: '13:00', venue: 'HW103 & HW101 (lab session)', instructor: 'Prof. RY Zhong', dateNote: '' }
+    { term: 1, section: 'A', day: 'THU', start: '10:00', end: '13:00', venue: 'HW103 & HW101 (lab session)', instructor: 'Prof. RY Zhong', dateNote: '' },
+    { term: 2, section: 'B', day: 'THU', start: '14:00', end: '16:50', venue: 'HW101', instructor: 'Runyang Ray Zhong', dateNote: '' }
   ],
   DASE7142: [
-    { term: 1, section: 'A', day: 'WED', start: '14:00', end: '17:00', venue: 'HW103', instructor: 'Prof. SC Lin', dateNote: '' }
+    { term: 1, section: 'A', day: 'WED', start: '14:00', end: '17:00', venue: 'HW103', instructor: 'Prof. SC Lin', dateNote: '' },
+    { term: 2, section: 'B', day: 'THU', start: '14:00', end: '16:50', venue: 'TBC', instructor: 'Shaochong Lin', dateNote: '' }
   ],
   DASE7143: [
-    { term: 1, section: 'A', day: 'MON', start: '10:00', end: '13:00', venue: 'HW101', instructor: 'Prof. SY Hu', dateNote: '' }
+    { term: 1, section: 'A', day: 'MON', start: '10:00', end: '13:00', venue: 'HW101', instructor: 'Prof. SY Hu', dateNote: '' },
+    { term: 2, section: 'B', day: 'TUE', start: '10:00', end: '12:50', venue: 'HW101', instructor: 'Shiyan Hu', dateNote: '' }
   ],
   DASE7154: [
-    { term: 1, section: '', day: 'MON', start: '14:00', end: '17:00', venue: 'CYPP3', instructor: 'Prof. E Ballot', dateNote: 'January 4 & 11, 2027' },
-    { term: 1, section: '', day: 'TUE', start: '14:00', end: '17:00', venue: 'CYPP1', instructor: 'Prof. E Ballot', dateNote: 'January 5 & 12, 2027' },
-    { term: 1, section: '', day: 'WED', start: '14:00', end: '17:00', venue: 'CYPP3', instructor: 'Prof. E Ballot', dateNote: 'January 6 & 13, 2027' },
-    { term: 1, section: '', day: 'THU', start: '14:00', end: '17:00', venue: 'CYPP3', instructor: 'Prof. E Ballot', dateNote: 'January 7 & 14, 2027' },
-    { term: 1, section: '', day: 'FRI', start: '14:00', end: '17:00', venue: 'CYPP3', instructor: 'Prof. E Ballot', dateNote: 'January 8 & 15, 2027' }
+    { term: 2, section: 'A', day: 'FRI', start: '10:00', end: '12:50', venue: 'CYPP3', instructor: '', dates: ['2027-01-08', '2027-01-15'] },
+    { term: 2, section: 'A', day: 'MON', start: '10:00', end: '12:50', venue: 'CYCP1', instructor: '', dates: ['2027-01-04', '2027-01-11'] },
+    { term: 2, section: 'A', day: 'THU', start: '10:00', end: '12:50', venue: 'KKLG109', instructor: '', dates: ['2027-01-07', '2027-01-14'] },
+    { term: 2, section: 'A', day: 'TUE', start: '10:00', end: '12:50', venue: 'CYCP1', instructor: '', dates: ['2027-01-05', '2027-01-12'] },
+    { term: 2, section: 'A', day: 'WED', start: '10:00', end: '12:50', venue: 'CYPP3', instructor: '', dates: ['2027-01-06', '2027-01-13'] }
   ],
   DASE7155: [
-    { term: 1, section: '', day: 'MON', start: '14:00', end: '17:00', venue: 'CYCP1', instructor: 'Prof. Abdullah Konak and Prof. Sadan Kulturel-Konak', dateNote: 'January 4 & 11, 2027' },
-    { term: 1, section: '', day: 'TUE', start: '14:00', end: '17:00', venue: 'CYCP4', instructor: 'Prof. Abdullah Konak and Prof. Sadan Kulturel-Konak', dateNote: 'January 5 & 12, 2027' },
-    { term: 1, section: '', day: 'WED', start: '14:00', end: '17:00', venue: 'CYCP1', instructor: 'Prof. Abdullah Konak and Prof. Sadan Kulturel-Konak', dateNote: 'January 6 & 13, 2027' },
-    { term: 1, section: '', day: 'THU', start: '14:00', end: '17:00', venue: 'CYCP1', instructor: 'Prof. Abdullah Konak and Prof. Sadan Kulturel-Konak', dateNote: 'January 7 & 14, 2027' },
-    { term: 1, section: '', day: 'FRI', start: '14:00', end: '17:00', venue: 'CYCP1', instructor: 'Prof. Abdullah Konak and Prof. Sadan Kulturel-Konak', dateNote: 'January 8, 2027' },
-    { term: 1, section: '', day: 'SAT', start: '14:00', end: '17:00', venue: 'CYCP3', instructor: 'Prof. Abdullah Konak and Prof. Sadan Kulturel-Konak', dateNote: 'January 9, 2027' }
+    { term: 2, section: 'A', day: 'FRI', start: '14:00', end: '16:50', venue: 'CYCP1', instructor: '', dates: ['2027-01-08'] },
+    { term: 2, section: 'A', day: 'MON', start: '14:00', end: '16:50', venue: 'CYCP1', instructor: '', dates: ['2027-01-04', '2027-01-11'] },
+    { term: 2, section: 'A', day: 'SAT', start: '14:00', end: '16:50', venue: 'CYPP3', instructor: '', dates: ['2027-01-09'] },
+    { term: 2, section: 'A', day: 'THU', start: '14:00', end: '16:50', venue: 'CYCP1', instructor: '', dates: ['2027-01-07', '2027-01-14'] },
+    { term: 2, section: 'A', day: 'TUE', start: '14:00', end: '16:50', venue: 'CYPP4', instructor: '', dates: ['2027-01-05', '2027-01-12'] },
+    { term: 2, section: 'A', day: 'WED', start: '14:00', end: '16:50', venue: 'CYCP1', instructor: '', dates: ['2027-01-06', '2027-01-13'] }
   ],
   DASE7212: [
-    { term: 1, section: '', day: 'MON', start: '14:00', end: '17:00', venue: 'CYPP3', instructor: 'Prof. E Ballot', dateNote: 'January 4 & 11, 2027' },
-    { term: 1, section: '', day: 'TUE', start: '14:00', end: '17:00', venue: 'CYPP1', instructor: 'Prof. E Ballot', dateNote: 'January 5 & 12, 2027' },
-    { term: 1, section: '', day: 'WED', start: '14:00', end: '17:00', venue: 'CYPP3', instructor: 'Prof. E Ballot', dateNote: 'January 6 & 13, 2027' },
-    { term: 1, section: '', day: 'THU', start: '14:00', end: '17:00', venue: 'CYPP3', instructor: 'Prof. E Ballot', dateNote: 'January 7 & 14, 2027' },
-    { term: 1, section: '', day: 'FRI', start: '14:00', end: '17:00', venue: 'CYPP3', instructor: 'Prof. E Ballot', dateNote: 'January 8 & 15, 2027' }
+    { term: 2, section: 'A', day: 'FRI', start: '14:00', end: '16:50', venue: 'CYPP3', instructor: '', dates: ['2027-01-08', '2027-01-15'] },
+    { term: 2, section: 'A', day: 'MON', start: '14:00', end: '16:50', venue: 'CYPP3', instructor: '', dates: ['2027-01-04', '2027-01-11'] },
+    { term: 2, section: 'A', day: 'THU', start: '14:00', end: '16:50', venue: 'CYPP3', instructor: '', dates: ['2027-01-07', '2027-01-14'] },
+    { term: 2, section: 'A', day: 'TUE', start: '14:00', end: '16:50', venue: 'CYCP1', instructor: '', dates: ['2027-01-05', '2027-01-12'] },
+    { term: 2, section: 'A', day: 'WED', start: '14:00', end: '16:50', venue: 'CYPP3', instructor: '', dates: ['2027-01-06', '2027-01-13'] }
   ],
   DASE7310: [
     { term: 1, section: 'A', day: 'MON', start: '19:00', end: '22:00', venue: 'KK102', instructor: 'Prof. PC Chen', dateNote: '' }
   ],
   DASE7341: [
-    { term: 1, section: 'A', day: 'FRI', start: '19:00', end: '22:00', venue: 'LE4', instructor: 'Mr. N Xu', dateNote: '' }
+    { term: 1, section: 'A', day: 'FRI', start: '19:00', end: '22:00', venue: 'LE4', instructor: 'Mr. N Xu', dateNote: '' },
+    { term: 2, section: 'B', day: 'FRI', start: '19:00', end: '21:50', venue: 'KKLG109', instructor: 'Nuo Xu', dateNote: '' }
   ],
   DASE7501: [
     { term: 1, section: '', day: 'THU', start: '14:00', end: '17:00', venue: 'HW103, HW104B, HW105 & HW106', instructor: 'Prof. HP Chen', dateNote: '' },
-    { term: 1, section: '', day: 'THU', start: '19:00', end: '22:00', venue: 'HW103, HW104B, HW105 & HW106', instructor: 'Prof. HP Chen', dateNote: '' }
+    { term: 1, section: '', day: 'THU', start: '19:00', end: '22:00', venue: 'HW103, HW104B, HW105 & HW106', instructor: 'Prof. HP Chen', dateNote: '' },
+    { term: 2, section: 'C', day: 'THU', start: '10:00', end: '12:50', venue: 'HW106', instructor: 'Heping Chen', dateNote: '' }
   ],
   DASE7502: [
     { term: 1, section: '', day: 'TUE', start: '15:00', end: '18:00', venue: 'HW101 & HW104A & B', instructor: 'Prof. J Liu', dateNote: '' },
-    { term: 1, section: '', day: 'FRI', start: '10:00', end: '13:00', venue: 'HW101 & HW104A & B', instructor: 'Prof. J Liu', dateNote: '' }
+    { term: 1, section: '', day: 'FRI', start: '10:00', end: '13:00', venue: 'HW101 & HW104A & B', instructor: 'Prof. J Liu', dateNote: '' },
+    { term: 2, section: 'C', day: 'TUE', start: '19:00', end: '21:50', venue: 'HW101', instructor: 'Jun Liu', dateNote: '' }
   ],
   DASE7503: [
     { term: 1, section: '', day: 'MON', start: '15:00', end: '18:00', venue: 'HW104A & B, HW105 & HW106', instructor: 'Dr. HH Cheung', dateNote: '' },
-    { term: 1, section: '', day: 'THU', start: '10:00', end: '13:00', venue: 'HW104 A & B, HW105 & HW106', instructor: 'Dr. HH Cheung', dateNote: '' }
+    { term: 1, section: '', day: 'THU', start: '10:00', end: '13:00', venue: 'HW104 A & B, HW105 & HW106', instructor: 'Dr. HH Cheung', dateNote: '' },
+    { term: 2, section: 'C', day: 'MON', start: '15:00', end: '17:50', venue: 'HW106', instructor: 'Hoi Hoi Cheung', dateNote: '' }
   ],
   DASE7506: [
     { term: 1, section: 'A', day: 'WED', start: '19:00', end: '22:00', venue: 'LE2', instructor: 'Prof. JY Chen', dateNote: '' }
@@ -248,7 +278,8 @@ export const TIMETABLE = {
     { term: 1, section: 'A', day: 'TUE', start: '10:00', end: '13:00', venue: 'HW103 & HW104A & B', instructor: 'Prof. Y Xu', dateNote: '' }
   ],
   DASE7902: [
-    { term: 1, section: 'A', day: 'THU', start: '19:00', end: '22:00', venue: 'MB201', instructor: 'Mr. Bill Chan', dateNote: '' }
+    { term: 1, section: 'A', day: 'THU', start: '19:00', end: '22:00', venue: 'MB201', instructor: 'Mr. Bill Chan', dateNote: '' },
+    { term: 2, section: 'B', day: 'MON', start: '15:00', end: '17:50', venue: 'TBC', instructor: 'King Piu Bill Chan', dateNote: '' }
   ],
   ELEC6008: [
     { term: 1, section: 'A', day: 'WED', start: '13:00', end: '16:00', venue: 'Lecture room 1&2, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun', instructor: 'Dr Andrew HC Wu', dateNote: '' }
@@ -303,7 +334,11 @@ export const TIMETABLE = {
     { term: 1, section: 'C', day: 'TUE', start: '13:00', end: '16:00', venue: 'Lecture room 1&2, MSc Student Commons, 6/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun', instructor: 'TBC', dateNote: '' }
   ],
   ELEC7082: [
-    { term: 1, section: 'A', day: 'MON', start: '19:00', end: '22:00', venue: 'CPD-LG.10', instructor: 'Dr Joch Z Lin', dateNote: '' }
+    { term: 1, section: 'A', day: 'MON', start: '19:00', end: '22:00', venue: 'CPD-LG.10', instructor: 'Dr Joch Z Lin', dateNote: '' },
+    { term: 2, section: 'C', day: 'FRI', start: '19:00', end: '21:50', venue: 'PAP801', instructor: 'Ping Kwan Tsang', dateNote: '' },
+    { term: 2, section: 'B', day: 'MON', start: '10:00', end: '12:50', venue: 'PAP801', instructor: 'Ping Kwan Tsang', dateNote: '' },
+    { term: 2, section: 'B', day: 'THU', start: '10:00', end: '12:50', venue: 'PAP601A', instructor: 'Ping Kwan Tsang', dateNote: '' },
+    { term: 2, section: 'C', day: 'TUE', start: '19:00', end: '21:50', venue: 'MWT1', instructor: 'Ping Kwan Tsang', dateNote: '' }
   ],
   ELEC7084: [
     { term: 1, section: 'A', day: 'WED', start: '09:00', end: '11:30', venue: 'MW325', instructor: 'Dr Victor CS Lee', dateNote: '' }
@@ -327,7 +362,8 @@ export const TIMETABLE = {
     { term: 1, section: 'A', day: 'TUE', start: '19:00', end: '21:30', venue: 'CYCC501', instructor: 'Dr Wilton WT Fok / Dr Albert TL Lee', dateNote: '' },
     { term: 1, section: 'B', day: 'FRI', start: '14:00', end: '18:00', venue: 'TBC (HKU Shenzhen Qianhai campus)', instructor: 'Dr Wilton WT Fok / Dr Albert TL Lee', dateNote: '23.10.2026, 30.10.2026, 06.11.2026, 13.11.2026' },
     { term: 1, section: 'B', day: 'FRI', start: '16:00', end: '18:00', venue: 'Lecture room 1&2, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun', instructor: 'Dr Wilton WT Fok / Dr Albert TL Lee', dateNote: '20.11.2026' },
-    { term: 1, section: 'B', day: 'SAT', start: '09:00', end: '13:00', venue: 'TBC (HKU Shenzhen Qianhai campus)', instructor: 'Dr Wilton WT Fok / Dr Albert TL Lee', dateNote: '24.10.2026, 31.10.2026, 14.11.2026' }
+    { term: 1, section: 'B', day: 'SAT', start: '09:00', end: '13:00', venue: 'TBC (HKU Shenzhen Qianhai campus)', instructor: 'Dr Wilton WT Fok / Dr Albert TL Lee', dateNote: '24.10.2026, 31.10.2026, 14.11.2026' },
+    { term: 2, section: 'C', day: 'TUE', start: '16:00', end: '18:50', venue: 'PAP601A', instructor: 'Wai Tung Wilton Fok, Ting Leung Albert Lee', dateNote: '' }
   ],
   EMEE6005: [
     { term: 1, section: 'A', day: 'FRI', start: '19:00', end: '21:30', venue: 'MB217', instructor: 'Dr Match WL Ko', dateNote: '' }
@@ -379,7 +415,8 @@ export const TIMETABLE = {
     { term: 1, section: 'A', day: 'THU', start: '19:00', end: '22:00', venue: 'CYPP2', instructor: 'Dr. TW Chim', dateNote: '3 September 2026, 10 September 2026, 17 September 2026, 24 September 2026, 8 October 2026, 22 October 2026, 29 October 2026, 5 November 2026, 12 November 2026, 19 November 2026' }
   ],
   COMP7507: [
-    { term: 1, section: 'A', day: 'SAT', start: '14:00', end: '17:00', venue: 'KB223', instructor: 'Dr. Loretta Choi', dateNote: '5 September 2026, 19 September 2026, 3 October 2026, 10 October 2026, 17 October 2026, 31 October 2026, 7 November 2026, 14 November 2026, 21 November 2026, 28 November 2026' }
+    { term: 1, section: 'A', day: 'SAT', start: '14:00', end: '17:00', venue: 'KB223', instructor: 'Dr. Loretta Choi', dateNote: '5 September 2026, 19 September 2026, 3 October 2026, 10 October 2026, 17 October 2026, 31 October 2026, 7 November 2026, 14 November 2026, 21 November 2026, 28 November 2026' },
+    { term: 2, section: 'B', day: 'SAT', start: '09:00', end: '11:50', venue: 'TBC', instructor: 'Yi King Choi', dateNote: '' }
   ],
   COMP7508: [
     { term: 1, section: 'A', day: 'FRI', start: '19:00', end: '22:00', venue: 'MWT2', instructor: 'Prof. Taku Koruma', dateNote: '4 September 2026, 18 September 2026, 25 September 2026, 2 October 2026, 9 October 2026, 30 October 2026, 6 November 2026, 13 November 2026, 20 November 2026, 27 November 2026' }
@@ -427,6 +464,219 @@ export const TIMETABLE = {
     { term: 1, section: 'Exam 3', day: 'THU', start: '18:30', end: '19:30', venue: 'LE1', instructor: '', dates: ['2026-10-15'] },
     { term: 1, section: 'Exam 4', day: 'SAT', start: '10:30', end: '11:30', venue: 'LE4', instructor: '', dates: ['2026-10-17'] },
     { term: 1, section: 'Exam 5', day: 'SAT', start: '12:30', end: '13:30', venue: 'LE1', instructor: '', dates: ['2026-10-17'] }
+  ],
+  URBA6009: [
+    { term: 2, section: 'A', day: 'WED', start: '15:00', end: '16:50', venue: 'TT403', instructor: 'Jun Ma', dateNote: '' }
+  ],
+  URBA6002: [
+  ],
+  TDLL6333: [
+    { term: 2, section: 'A', day: 'MON', start: '18:30', end: '21:20', venue: 'RM104', instructor: 'Thomas Edward Underwood', dates: ['2027-01-18', '2027-01-25', '2027-02-01', '2027-02-15', '2027-02-22', '2027-03-01', '2027-03-15', '2027-03-22'] }
+  ],
+  TDLL6332: [
+    { term: 2, section: 'A', day: 'TUE', start: '18:30', end: '21:20', venue: 'RM206', instructor: 'Cheuk Yin Chad Kwong', dateNote: '' }
+  ],
+  MEST7422: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:20', venue: 'KK102', instructor: 'Cuiping Zhang', dateNote: '' }
+  ],
+  MEST7416: [
+    { term: 2, section: 'A', day: 'SAT', start: '10:00', end: '12:20', venue: 'KK101', instructor: 'Cuiping Zhang', dateNote: '' }
+  ],
+  MEST7414: [
+    { term: 2, section: 'A', day: 'THU', start: '19:00', end: '21:20', venue: 'KK101', instructor: 'Wendi Li, Lizhi Xu', dateNote: '' }
+  ],
+  MEST7413: [
+    { term: 2, section: 'A', day: 'WED', start: '19:00', end: '21:20', venue: 'LE5', instructor: 'Junqiu Zhang', dateNote: '' }
+  ],
+  MECH7028: [
+    { term: 2, section: 'A/B', day: 'WED', start: '16:00', end: '18:20', venue: 'TBC', instructor: 'Chuyu Wei', dateNote: '' }
+  ],
+  MECH7027: [
+    { term: 2, section: 'A', day: 'WED', start: '16:00', end: '18:20', venue: 'TBC', instructor: 'Weixin Song', dateNote: '' }
+  ],
+  MECH7023: [
+    { term: 2, section: 'A/B', day: 'THU', start: '15:00', end: '17:50', venue: 'WLGH', instructor: 'Weixin Song', dateNote: '' }
+  ],
+  MECH7017: [
+    { term: 2, section: 'A/B', day: 'MON', start: '19:00', end: '21:20', venue: 'LE2', instructor: 'Liuping Wang', dateNote: '' }
+  ],
+  MECH7015: [
+    { term: 2, section: 'A/B', day: 'SAT', start: '14:00', end: '16:20', venue: 'MWT2', instructor: 'Kin Man Leung', dateNote: '' }
+  ],
+  MECH7011: [
+    { term: 2, section: 'A/B', day: 'WED', start: '19:00', end: '21:20', venue: 'CPD-LG.10', instructor: 'Chuyu Wei', dateNote: '' }
+  ],
+  MEBS7015: [
+    { term: 2, section: 'A', day: 'FRI', start: '19:00', end: '21:50', venue: 'LE6', instructor: '', dateNote: '' }
+  ],
+  MEBS7012: [
+    { term: 2, section: 'A', day: 'SAT', start: '14:00', end: '16:50', venue: 'LE8', instructor: '', dateNote: '' }
+  ],
+  MEBS7010: [
+    { term: 2, section: 'A', day: 'MON', start: '19:00', end: '21:50', venue: 'LE7', instructor: '', dates: ['2027-01-18', '2027-01-25', '2027-02-01', '2027-04-12', '2027-04-19', '2027-04-26'] },
+    { term: 2, section: 'A', day: 'SAT', start: '10:00', end: '12:50', venue: 'TBC', instructor: '', dates: ['2027-02-20', '2027-02-27', '2027-03-06', '2027-03-13', '2027-03-20'] }
+  ],
+  MEBS6016: [
+    { term: 2, section: 'A', day: 'THU', start: '19:00', end: '21:50', venue: 'CYPP2', instructor: 'Wing Han Ching', dateNote: '' }
+  ],
+  MEBS6003: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:50', venue: 'CYPP3', instructor: 'Kwong Fat Chan, Chi Shing Ho', dateNote: '' }
+  ],
+  MEBS6000: [
+    { term: 2, section: 'A', day: 'WED', start: '19:00', end: '21:50', venue: 'CYPP4', instructor: 'Chun Man Sam Hui', dateNote: '' }
+  ],
+  LATX7526: [
+    { term: 2, section: 'A', day: 'THU', start: '16:00', end: '18:50', venue: 'CYPP4', instructor: 'Penghao Duan, Chuyu Wei', dateNote: '' }
+  ],
+  LATX7524: [
+    { term: 2, section: 'A', day: 'MON', start: '13:00', end: '15:50', venue: 'CYPP3', instructor: 'Chuyu Wei', dateNote: '' }
+  ],
+  LATX7519: [
+    { term: 2, section: 'A', day: 'WED', start: '16:00', end: '18:20', venue: 'TBC', instructor: 'Zhicheng Alex Huang', dateNote: '' }
+  ],
+  LATX7515: [
+    { term: 2, section: 'A', day: 'TUE', start: '16:00', end: '18:20', venue: 'TBC', instructor: 'Ming Wang', dateNote: '' }
+  ],
+  IDAT7225: [
+    { term: 2, section: 'A', day: 'WED', start: '19:00', end: '21:20', venue: 'KK102', instructor: 'Zhongliang Jiang', dateNote: '' }
+  ],
+  IDAT7221: [
+    { term: 2, section: 'A', day: 'MON', start: '19:00', end: '21:20', venue: 'CPD-LG.09', instructor: 'Chi Keung Chan', dateNote: '' }
+  ],
+  IDAT7218: [
+    { term: 2, section: 'A', day: 'THU', start: '19:00', end: '21:20', venue: 'KK201', instructor: 'Zulfiqar Ali, Chi Keung Chan', dateNote: '' }
+  ],
+  IDAT7214: [
+    { term: 2, section: 'A', day: 'FRI', start: '15:00', end: '17:20', venue: 'CBA', instructor: 'Zulfiqar Ali', dateNote: '' }
+  ],
+  ICES7010: [
+    { term: 2, section: 'A', day: 'MON', start: '09:00', end: '11:50', venue: 'PAP601A', instructor: 'Shiming Zhang', dateNote: '' }
+  ],
+  ICES7006: [
+    { term: 2, section: 'A', day: 'WED', start: '13:00', end: '15:50', venue: 'MB103', instructor: 'Can Li', dateNote: '' }
+  ],
+  ICES7005: [
+    { term: 2, section: 'A', day: 'TUE', start: '13:00', end: '15:50', venue: 'PAP801', instructor: '', dateNote: '' }
+  ],
+  ICES7004: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:50', venue: 'JLG01', instructor: 'Ting Leung Albert Lee, Chik Wai Ng', dateNote: '' }
+  ],
+  ICES7003: [
+    { term: 2, section: 'A', day: 'MON', start: '13:00', end: '15:50', venue: 'TBC', instructor: 'Darong Huang', dateNote: '' }
+  ],
+  ICES7002: [
+    { term: 2, section: 'A', day: 'FRI', start: '19:00', end: '21:50', venue: 'TT404', instructor: 'Chik Wai Ng', dateNote: '' }
+  ],
+  EMEE7014: [
+    { term: 2, section: 'A', day: 'THU', start: '19:00', end: '21:50', venue: 'EH102', instructor: 'Kwong Fat Chan', dateNote: '' }
+  ],
+  EMEE6010: [
+    { term: 2, section: 'A', day: 'MON', start: '19:00', end: '21:50', venue: 'LE3', instructor: 'King Hang Lam', dateNote: '' }
+  ],
+  EMEE6006: [
+    { term: 2, section: 'A', day: 'THU', start: '19:00', end: '21:50', venue: 'MW103', instructor: 'Chi Yung Philip Chow, Dongmyeong Shin', dateNote: '' }
+  ],
+  EMEE6004: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:50', venue: 'CPD-LG.10', instructor: 'Cham Leung Fong, Yiu Cheong Dennis Leung', dateNote: '' }
+  ],
+  ELEC7470: [
+    { term: 2, section: 'A', day: 'FRI', start: '19:00', end: '21:50', venue: 'CPD-2.14', instructor: 'Yau Chung Cheng', dateNote: '' }
+  ],
+  ELEC7466: [
+    { term: 2, section: 'A', day: 'SAT', start: '13:00', end: '15:50', venue: 'EH101', instructor: 'Wai Chau Edward Lo', dateNote: '' }
+  ],
+  ELEC7456: [
+    { term: 2, section: 'A', day: 'WED', start: '19:00', end: '21:50', venue: 'EH101', instructor: 'Loong Geoffrey Chan, Wai Chau Edward Lo', dateNote: '' }
+  ],
+  ELEC7408: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:50', venue: 'LE8', instructor: 'Chi Lap Leung, Ho Chun Wu', dateNote: '' }
+  ],
+  ELEC7405: [
+    { term: 2, section: 'A', day: 'THU', start: '19:00', end: '21:50', venue: 'LE9', instructor: 'Kin Man Leung', dateNote: '' }
+  ],
+  ELEC7089: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:50', venue: 'KKLG106', instructor: 'Wai Leuk Vincent Tam', dateNote: '' }
+  ],
+  ELEC7088: [
+    { term: 2, section: 'A', day: 'FRI', start: '16:00', end: '18:50', venue: 'KK201', instructor: 'Hoi Hang Au Yeung, Yingxian Chen, Wai Tung Wilton Fok', dateNote: '' }
+  ],
+  ELEC7085: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:50', venue: 'MB100', instructor: 'Chi Wa Lam', dateNote: '' }
+  ],
+  ELEC7083: [
+    { term: 2, section: 'A', day: 'TUE', start: '16:00', end: '18:50', venue: 'MWT5', instructor: 'Cheuk Han Edith Ngai', dateNote: '' }
+  ],
+  DASE7505: [
+    { term: 2, section: 'A', day: 'WED', start: '10:00', end: '12:50', venue: 'MWT7', instructor: 'Chen Sun', dateNote: '' }
+  ],
+  DASE7504: [
+    { term: 2, section: 'A', day: 'MON', start: '10:00', end: '12:50', venue: 'HW103', instructor: 'Ping Lai Benny Lo', dateNote: '' }
+  ],
+  DASE7337: [
+    { term: 2, section: 'A', day: 'MON', start: '19:00', end: '21:50', venue: 'KKLG109', instructor: 'Yao Cheng', dateNote: '' }
+  ],
+  DASE7251: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:50', venue: 'KK202', instructor: 'Donald Charles Meyer', dateNote: '' }
+  ],
+  DASE7222: [
+    { term: 2, section: 'A', day: 'THU', start: '10:00', end: '12:50', venue: 'TBC', instructor: 'Fangni Zhang', dateNote: '' }
+  ],
+  DASE7158: [
+    { term: 2, section: 'A', day: 'FRI', start: '14:00', end: '16:50', venue: 'HW106', instructor: 'Xiang Li', dateNote: '' }
+  ],
+  DASE7128: [
+    { term: 2, section: 'A', day: 'FRI', start: '10:00', end: '12:50', venue: 'HW103', instructor: 'Ka Lun Or', dateNote: '' }
+  ],
+  COMP7903: [
+    { term: 2, section: 'A', day: 'FRI', start: '19:00', end: '21:50', venue: 'LE1', instructor: '', dateNote: '' }
+  ],
+  COMP7901: [
+    { term: 2, section: 'A', day: 'THU', start: '19:00', end: '21:50', venue: 'CPD-LG.18', instructor: 'Kwok Hung Pun', dateNote: '' }
+  ],
+  COMP7503: [
+    { term: 2, section: 'C', day: 'MON', start: '19:00', end: '21:50', venue: 'CPD-3.04', instructor: 'Tao Luo', dateNote: '' }
+  ],
+  CIVL7028: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:20', venue: 'MB237', instructor: 'Siu Yuen Chan', dateNote: '' }
+  ],
+  CIVL7025: [
+    { term: 2, section: 'A', day: 'FRI', start: '19:00', end: '21:20', venue: 'KKLG104', instructor: 'Wenjun Cao, Sai Hung Cheung, Ngai Yeung', dateNote: '' }
+  ],
+  CIVL7022: [
+    { term: 2, section: 'A', day: 'WED', start: '19:00', end: '21:20', venue: 'MB237', instructor: '', dateNote: '' }
+  ],
+  CIVL7020: [
+    { term: 2, section: 'A', day: 'MON', start: '19:00', end: '21:20', venue: 'KKLG104', instructor: 'Tat Kwong Francis Au, Chun Yu Cliff Leung', dateNote: '' }
+  ],
+  CIVL7018: [
+    { term: 2, section: 'A', day: 'FRI', start: '19:00', end: '21:20', venue: 'LE8', instructor: 'Jintao Ke', dateNote: '' }
+  ],
+  CIVL7015: [
+    { term: 2, section: 'A', day: 'WED', start: '15:00', end: '17:20', venue: 'PAP601A', instructor: 'Hailong Ye', dateNote: '' }
+  ],
+  CIVL7006: [
+    { term: 2, section: 'A', day: 'FRI', start: '19:00', end: '21:20', venue: 'LE7', instructor: 'Wai Yuen Szeto', dateNote: '' }
+  ],
+  CIVL6081: [
+    { term: 2, section: 'A', day: 'WED', start: '15:00', end: '17:20', venue: 'LE9', instructor: 'Wing Hong Onyx Wai', dateNote: '' }
+  ],
+  CIVL6080: [
+    { term: 2, section: 'A', day: 'FRI', start: '19:00', end: '21:20', venue: 'LE2', instructor: 'Xuguang Wang', dateNote: '' }
+  ],
+  CIVL6079: [
+    { term: 2, section: 'A', day: 'MON', start: '19:00', end: '21:20', venue: 'LE6', instructor: 'Clarence Edward Choi, Kin Sang Kenneth Ho', dateNote: '' }
+  ],
+  CIVL6064: [
+    { term: 2, section: 'A', day: 'THU', start: '19:00', end: '21:20', venue: 'CYPP4', instructor: 'Yu Bai', dateNote: '' }
+  ],
+  CIVL6063: [
+    { term: 2, section: 'A', day: 'WED', start: '19:00', end: '21:20', venue: 'PAP801', instructor: 'Jiaji Wang', dateNote: '' }
+  ],
+  CIVL6027: [
+    { term: 2, section: 'A', day: 'WED', start: '19:00', end: '21:20', venue: 'LE8', instructor: 'Jun Yang', dateNote: '' }
+  ],
+  CIVL6003: [
+    { term: 2, section: 'A', day: 'TUE', start: '19:00', end: '21:20', venue: 'CYPP2', instructor: 'Kai Leung Su', dateNote: '' }
   ],
 };
 

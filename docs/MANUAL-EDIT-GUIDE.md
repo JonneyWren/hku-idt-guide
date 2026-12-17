@@ -106,13 +106,14 @@ GitHub Pages → https://jonneywren.github.io/hku-idt-guide/
 3. **字段说明**
    | 字段 | 说明 |
    |------|------|
-   | `term` | 学期：1=Sem1，2=Sem2 |
-   | `section` | 班次字母（A/B/C）；多时段无标注用 `''` |
+   | `term` | 学期：1=Sem1，2=Sem2（第二学期时间取自 2026-09-02 版全校课表，正式课表公布后需复核） |
+   | `section` | 班次字母（A/B/C）；多时段无标注用 `''`；同时间同地点的并班写 `A/B` |
    | `day` | 星期：MON/TUE/WED/THU/FRI/SAT |
    | `start`/`end` | 24 小时制（如 `'19:00'`） |
    | `venue` | 地点（TBC=待定） |
    | `instructor` | 教师姓名 |
-   | `dateNote` | 指定日期说明（可选） |
+   | `dateNote` | 指定日期说明（可选，文字描述） |
+   | `dates` | ISO 日期数组（可选）：仅这些日期上课，如密集课程的额外场次；与 `dateNote` 二选一 |
 
 4. **同步检查课程附注**
    - 打开 `src/data/courses.js`，搜索同一课程
@@ -137,10 +138,10 @@ GitHub Pages → https://jonneywren.github.io/hku-idt-guide/
      title: 'Computer-aided product development',  // 英文名（必填）
      titleZh: '计算机辅助产品开发',        // 中文名（可选）
      zhOfficial: false,                   // 是否官方中文名
-     list: 'B',                           // 分类：A/B/XC/XD/capstone
+     list: 'B',                           // 分类：A/B/XC/XD/capstone/training
      credits: 6,                          // 学分
-     semester: '1',                       // 学期：1/2/full
-     sections: ['A', 'B'],                // 班次数组
+     semester: '1',                       // 学期：1/2/1&2/full
+     sections: ['A', 'B'],                // 选课清单班次；semester='1&2' 时为两学期班次并集
      desc: '课程简介...',                 // 中文简介（可选）
      note: '',                            // 附注说明（可选）
      prereq: '',                          // 先修要求
@@ -305,7 +306,8 @@ npx gh-pages -d dist
 - [ ] `courses.js` 中该课程的 `code`、`title`、`credits`、`list` 字段正确
 - [ ] `timetable.js` 中该课程有排课条目（如有）
 - [ ] `note` 附注与实际情况相符
-- [ ] `semester` 字段值与课程表一致（1/2/full）
+- [ ] `semester` 字段值与课程表一致（1/2/1&2/full）
+- [ ] 两学期均开的课程：`timetable.js` 中 `term: 1` 与 `term: 2` 条目齐全，`courses.js` 的 `sections` 为两学期班次并集
 
 ### 5.2 前端渲染检查
 - [ ] 课程列表页分类计数正确
