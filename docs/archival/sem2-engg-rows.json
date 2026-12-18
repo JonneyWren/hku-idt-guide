@@ -1,0 +1,1940 @@
+{
+ "CIVL6009": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE2",
+   "instructor": "Ir C.T. Kwok / Ir J.W.C. Sze / Ir R.W.M. Tang / Ir K. Wong",
+   "dateNote": "",
+   "title": "Building planning and control",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL7028": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "MB237",
+   "instructor": "Ir S.Y. Chan / Mr. Robert Alan Gerrard / Ms. Adeline Chan",
+   "dateNote": "",
+   "title": "NEC contract management II",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL6081": [
+  {
+   "day": "WED",
+   "start": "15:00",
+   "end": "17:30",
+   "section": "",
+   "venue": "LE9",
+   "instructor": "Prof. O. Wai",
+   "dateNote": "",
+   "title": "Recent advances in water and environmental engineering: Coastal dynamics and engineering design",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL7015": [
+  {
+   "day": "WED",
+   "start": "15:00",
+   "end": "17:30",
+   "section": "",
+   "venue": "Lecture Rooms 601A & 601B, MSc Student Commons, 6/F, Pacific Plaza, 418 Des Voeux Road West, Shek Tong Tsui, Hong Kong.",
+   "instructor": "Prof. H. Ye",
+   "dateNote": "",
+   "title": "Durability design of concrete structures",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL6079": [
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE6",
+   "instructor": "Prof. C.E. Choi / Ir K. Ho / Dr. J.S.H. Kwan / Dr. R.W.M. Yan",
+   "dateNote": "",
+   "title": "Slope engineering",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL7020": [
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "KKLG104",
+   "instructor": "Prof. F.T.K. Au / Dr. C.Y. Leung",
+   "dateNote": "",
+   "title": "Advanced prestressed concrete",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL6003": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "MWT7",
+   "instructor": "Prof. R.K.L. Su / Dr. W.H. Siu",
+   "dateNote": "",
+   "title": "Advanced reinforced concrete structure design",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL6064": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "CYPP4",
+   "instructor": "Prof. Y. Bai",
+   "dateNote": "",
+   "title": "Special topic in structural engineering B: Composite structures and technologies",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL6080": [
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE2",
+   "instructor": "Prof. X.G. Wang",
+   "dateNote": "",
+   "title": "Fire engineering design of structures",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL7006": [
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE7",
+   "instructor": "Prof. W.Y. Szeto",
+   "dateNote": "",
+   "title": "Optimization techniques for transportation applications",
+   "page": 1,
+   "dates": []
+  }
+ ],
+ "CIVL6027": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE8",
+   "instructor": "Prof. J. Yang / Dr. J.S.H. Kwan",
+   "dateNote": "",
+   "title": "Foundation engineering",
+   "page": 2,
+   "dates": []
+  }
+ ],
+ "CIVL6058": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE2",
+   "instructor": "Ir M.C.L. Leung / Prof. S.Y.S. Chan / Prof. M.M. Kumaraswamy / Prof. M.Y. Tang",
+   "dateNote": "",
+   "title": "Management of infrastructure megaprojects",
+   "page": 2,
+   "dates": []
+  }
+ ],
+ "CIVL6063": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "Lecture Rooms 801A & 801B, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Shek Tong Tsui, Hong Kong.",
+   "instructor": "Prof. J.J. Wang",
+   "dateNote": "",
+   "title": "Special topic in structural engineering A: Applied deep learning for engineers",
+   "page": 2,
+   "dates": []
+  }
+ ],
+ "CIVL7007": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE2",
+   "instructor": "Dr. C.Y. Leung / Dr. D.K.W. Au / Ir O.M.K. Lee / Ir K.S.F. Mao",
+   "dateNote": "",
+   "title": "Building information modelling (BIM): Theories, development and application",
+   "page": 2,
+   "dates": []
+  }
+ ],
+ "CIVL7018": [
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE8",
+   "instructor": "Prof. J.T. Ke",
+   "dateNote": "",
+   "title": "Data science for civil engineering",
+   "page": 2,
+   "dates": []
+  }
+ ],
+ "CIVL7022": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "MB237",
+   "instructor": "Ir CF Lam",
+   "dateNote": "",
+   "title": "Carbon neutral engineering",
+   "page": 3,
+   "dates": []
+  }
+ ],
+ "CIVL7025": [
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "KKLG104",
+   "instructor": "Prof. W.J. Cao / Prof. S.H. Cheung",
+   "dateNote": "",
+   "title": "IoT solutions for infrastructure diagnosis and prognosis",
+   "page": 4,
+   "dates": []
+  }
+ ],
+ "MEBS7010": [
+  {
+   "day": "SAT",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "",
+   "venue": "Online",
+   "instructor": "Dr TP So",
+   "dateNote": "(20.02.2027, 27.02.2027, 06.03.2027, 20.03.2027)",
+   "title": "Vertical transportation and drive (online)",
+   "page": 5,
+   "dates": [
+    "2027-02-20",
+    "2027-02-27",
+    "2027-03-06",
+    "2027-03-20"
+   ]
+  },
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "LE7",
+   "instructor": "Dr TP So",
+   "dateNote": "(18.01.2027, 25.01.2027, 01.02.2027, 12.04.2027, 19.04.2027, 26.04.2027)",
+   "title": "Vertical transportation and drive (face-to-face)",
+   "page": 5,
+   "dates": [
+    "2027-01-18",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-04-12",
+    "2027-04-19",
+    "2027-04-26"
+   ]
+  }
+ ],
+ "MEBS7012": [
+  {
+   "day": "SAT",
+   "start": "14:00",
+   "end": "17:00",
+   "section": "",
+   "venue": "LE8",
+   "instructor": "Ir YW Lam",
+   "dateNote": "",
+   "title": "Air conditioning and refrigeration",
+   "page": 5,
+   "dates": []
+  }
+ ],
+ "MEBS6003": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "CYPP3",
+   "instructor": "Ir KF Chan / Ir CS Ho",
+   "dateNote": "",
+   "title": "Project management",
+   "page": 5,
+   "dates": []
+  }
+ ],
+ "MEBS6000": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "CYPP4",
+   "instructor": "Dr CM Hui",
+   "dateNote": "",
+   "title": "Utility services",
+   "page": 5,
+   "dates": []
+  }
+ ],
+ "MEBS6016": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "CYPP2",
+   "instructor": "Dr WH Ching",
+   "dateNote": "",
+   "title": "Energy performance of buildings",
+   "page": 5,
+   "dates": []
+  }
+ ],
+ "MEBS7015": [
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "LE6",
+   "instructor": "Dr MY Ng",
+   "dateNote": "",
+   "title": "Fire science and smoke control",
+   "page": 5,
+   "dates": []
+  }
+ ],
+ "ELEC6098": [
+  {
+   "day": "SAT",
+   "start": "09:00",
+   "end": "12:00",
+   "section": "C",
+   "venue": "Lecture room 1, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Prof. Charleston Sin",
+   "dateNote": "(23.01.2027, 30.01.2027, 20.02.2027, 27.02.2027, 06.03.2027)",
+   "title": "Electronic and mobile commerce",
+   "page": 6,
+   "dates": [
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-20",
+    "2027-02-27",
+    "2027-03-06"
+   ]
+  },
+  {
+   "day": "SAT",
+   "start": "13:00",
+   "end": "16:00",
+   "section": "C",
+   "venue": "Lecture room 1, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Prof. Charleston Sin",
+   "dateNote": "(23.01.2027, 30.01.2027, 20.02.2027, 27.02.2027, 06.03.2027)",
+   "title": "Electronic and mobile commerce",
+   "page": 6,
+   "dates": [
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-20",
+    "2027-02-27",
+    "2027-03-06"
+   ]
+  }
+ ],
+ "ELEC7012": [
+  {
+   "day": "SAT",
+   "start": "09:00",
+   "end": "12:00",
+   "section": "",
+   "venue": "CPD-LG.17 CPD-2.14",
+   "instructor": "Ir Prof. FC Chan",
+   "dateNote": "(13.02.2027)",
+   "title": "Power systems practicum",
+   "page": 6,
+   "dates": [
+    "2027-02-13"
+   ]
+  }
+ ],
+ "ELEC7082": [
+  {
+   "day": "MON",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "B",
+   "venue": "Lecture room 1&2, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Prof. Edward PK Tsang",
+   "dateNote": "(22.02.2027, 01.03.2027, 15.03.2027, 22.03.2027)",
+   "title": "Artificial Intelligence in finance",
+   "page": 6,
+   "dates": [
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-15",
+    "2027-03-22"
+   ]
+  },
+  {
+   "day": "THU",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "B",
+   "venue": "Lecture room 1&2, MSc Student Commons, 6/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Prof. Edward PK Tsang",
+   "dateNote": "(18.02.2027, 25.02.2027, 04.03.2027, 18.03.2027, 25.03.2027, 01.04.2027)",
+   "title": "Artificial Intelligence in finance",
+   "page": 6,
+   "dates": [
+    "2027-02-18",
+    "2027-02-25",
+    "2027-03-04",
+    "2027-03-18",
+    "2027-03-25",
+    "2027-04-01"
+   ]
+  },
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "C",
+   "venue": "MWT1",
+   "instructor": "Prof. Edward PK Tsang",
+   "dateNote": "(16.02.2027, 23.02.2027, 02.03.2027, 23.03.2027, 30.03.2027)",
+   "title": "Artificial Intelligence in finance",
+   "page": 8,
+   "dates": [
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-23",
+    "2027-03-30"
+   ]
+  },
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "C",
+   "venue": "Lecture room 1&2, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Prof. Edward PK Tsang",
+   "dateNote": "(19.02.2027, 26.02.2027, 05.03.2027, 19.03.2027, 02.04.2027)",
+   "title": "Artificial Intelligence in finance",
+   "page": 8,
+   "dates": [
+    "2027-02-19",
+    "2027-02-26",
+    "2027-03-05",
+    "2027-03-19",
+    "2027-04-02"
+   ]
+  }
+ ],
+ "ELEC6095": [
+  {
+   "day": "TUE",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "B",
+   "venue": "MWT3",
+   "instructor": "Dr KH Lam / Prof. Jin Zhong",
+   "dateNote": "",
+   "title": "Smart grid",
+   "page": 6,
+   "dates": []
+  }
+ ],
+ "ELEC7466": [
+  {
+   "day": "SAT",
+   "start": "13:00",
+   "end": "16:00",
+   "section": "A",
+   "venue": "EH101",
+   "instructor": "Dr Edward WC Lo",
+   "dateNote": "",
+   "title": "Advanced topics in power system engineering (Planning and stability of power grid)",
+   "page": 7,
+   "dates": []
+  },
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "B",
+   "venue": "Lecture room 1a&b, MSc Student Commons, 6/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Dr Jason Chow",
+   "dateNote": "",
+   "title": "Advanced topics in power system engineering (Modern Power System Applications)",
+   "page": 9,
+   "dates": []
+  }
+ ],
+ "ELEC7011": [
+  {
+   "day": "MON",
+   "start": "16:00",
+   "end": "19:00",
+   "section": "C",
+   "venue": "Lecture room 1&2, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Prof. Yi Wang",
+   "dateNote": "",
+   "title": "Energy Internet",
+   "page": 7,
+   "dates": []
+  }
+ ],
+ "ELEC7078": [
+  {
+   "day": "TUE",
+   "start": "13:00",
+   "end": "16:00",
+   "section": "A",
+   "venue": "Lecture room 2, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Dr Yanmin Zhu / Dr L Zhang",
+   "dateNote": "",
+   "title": "Advanced topics in electrical and electronic engineering (Biomedical intelligence for imaging and informatics)",
+   "page": 7,
+   "dates": []
+  }
+ ],
+ "ELEC7083": [
+  {
+   "day": "TUE",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "",
+   "venue": "MWT5",
+   "instructor": "Prof. Edith CH Ngai",
+   "dateNote": "",
+   "title": "Distributed systems",
+   "page": 7,
+   "dates": []
+  }
+ ],
+ "ELEC6100": [
+  {
+   "day": "WED",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "",
+   "venue": "MW103",
+   "instructor": "Prof. YC Wu",
+   "dateNote": "",
+   "title": "Digital communications",
+   "page": 7,
+   "dates": []
+  }
+ ],
+ "ELEC6049": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "CYPP3",
+   "instructor": "Dr Yi Li",
+   "dateNote": "",
+   "title": "Digital system design techniques",
+   "page": 7,
+   "dates": []
+  }
+ ],
+ "ELEC6026": [
+  {
+   "day": "THU",
+   "start": "13:00",
+   "end": "16:00",
+   "section": "B",
+   "venue": "CPD-LG.07",
+   "instructor": "Prof. SC Chan",
+   "dateNote": "",
+   "title": "Digital signal processing",
+   "page": 7,
+   "dates": []
+  }
+ ],
+ "ELEC6027": [
+  {
+   "day": "THU",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "B",
+   "venue": "MWT7",
+   "instructor": "Dr Albert TL Lee",
+   "dateNote": "",
+   "title": "Integrated circuit systems design",
+   "page": 7,
+   "dates": []
+  }
+ ],
+ "ELEC6106": [
+  {
+   "day": "FRI",
+   "start": "13:00",
+   "end": "16:00",
+   "section": "",
+   "venue": "MB121",
+   "instructor": "Prof. Jingao Xu",
+   "dateNote": "",
+   "title": "From AI software to hardware: an introduction of machine learning and EDA",
+   "page": 7,
+   "dates": []
+  }
+ ],
+ "ELEC7088": [
+  {
+   "day": "FRI",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "",
+   "venue": "KK201 KK202",
+   "instructor": "Dr Wilton WT Fok / Ms Carol Y Chen / Mr HH Au-yeung",
+   "dateNote": "(12.03.2027)",
+   "title": "Artificial intelligence computing by edge processor",
+   "page": 7,
+   "dates": [
+    "2027-03-12"
+   ]
+  }
+ ],
+ "ELEC6008": [
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "B",
+   "venue": "CYPP3",
+   "instructor": "Dr Vincent CH Ho",
+   "dateNote": "",
+   "title": "Pattern recognition and machine learning",
+   "page": 8,
+   "dates": []
+  }
+ ],
+ "ELEC7055": [
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "LE9",
+   "instructor": "Ir B.K. Mak",
+   "dateNote": "",
+   "title": "Power Distribution Systems",
+   "page": 8,
+   "dates": []
+  }
+ ],
+ "ELEC7089": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "KKLG106",
+   "instructor": "Dr Vincent WL Tam",
+   "dateNote": "",
+   "title": "Human-computer interaction for AI/ML applications",
+   "page": 8,
+   "dates": []
+  }
+ ],
+ "ELEC7456": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "EH101",
+   "instructor": "Ir Prof. Geoffrey L Chan / Dr Edward WC Lo",
+   "dateNote": "",
+   "title": "Advanced power system operation",
+   "page": 8,
+   "dates": []
+  }
+ ],
+ "ELEC6603": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "C",
+   "venue": "Lecture room 2, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Dr. Vincent Wong / Mr. Anthony Ngai",
+   "dateNote": "",
+   "title": "Success in industrial entrepreneurship",
+   "page": 8,
+   "dates": []
+  }
+ ],
+ "ELEC7014": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "EH102 CB101",
+   "instructor": "Ir KF Chan / Ir Dr George CK Wong",
+   "dateNote": "(28.01.2027, 04.02.2027)",
+   "title": "Building information modelling for E&M engineers",
+   "page": 8,
+   "dates": [
+    "2027-01-28",
+    "2027-02-04"
+   ]
+  }
+ ],
+ "ELEC7405": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "LE9",
+   "instructor": "Dr KM Leung",
+   "dateNote": "",
+   "title": "Advanced signaling systems for railway",
+   "page": 8,
+   "dates": []
+  }
+ ],
+ "ELEC7470": [
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "MB237",
+   "instructor": "Dr Daniel YC Cheng",
+   "dateNote": "",
+   "title": "Advanced optimization and control strategies in modern power systems",
+   "page": 8,
+   "dates": []
+  }
+ ],
+ "ELEC7023": [
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "M",
+   "venue": "CPD-3.41",
+   "instructor": "Dr Wilton WT Fok / Ms Carol Y Chen",
+   "dateNote": "(18.01.2027, 01.02.2027, 15.02.2027, 22.02.2027, 01.03.2027, 08.03.2027)",
+   "title": "Capstone Workshop (Edge computing device programming for AI projects)",
+   "page": 9,
+   "dates": [
+    "2027-01-18",
+    "2027-02-01",
+    "2027-02-15",
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-08"
+   ]
+  },
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "O",
+   "venue": "CB603",
+   "instructor": "Dr Jason Chow",
+   "dateNote": "(18.01.2027, 25.01.2027, 01.02.2027, 15.02.2027, 22.02.2027, 01.03.2027)",
+   "title": "Capstone Workshop (Power Systems)",
+   "page": 9,
+   "dates": [
+    "2027-01-18",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-15",
+    "2027-02-22",
+    "2027-03-01"
+   ]
+  },
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "P",
+   "venue": "CB-LG205",
+   "instructor": "Dr Albert TL Lee",
+   "dateNote": "(20.01.2027, 27.01.2027, 03.02.2027, 17.02.2027, 24.02.2027, 03.03.2027)",
+   "title": "Capstone Workshop (Power Electronics)",
+   "page": 9,
+   "dates": [
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24",
+    "2027-03-03"
+   ]
+  }
+ ],
+ "ELEC7408": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE8",
+   "instructor": "Ir CL Leung / Dr Andrew HC Wu",
+   "dateNote": "",
+   "title": "Power, control and signalling facilities for high-speed trains",
+   "page": 9,
+   "dates": []
+  }
+ ],
+ "ELEC7085": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "MWT5",
+   "instructor": "Dr Jacky CW Lam",
+   "dateNote": "",
+   "title": "Advanced satellite engineering and new space economy",
+   "page": 9,
+   "dates": []
+  }
+ ],
+ "ELEC7043": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "B",
+   "venue": "MWT1",
+   "instructor": "Prof. Xiaojuan Qi",
+   "dateNote": "",
+   "title": "Digital image processing and computer vision",
+   "page": 9,
+   "dates": []
+  }
+ ],
+ "EMEE7003": [
+  {
+   "day": "SAT",
+   "start": "10:00",
+   "end": "12:30",
+   "section": "E",
+   "venue": "CB-LG205",
+   "instructor": "Dr KH Lam",
+   "dateNote": "(23.01.2027, 30.01.2027, 13.02.2027, 20.02.2027, 27.02.2027, 06.03.2027)",
+   "title": "Capstone Workshop (RE Simulations)",
+   "page": 10,
+   "dates": [
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-13",
+    "2027-02-20",
+    "2027-02-27",
+    "2027-03-06"
+   ]
+  },
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "F",
+   "venue": "CB-LG205",
+   "instructor": "Dr Albert TL Lee",
+   "dateNote": "(20.01.2027, 27.01.2027, 03.02.2027, 17.02.2027, 24.02.2027,03.03.2027)",
+   "title": "Capstone Workshop (Power Electronics)",
+   "page": 10,
+   "dates": [
+    "2027-01-20",
+    "2027-01-27",
+    "2027-02-03",
+    "2027-02-17",
+    "2027-02-24",
+    "2027-03-03"
+   ]
+  }
+ ],
+ "EMEE6010": [
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "LE3",
+   "instructor": "Dr KH Lam",
+   "dateNote": "",
+   "title": "Electricity quality and energy efficiency",
+   "page": 10,
+   "dates": []
+  }
+ ],
+ "EMEE6002": [
+  {
+   "day": "TUE",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "C",
+   "venue": "Lecture room 1&2, MSc Student Commons, 6/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Dr Wilton WT Fok / Dr Albert TL Lee",
+   "dateNote": "",
+   "title": "Sustainability and climate change",
+   "page": 10,
+   "dates": []
+  }
+ ],
+ "EMEE6004": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "CPD-LG.10",
+   "instructor": "Dr Raymond CL Fong / Prof. KY Chan",
+   "dateNote": "",
+   "title": "Energy conservation and management",
+   "page": 10,
+   "dates": []
+  }
+ ],
+ "EMEE6006": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "MW103",
+   "instructor": "Prof. PCY Chow / Prof. Dong-Myeong Shin",
+   "dateNote": "",
+   "title": "Renewable energy technology II: Advanced",
+   "page": 10,
+   "dates": []
+  }
+ ],
+ "EMEE7014": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "EH102",
+   "instructor": "Ir KF Chan / Ir Dr George CK Wong",
+   "dateNote": "",
+   "title": "Building information modelling for E&M engineers",
+   "page": 11,
+   "dates": []
+  }
+ ],
+ "ICES7010": [
+  {
+   "day": "MON",
+   "start": "18:00",
+   "end": "18:50",
+   "section": "",
+   "venue": "LE9",
+   "instructor": "Prof. Shiming Zhang",
+   "dateNote": "",
+   "title": "Flexible electronics technology",
+   "page": 12,
+   "dates": []
+  },
+  {
+   "day": "WED",
+   "start": "09:00",
+   "end": "10:50",
+   "section": "",
+   "venue": "LE9",
+   "instructor": "Prof. Shiming Zhang",
+   "dateNote": "",
+   "title": "Flexible electronics technology",
+   "page": 12,
+   "dates": []
+  }
+ ],
+ "ICES7003": [
+  {
+   "day": "MON",
+   "start": "13:00",
+   "end": "16:00",
+   "section": "",
+   "venue": "Lecture room 1, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Prof. Darong Hunag",
+   "dateNote": "",
+   "title": "Computer system architecture",
+   "page": 12,
+   "dates": []
+  }
+ ],
+ "ICES7005": [
+  {
+   "day": "TUE",
+   "start": "13:00",
+   "end": "16:00",
+   "section": "",
+   "venue": "Lecture room 1, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Prof. Qiang Li",
+   "dateNote": "",
+   "title": "Advanced power electronics technology",
+   "page": 12,
+   "dates": []
+  }
+ ],
+ "ICES7006": [
+  {
+   "day": "WED",
+   "start": "13:00",
+   "end": "15:30",
+   "section": "",
+   "venue": "MB103",
+   "instructor": "Prof. Can Li",
+   "dateNote": "",
+   "title": "Integrated memory device technology",
+   "page": 12,
+   "dates": []
+  }
+ ],
+ "ICES7004": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "A",
+   "venue": "Lecture room 2, MSc Student Commons, 8/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Dr Albert TL Lee / Dr David CW Ng",
+   "dateNote": "",
+   "title": "Power management integrated circuit",
+   "page": 13,
+   "dates": []
+  },
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "B",
+   "venue": "Lecture room 2, MSc Student Commons, 6/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Dr Albert TL Lee / Dr David CW Ng",
+   "dateNote": "",
+   "title": "Power management integrated circuit",
+   "page": 13,
+   "dates": []
+  }
+ ],
+ "ICES7002": [
+  {
+   "day": "FRI",
+   "start": "19:30",
+   "end": "22:00",
+   "section": "",
+   "venue": "Lecture room 1&2, MSc Student Commons, 6/F, Pacific Plaza, 418 Des Voeux Road West, Sai Ying Pun",
+   "instructor": "Dr David CW Ng",
+   "dateNote": "",
+   "title": "Mixed-signal integrated circuit",
+   "page": 13,
+   "dates": []
+  }
+ ],
+ "DASE7140": [
+  {
+   "day": "SAT",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "C",
+   "venue": "MB167",
+   "instructor": "Dr. SJ Qin",
+   "dateNote": "",
+   "title": "Machine learning and applications",
+   "page": "14+16",
+   "dates": []
+  }
+ ],
+ "DASE7034": [
+  {
+   "day": "SAT",
+   "start": "14:30",
+   "end": "17:30",
+   "section": "C",
+   "venue": "CBA",
+   "instructor": "Dr JW Wang",
+   "dateNote": "",
+   "title": "Operational research",
+   "page": 14,
+   "dates": []
+  },
+  {
+   "day": "SAT",
+   "start": "14:30",
+   "end": "17:30",
+   "section": "C",
+   "venue": "CBA",
+   "instructor": "Dr JW Wang",
+   "dateNote": "2027-03-13",
+   "title": "Operational research",
+   "page": 15,
+   "dates": [
+    "2027-03-13"
+   ]
+  },
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "C",
+   "venue": "CYCP1",
+   "instructor": "Dr JW Wang",
+   "dateNote": "2027-03-11",
+   "title": "Operational research",
+   "page": 15,
+   "dates": [
+    "2027-03-11"
+   ]
+  },
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "C",
+   "venue": "CYCP1",
+   "instructor": "Dr JW Wang",
+   "dateNote": "2027-03-12",
+   "title": "Operational research",
+   "page": 15,
+   "dates": [
+    "2027-03-12"
+   ]
+  }
+ ],
+ "DASE7902": [
+  {
+   "day": "MON",
+   "start": "15:00",
+   "end": "18:00",
+   "section": "B",
+   "venue": "HW103",
+   "instructor": "Mr. Bill Chan",
+   "dateNote": "",
+   "title": "Project management",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7337": [
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "KKLG109",
+   "instructor": "Prof. Y Cheng",
+   "dateNote": "",
+   "title": "Operational risk management",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7143": [
+  {
+   "day": "TUE",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "B",
+   "venue": "HW101",
+   "instructor": "Prof. SY Hu",
+   "dateNote": "",
+   "title": "The internet of things",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7251": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "KK202",
+   "instructor": "Mr. D Meyer",
+   "dateNote": "",
+   "title": "Fundamentals of law for logistics",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7505": [
+  {
+   "day": "WED",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "",
+   "venue": "MWT7",
+   "instructor": "Prof. C Sun",
+   "dateNote": "",
+   "title": "Intelligent unmanned systems",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7119": [
+  {
+   "day": "WED",
+   "start": "14:00",
+   "end": "17:00",
+   "section": "B",
+   "venue": "HW106",
+   "instructor": "Dr SH Choi",
+   "dateNote": "",
+   "title": "Digital enterprises and e-Commerce",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7909": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "",
+   "venue": "KK202",
+   "instructor": "Mr. Bill Chan",
+   "dateNote": "",
+   "title": "Quality management",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7222": [
+  {
+   "day": "THU",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "",
+   "venue": "MSc Student Commons - 801",
+   "instructor": "Prof. FN Zhang",
+   "dateNote": "",
+   "title": "Decision analytics in global logistics",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7142": [
+  {
+   "day": "THU",
+   "start": "14:00",
+   "end": "17:00",
+   "section": "B",
+   "venue": "MSc Student Commons - 801",
+   "instructor": "Prof. SC Lin",
+   "dateNote": "",
+   "title": "Advanced computational methods",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7015": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "C",
+   "venue": "MWT6",
+   "instructor": "Mr. Wilson Chow",
+   "dateNote": "",
+   "title": "Engineering economics and finance",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7128": [
+  {
+   "day": "FRI",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "",
+   "venue": "HW103",
+   "instructor": "Prof. CKL Or",
+   "dateNote": "",
+   "title": "Human factors engineering",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7158": [
+  {
+   "day": "FRI",
+   "start": "14:00",
+   "end": "17:00",
+   "section": "",
+   "venue": "HW106",
+   "instructor": "Prof. X Li",
+   "dateNote": "",
+   "title": "Human-computer interaction",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7341": [
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "B",
+   "venue": "KKLG109",
+   "instructor": "Mr. N Xu",
+   "dateNote": "",
+   "title": "Technology innovation and entrepreneurship",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7020": [
+  {
+   "day": "WED",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "C",
+   "venue": "CPD-LG.08",
+   "instructor": "Dr JWC Ng",
+   "dateNote": "",
+   "title": "Supply chain management",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7141": [
+  {
+   "day": "THU",
+   "start": "14:00",
+   "end": "17:00",
+   "section": "B",
+   "venue": "HW103 & HW101 (lab session)",
+   "instructor": "Prof. RY Zhong",
+   "dateNote": "",
+   "title": "Advanced digital twin and applications",
+   "page": 14,
+   "dates": []
+  }
+ ],
+ "DASE7504": [
+  {
+   "day": "MON",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "",
+   "venue": "HW103 & HW104B",
+   "instructor": "Dr. Benny Lo",
+   "dateNote": "",
+   "title": "Human-robot collaboration",
+   "page": 16,
+   "dates": []
+  }
+ ],
+ "DASE7503": [
+  {
+   "day": "MON",
+   "start": "15:00",
+   "end": "18:00",
+   "section": "C",
+   "venue": "HW104A & B, HW105 & HW106",
+   "instructor": "Dr. HH Cheung",
+   "dateNote": "",
+   "title": "Robotic systems integration",
+   "page": 16,
+   "dates": []
+  }
+ ],
+ "DASE7502": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "C",
+   "venue": "HW101 & HW104A & B",
+   "instructor": "Prof. J Liu",
+   "dateNote": "",
+   "title": "Robot sensing and intelligence",
+   "page": 16,
+   "dates": []
+  }
+ ],
+ "DASE7139": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "22:00",
+   "section": "B",
+   "venue": "HW103, HW104A &B, HW105 & HW106",
+   "instructor": "Dr. JC Chen",
+   "dateNote": "",
+   "title": "Cyber-physical systems",
+   "page": 16,
+   "dates": []
+  }
+ ],
+ "DASE7501": [
+  {
+   "day": "THU",
+   "start": "10:00",
+   "end": "13:00",
+   "section": "C",
+   "venue": "HW103 & HW104A & B, HW105 & HW106",
+   "instructor": "Prof. HP Chen",
+   "dateNote": "",
+   "title": "Robot modelling, planning and control",
+   "page": 16,
+   "dates": []
+  }
+ ],
+ "IDAT7213": [
+  {
+   "day": "SAT",
+   "start": "10:00",
+   "end": "12:30",
+   "section": "",
+   "venue": "CYPP3",
+   "instructor": "Prof. Fu Zhang; Prof. Liuping Wang",
+   "dateNote": "",
+   "title": "UAV design, navigation and control subclass 2A",
+   "page": 17,
+   "dates": []
+  },
+  {
+   "day": "MON",
+   "start": "15:00",
+   "end": "17:30",
+   "section": "",
+   "venue": "31/F, HK Plaza",
+   "instructor": "Dr. Ziqing Ma",
+   "dateNote": "",
+   "title": "UAV design, navigation and control subclass 2B",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "IDAT7221": [
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "CPD-LG.09",
+   "instructor": "Dr. C.K. Chan",
+   "dateNote": "",
+   "title": "Data analytics and artificial intelligence for design engineering and business",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "URBA6002": [
+  {
+   "day": "MON",
+   "start": "15:00",
+   "end": "17:00",
+   "section": "",
+   "venue": "LE1",
+   "instructor": "Prof. Zhan Zhao, Dr. Jun Ma",
+   "dateNote": "",
+   "title": "Urban Big Data Analytics",
+   "page": 17,
+   "dates": []
+  },
+  {
+   "day": "WED",
+   "start": "15:00",
+   "end": "17:00",
+   "section": "",
+   "venue": "TT403",
+   "instructor": "Prof. Zhan Zhao, Dr. Jun Ma",
+   "dateNote": "",
+   "title": "Urban Big Data Analytics",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "URBA6009": [
+  {
+   "day": "MON",
+   "start": "15:00",
+   "end": "17:00",
+   "section": "",
+   "venue": "LE1",
+   "instructor": "Dr. Jun Ma",
+   "dateNote": "",
+   "title": "Artificial Intelligence for Future Cities",
+   "page": 17,
+   "dates": []
+  },
+  {
+   "day": "WED",
+   "start": "15:00",
+   "end": "17:00",
+   "section": "",
+   "venue": "TT403",
+   "instructor": "Dr. Jun Ma",
+   "dateNote": "",
+   "title": "Artificial Intelligence for Future Cities",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "IDAT7212": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE5",
+   "instructor": "Dr. Z. Ali",
+   "dateNote": "",
+   "title": "Mechatronic systems engineering",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "TDLL6332": [
+  {
+   "day": "TUE",
+   "start": "18:30",
+   "end": "21:30",
+   "section": "",
+   "venue": "Room 206, Runme Shaw Building",
+   "instructor": "Dr. Chad Kwong",
+   "dateNote": "",
+   "title": "Digital resources for learning",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "IDAT7225": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "KK102",
+   "instructor": "Prof. Zhongliang Jiang",
+   "dateNote": "",
+   "title": "Fundamentals of AI for object detection and classification",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "IDAT7218": [
+  {
+   "day": "THU",
+   "start": "14:00",
+   "end": "16:30",
+   "section": "",
+   "venue": "31/F, HK Plaza",
+   "instructor": "Dr. Z. Ali",
+   "dateNote": "",
+   "title": "Advanced topics in innovative design and technology B",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "IDAT7211": [
+  {
+   "day": "THU",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "",
+   "venue": "CPD-LG.07",
+   "instructor": "Dr. Carman Xiaoyan Yu",
+   "dateNote": "",
+   "title": "Innovation and R&D principle",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "IDAT7220": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "KK201",
+   "instructor": "Mr. Donn Gonda",
+   "dateNote": "",
+   "title": "STEM education",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "IDAT7214": [
+  {
+   "day": "FRI",
+   "start": "15:00",
+   "end": "17:30",
+   "section": "",
+   "venue": "CBA",
+   "instructor": "Dr. Z. Ali",
+   "dateNote": "",
+   "title": "Advanced technologies and materials for product development",
+   "page": 17,
+   "dates": []
+  }
+ ],
+ "TDLL6333": [
+  {
+   "day": "MON",
+   "start": "18:30",
+   "end": "21:30",
+   "section": "",
+   "venue": "Room 104, Runme Shaw Building",
+   "instructor": "Mr Thomas Underwood",
+   "dateNote": "",
+   "title": "Mobile and ubiquitous technology in education",
+   "page": 18,
+   "dates": []
+  }
+ ],
+ "LATX7524": [
+  {
+   "day": "MON",
+   "start": "13:00",
+   "end": "15:30",
+   "section": "",
+   "venue": "CYPP3",
+   "instructor": "Prof. Chuyu Wei, Prof. K.Y. Chan",
+   "dateNote": "",
+   "title": "Aviation power system",
+   "page": 19,
+   "dates": []
+  }
+ ],
+ "LATX7511": [
+  {
+   "day": "TUE",
+   "start": "",
+   "end": "",
+   "section": "",
+   "venue": "Refer to Moodle Page (SFEC5208 & SFEC5209)",
+   "instructor": "Centre for Applied English Studies",
+   "dateNote": "",
+   "title": "Effective English",
+   "page": 19,
+   "dates": []
+  }
+ ],
+ "LATX7515": [
+  {
+   "day": "TUE",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "",
+   "venue": "801A + 801B, MSc Student Commons",
+   "instructor": "Dr. Ming Wang, Prof. Zhiqiang Li",
+   "dateNote": "",
+   "title": "Aeronautical materials and manufacturing",
+   "page": 19,
+   "dates": []
+  }
+ ],
+ "LATX7519": [
+  {
+   "day": "WED",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "",
+   "venue": "801A + 801B, MSc Student Commons",
+   "instructor": "Dr Alex Zhicheng Huang (Law)",
+   "dateNote": "",
+   "title": "Law and governance of the low-altitude economy",
+   "page": 19,
+   "dates": []
+  }
+ ],
+ "LATX7526": [
+  {
+   "day": "THU",
+   "start": "16:00",
+   "end": "19:00",
+   "section": "",
+   "venue": "CYPP4",
+   "instructor": "Prof. Penghao Duan",
+   "dateNote": "",
+   "title": "Aerial vehicle design by simulation and AI",
+   "page": 19,
+   "dates": []
+  }
+ ],
+ "MECH7014": [
+  {
+   "day": "SAT",
+   "start": "10:00",
+   "end": "12:30",
+   "section": "",
+   "venue": "WLGH",
+   "instructor": "Dr. K. M. Leung",
+   "dateNote": "",
+   "title": "Railway engineering – metro and high- speed rail",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH7015": [
+  {
+   "day": "SAT",
+   "start": "14:00",
+   "end": "16:30",
+   "section": "",
+   "venue": "MWT2",
+   "instructor": "Dr. K. M. Leung",
+   "dateNote": "",
+   "title": "Rail accident investigation and derailment",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH6034": [
+  {
+   "day": "MON",
+   "start": "15:00",
+   "end": "17:30",
+   "section": "",
+   "venue": "RHT",
+   "instructor": "Prof. Y.H. Chen",
+   "dateNote": "",
+   "title": "Computer-aided product development (CAPD) subclass 2A",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH7017": [
+  {
+   "day": "MON",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE2",
+   "instructor": "Prof. Liuping Wang",
+   "dateNote": "",
+   "title": "Robotic control",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH7010": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "KK201",
+   "instructor": "Prof. Y.H. Chen, Prof. Fu Zhang",
+   "dateNote": "",
+   "title": "Contemporary robotics",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH7028": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "801A + 801B, MSc Student Commons",
+   "instructor": "Prof. Chuyu Wei",
+   "dateNote": "",
+   "title": "Sustainable combustion and energy systems",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH6010": [
+  {
+   "day": "WED",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "",
+   "venue": "CBC",
+   "instructor": "Prof. Yue Chen, Prof. Y. Lu",
+   "dateNote": "",
+   "title": "Service behavior of materials",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH7027": [
+  {
+   "day": "WED",
+   "start": "16:00",
+   "end": "18:30",
+   "section": "",
+   "venue": "31/F, HK Plaza",
+   "instructor": "Prof. Weixin Song",
+   "dateNote": "",
+   "title": "Material characterization fundamentals",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH7011": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "CPD-LG.10",
+   "instructor": "Prof. Chuyu Wei, Prof. Zhou Yihao",
+   "dateNote": "",
+   "title": "Applied thermodynamics and power plant technology",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH7023": [
+  {
+   "day": "THU",
+   "start": "15:00",
+   "end": "17:30",
+   "section": "",
+   "venue": "WLGH",
+   "instructor": "Prof. Weixin Song",
+   "dateNote": "",
+   "title": "Battery technology",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH7030": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "CBA",
+   "instructor": "Prof. Penghao Duan, Prof. C.H. Liu",
+   "dateNote": "",
+   "title": "Intelligent computation for aerodynamics and structural mechanics",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH7029": [
+  {
+   "day": "FRI",
+   "start": "15:00",
+   "end": "17:30",
+   "section": "",
+   "venue": "CPD-LG.10",
+   "instructor": "Prof. LX Huang, Prof. Dong Yang, Dr. Tang Tianquan",
+   "dateNote": "",
+   "title": "Aeroacoustics and noise control with machine learning",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MECH6046": [
+  {
+   "day": "FRI",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "MWT1",
+   "instructor": "Prof. Dong-Myeong Shin, Prof. Lizhi Xu",
+   "dateNote": "",
+   "title": "Microsystems for energy, biomedical and consumer electronics applications",
+   "page": 20,
+   "dates": []
+  }
+ ],
+ "MEST7416": [
+  {
+   "day": "SAT",
+   "start": "10:00",
+   "end": "12:30",
+   "section": "",
+   "venue": "KK101",
+   "instructor": "Dr. Cuiping Zhang",
+   "dateNote": "",
+   "title": "Advanced topics in microelectronics technologies A",
+   "page": 21,
+   "dates": []
+  }
+ ],
+ "MEST7422": [
+  {
+   "day": "TUE",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "KK102",
+   "instructor": "Dr. Cuiping Zhang",
+   "dateNote": "",
+   "title": "Semiconductors sensors and detectors",
+   "page": 21,
+   "dates": []
+  }
+ ],
+ "MEST7413": [
+  {
+   "day": "WED",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "LE5",
+   "instructor": "Dr. Junqiu Zhang",
+   "dateNote": "",
+   "title": "Semiconductor devices",
+   "page": 21,
+   "dates": []
+  }
+ ],
+ "MEST7414": [
+  {
+   "day": "THU",
+   "start": "19:00",
+   "end": "21:30",
+   "section": "",
+   "venue": "KK101",
+   "instructor": "Professor Lizhi Xu, Prof. W.D. Li",
+   "dateNote": "",
+   "title": "Advanced micro/nano fabrication",
+   "page": 21,
+   "dates": []
+  }
+ ]
+}

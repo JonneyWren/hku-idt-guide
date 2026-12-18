@@ -5,7 +5,9 @@
 // 数据源 3:2026-Sem1-CDS.pdf(CDS 学院 2026-27 第一学期课表,2026-08-28 版)
 // 数据源 4:selection2.pdf(2026-27 第二学期在线选课课程清单,共 105 门 / 108 个班次,
 //          含代码 / 分类 / 班次 / 学分 / 英文课名,# 为第二学期密集课程)
-// 数据源 5:2026-27 class_timetable_20260902.xlsx(2026-09-02 版全校课表)——第二学期上课时间暂以本版本为准
+// 数据源 5:2026-Sem2-Engg.pdf(工学院 2026-27 第二学期全院课表,2026-12-17 版)
+// 数据源 6:2026-Sem2-CDS.pdf(CDS 学院 2026-27 第二学期课表,2026-12-17 版)
+// 数据源 7:2026-27 class_timetable_20260902.xlsx(2026-09-02 版全校课表)——仅用于正式课表未列出的密集课程
 // 生成时间:2026-08-04;2026-08-27 按官方选课系统快照补入跨系选修 4 门:
 //          COMP7309 / COMP7507 / COMP7508 / COMP7104(均为第一学期 A 班,6 学分)
 // 2026-08-28 按 CDS 学院课表补入 IDT 专属 List B (Discipline Elective) 课程 4 门:
@@ -16,6 +18,9 @@
 //          两学期清单均列出的 30 门改为 semester: '1&2'(班次取并集);DASE7154 / DASE7155 / DASE7212
 //          为第二学期密集课程,semester 改为 '2';删除清单中不存在的 IDAT7223 / IDAT7219,
 //          以及「第二学期课表待公布」「第一轮选课已截止」等已失效附注。
+// 2026-12-18 按官方第二学期课表(数据源 5 / 6)重建 timetable.js 的 term:2 行:补齐上课时间与地点,
+//          修正 9.2 版课表的差异,并按课表 Remarks 补入 CDS 课程各自的加退选时段;
+//          DASE7154 / DASE7155 / DASE7212 未列入工学院课表,时间地点仍取 2026-09-02 版全校课表。
 //
 // 字段说明:
 //   list: 'A' = List A 学科核心课, 'B' = List B 学科选修课,
@@ -132,14 +137,14 @@ export const COURSES = [
     code: 'COMP7503', title: 'Multimedia technologies', titleZh: '多媒体技术', zhOfficial: false,
     list: 'B', credits: 6, semester: '2', sections: ['B'],
     desc: '',
-    note: '',
+    note: 'CDS 学院为 MSc(Eng)(IDT) 学生保留少量名额,选课须经该学院审批,名额优先给 MSc(CompSc)/MSc(ECom&IComp)/MSc(FTDA) 学生。本课程 B 班加退选时段 2027-01-18 至 01-31,以课程特定时间办理(官方 CDS 第二学期课表 2026-12-17)。',
     prereq: '', exclusive: '', cef: false, isNew2026: false, movedToB2026: false
   },
   {
     code: 'COMP7901', title: 'Legal protection of digital property', titleZh: '数字财产法律保护', zhOfficial: false,
     list: 'B', credits: 6, semester: '2', sections: ['A'],
     desc: '',
-    note: '',
+    note: 'CDS 学院为 MSc(Eng)(IDT) 学生保留少量名额,选课须经该学院审批,名额优先给 MSc(CompSc)/MSc(ECom&IComp)/MSc(FTDA) 学生。本课程 A 班加退选时段 2027-01-11 至 01-18,早于其他课程,以课程特定时间办理(官方 CDS 第二学期课表 2026-12-17)。',
     prereq: '', exclusive: '', cef: false, isNew2026: false, movedToB2026: false
   },
   {
@@ -667,7 +672,7 @@ export const COURSES = [
     code: 'COMP7507', title: 'Visualization and visual analytics', titleZh: '可视化与视觉分析', zhOfficial: false,
     list: 'XD', credits: 6, semester: '1&2', sections: ['A', 'B'],
     desc: '',
-    note: '',
+    note: 'CDS 学院为 MSc(Eng)(IDT) 学生保留少量名额,选课须经该学院审批,名额优先给 MSc(CompSc)/MSc(ECom&IComp)/MSc(FTDA) 学生。第二学期 B 班加退选时段 2027-01-18 至 02-13,以课程特定时间办理(官方 CDS 第二学期课表 2026-12-17)。',
     prereq: '', exclusive: '', cef: false, isNew2026: false, movedToB2026: false
   },
   {
@@ -688,7 +693,7 @@ export const COURSES = [
     code: 'COMP7308', title: 'Introduction to unmanned systems', titleZh: '无人系统导论', zhOfficial: false,
     list: 'XD', credits: 6, semester: '2', sections: ['A'],
     desc: '',
-    note: '',
+    note: 'CDS 学院为 MSc(Eng)(IDT) 学生保留少量名额,选课须经该学院审批,名额优先给 MSc(CompSc)/MSc(ECom&IComp)/MSc(FTDA) 学生。本课程 A 班加退选时段 2027-01-18 至 01-31,以课程特定时间办理(官方 CDS 第二学期课表 2026-12-17)。',
     prereq: '', exclusive: '', cef: false, isNew2026: false, movedToB2026: false
   },
   {
@@ -716,7 +721,7 @@ export const COURSES = [
     code: 'COMP7903', title: 'Digital investigation and forensics', titleZh: '数字调查与取证', zhOfficial: false,
     list: 'XD', credits: 6, semester: '2', sections: ['A'],
     desc: '',
-    note: '',
+    note: 'CDS 学院为 MSc(Eng)(IDT) 学生保留少量名额,选课须经该学院审批,名额优先给 MSc(CompSc)/MSc(ECom&IComp)/MSc(FTDA) 学生。本课程 A 班加退选时段 2027-01-18 至 01-31,以课程特定时间办理(官方 CDS 第二学期课表 2026-12-17)。',
     prereq: '', exclusive: '', cef: false, isNew2026: false, movedToB2026: false
   },
   {
@@ -800,14 +805,14 @@ export const COURSES = [
     code: 'DASE7154', title: 'Intelligent technologies for systems engineering A', titleZh: '系统工程智能技术 A', zhOfficial: false,
     list: 'XD', credits: 6, semester: '2', sections: ['A'],
     desc: '',
-    note: '第二学期密集课程(Intensive Course):2027 年 1 月 4 日至 1 月 15 日集中授课,官方第二学期选课清单以 # 标注。时间地点取自 2026-09-02 版课表,正式第二学期课表公布后以该课表为准。成绩与第二学期其他课程一并公布。',
+    note: '第二学期密集课程(Intensive Course):2027 年 1 月 4 日至 1 月 15 日集中授课,官方第二学期选课清单以 # 标注。工学院 2026-12-17 版第二学期课表未列出本课程,时间地点取 2026-09-02 版全校课表(2026-12-18 核对)。成绩与第二学期其他课程一并公布。',
     prereq: '', exclusive: '', cef: false, isNew2026: false, movedToB2026: false
   },
   {
     code: 'DASE7155', title: 'Intelligent technologies for systems engineering B', titleZh: '系统工程智能技术 B', zhOfficial: false,
     list: 'XD', credits: 6, semester: '2', sections: ['A'],
     desc: '',
-    note: '第二学期密集课程(Intensive Course):2027 年 1 月 4 日至 1 月 14 日集中授课,官方第二学期选课清单以 # 标注。时间地点取自 2026-09-02 版课表,正式第二学期课表公布后以该课表为准。',
+    note: '第二学期密集课程(Intensive Course):2027 年 1 月 4 日至 1 月 14 日集中授课,官方第二学期选课清单以 # 标注。工学院 2026-12-17 版第二学期课表未列出本课程,时间地点取 2026-09-02 版全校课表(2026-12-18 核对)。',
     prereq: '', exclusive: '', cef: false, isNew2026: false, movedToB2026: false
   },
   {
@@ -821,7 +826,7 @@ export const COURSES = [
     code: 'DASE7212', title: 'Physical internet', titleZh: '物理互联网', zhOfficial: false,
     list: 'XD', credits: 6, semester: '2', sections: ['A'],
     desc: '',
-    note: '第二学期密集课程(Intensive Course):2027 年 1 月 4 日至 1 月 15 日集中授课,官方第二学期选课清单以 # 标注。时间地点取自 2026-09-02 版课表,正式第二学期课表公布后以该课表为准。',
+    note: '第二学期密集课程(Intensive Course):2027 年 1 月 4 日至 1 月 15 日集中授课,官方第二学期选课清单以 # 标注。工学院 2026-12-17 版第二学期课表未列出本课程,时间地点取 2026-09-02 版全校课表(2026-12-18 核对)。',
     prereq: '', exclusive: '', cef: false, isNew2026: false, movedToB2026: false
   },
   {

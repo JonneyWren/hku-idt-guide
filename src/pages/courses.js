@@ -50,6 +50,9 @@ function toView(c, selection, ratings, term) {
   return {
     ...c, semText: semesterText(c.semester),
     timeText: timeSummary(c.code, term),
+    timeEmpty: c.semester === 'full' ? '🕒 全年项目,无固定上课时段'
+      : term === '2' ? '🕒 官方第二学期课表未列出排课'
+      : term === '1' ? '🕒 官方第一学期课表未列出排课' : '🕒 官方课表未列出排课',
     secText: labels.length ? labels.join('/') : (term ? '' : (c.sections || []).join('/')),
     ratingAvg: avg, ratingCount: rs.length, selected: selection.indexOf(c.code) >= 0
   };
@@ -91,7 +94,7 @@ function courseCard(c) {
         <div class="course-title">${c.titleZh}</div>
         <div class="course-en">${c.title}</div>
         <div class="course-meta">${c.list === 'training' ? '非学分必修活动' : c.credits + ' 学分'} · ${c.semText}${c.secText ? ' · 班次 ' + c.secText : ''}${c.cef ? ' · <span style="color:#b8741a">CEF 可报销</span>' : ''}</div>
-        <div class="course-time">${c.timeText ? '🕒 ' + c.timeText : c.semester === '1' ? '🕒 官方课表未列出排课' : '🕒 排课时间待定'}</div>
+        <div class="course-time">${c.timeText ? '🕒 ' + c.timeText : c.timeEmpty}</div>
         <div class="course-foot">
           <div>${c.ratingCount > 0 ? `<span class="star star-on">★</span> <span style="font-size:13px;font-weight:600;color:#f5a623;margin:0 4px">${c.ratingAvg}</span><span style="font-size:11px;color:#8a8f99">(${c.ratingCount} 条评价)</span>` : '<span style="font-size:11px;color:#8a8f99">暂无评价,去抢沙发</span>'}</div>
           <div class="select-btn ${c.selected ? 'selected' : ''}" data-toggle="${c.code}">${c.selected ? '已选 ✓' : '+ 选课'}</div>

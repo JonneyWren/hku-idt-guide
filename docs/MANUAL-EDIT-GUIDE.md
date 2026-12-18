@@ -59,10 +59,10 @@ GitHub Pages → https://jonneywren.github.io/hku-idt-guide/
 
 | 文件 | 行数 | 内容 |
 |------|------|------|
-| `src/data/courses.js` | ~883 行 | 课程库（116 门） |
-| `src/data/timetable.js` | ~379 行 | 排课表（143 条） |
-| `src/data/calendar.js` | ~37 行 | 校历事件 |
-| `miniprogram/data/calendar.js` | ~37 行 | 小程序校历（需同步） |
+| `src/data/courses.js` | ~1442 行 | 课程库（193 门，两学期选课清单 + CDS 课表课程 + 培训活动） |
+| `src/data/timetable.js` | ~745 行 | 排课表（191 门课程 / 294 条场次，term 1 与 term 2 分列） |
+| `src/data/calendar.js` | 42 行 | 校历事件 |
+| `miniprogram/data/calendar.js` | 49 行 | 小程序校历（需同步） |
 
 #### 生成工具（数据溯源）
 
@@ -71,6 +71,11 @@ GitHub Pages → https://jonneywren.github.io/hku-idt-guide/
 | `docs/archival/gen.cjs` | 数据生成器（从 JSON 生成 courses.js/timetable.js） |
 | `docs/archival/curriculum.json` | 课程清单原始数据 |
 | `docs/archival/merged-slots.json` | 排课原始数据 |
+| `docs/archival/extract-sem2-engg.py` | 解析《2026-Sem2-Engg.pdf》→ `sem2-engg-rows.json` |
+| `docs/archival/extract-sem2-cds.py` | 解析《2026-Sem2-CDS.pdf》→ `sem2-cds-rows.json` |
+| `docs/archival/apply-sem2-official.mjs` | 按两份官方课表重建 `timetable.js` 的 term:2 行（`--write` 才落盘） |
+| `docs/archival/check-sem2-official.mjs` | 逐条比对官方课表与 term:2 行，输出 `sem2-official-check.txt` |
+| `docs/archival/check-timetable-shape.mjs` | 校验排课表字段格式、重复行与日期区间 |
 
 #### 样式与页面
 
@@ -106,7 +111,7 @@ GitHub Pages → https://jonneywren.github.io/hku-idt-guide/
 3. **字段说明**
    | 字段 | 说明 |
    |------|------|
-   | `term` | 学期：1=Sem1，2=Sem2（第二学期时间取自 2026-09-02 版全校课表，正式课表公布后需复核）。课程的列表时间摘要、班次标签、星期计数、详情页分组、课表学期 Tab 全部按 `term` 取数，写错学期会导致两个学期界面互相串课 |
+   | `term` | 学期：1=Sem1，2=Sem2（第二学期时间取自 2026-12-17 版工学院与 CDS 学院课表；DASE7154 / DASE7155 / DASE7212 取 2026-09-02 版全校课表）。课程的列表时间摘要、班次标签、星期计数、详情页分组、课表学期 Tab 全部按 `term` 取数，写错学期会导致两个学期界面互相串课 |
    | `section` | 班次字母（A/B/C）；多时段无标注用 `''`；同时间同地点的并班写 `A/B` |
    | `day` | 星期：MON/TUE/WED/THU/FRI/SAT |
    | `start`/`end` | 24 小时制（如 `'19:00'`） |

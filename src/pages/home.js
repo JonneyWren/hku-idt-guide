@@ -89,7 +89,7 @@ export default function homePage() {
         · 课程库覆盖官方两学期在线选课清单,并收录 CDS 学院课表单独公布的计算机系课程:第一学期 ${sem1.length} 门、第二学期 ${sem2.length} 门,其中 ${both.length} 门两学期均开、${fullCount} 门全年进行(计入学年两个学期)<br>
         · 第一学期分五类:List A 学科核心课 ${cnt('A')} 门、List B 学科选修课 ${cnt('B')} 门、List C ${cnt('XC')} 门、List D ${cnt('XD')} 门、毕业论文 ${cnt('capstone')} 门<br>
         · 第二学期分四类:List A ${cnt2('A')} 门、List B ${cnt2('B')} 门、List C ${cnt2('XC')} 门、List D ${cnt2('XD')} 门,另含毕业论文 ${cnt2('capstone')} 门<br>
-        · 排课时间:第一学期取自工学院与 CDS 学院 2026-08-28 版课表;第二学期课表时间待定,暂以 2026-09-02 版全校课表为准,正式课表公布后更新<br>
+        · 排课时间:第一学期取自工学院与 CDS 学院 2026-08-28 版课表;第二学期取自两学院 2026-12-17 版课表,密集课程 DASE7154 / DASE7155 / DASE7212 未列入工学院课表,仍取 2026-09-02 版全校课表<br>
         · 另收录非学分必修培训活动 ${trainingCount} 条(英语工作坊、实验室安全培训讲座与考试),按学院公布的具体日期开展,不计入 72 学分<br>
         · 总学分要求统一为 72 学分(课程 48 + 毕业论文 24)
       </div>
@@ -104,7 +104,7 @@ export default function homePage() {
         <div style="font-size:12px;color:#00573f;font-weight:600;flex-shrink:0">${ev.days > 0 ? ev.days + ' 天后' : ev.days === 0 ? '今天' : '进行中'}</div>
       </div>
     `).join('')}
-    <div class="muted" style="text-align:center;padding:16px 20px 24px">数据来源:HKU 官方学年日历、两学期 MSc(Eng) 选课课程清单与课程时间表(第二学期时间以 2026-09-02 版课表为准);暂定节点以官方最终公布为准</div>
+    <div class="muted" style="text-align:center;padding:16px 20px 24px">数据来源:HKU 官方学年日历、两学期 MSc(Eng) 选课课程清单与课程时间表(第二学期为 2026-12-17 版工学院与 CDS 学院课表);暂定节点以官方最终公布为准</div>
   `;
 
   // Styles for entry cards

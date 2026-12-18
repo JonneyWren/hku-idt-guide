@@ -2,7 +2,7 @@
 // 第一学期关键日期为官方公布;第二学期选课/加退选取自工程学院 2026-12 发布的
 // 《Online Course Enrolment Schedule for MSc(Eng) Students》,为官方公布;
 // 其余第二学期节点按学年规律标注「暂定」,以官方最终公布为准(仅需修改本文件)。
-// CDS(计算机与数据科学学院)课程的加退选时段以其课表为准,可能与工学院窗口不同。
+// CDS(计算机与数据科学学院)课程按其 2026-12-17 版课表标注各自加退选时段(2027-01-11 至 02-13),与工学院窗口不同。
 // type: teaching 教学 / adddrop 选课加退选 / reading 阅读周 / revision 复习周 / exam 考试 / holiday 假期
 
 const EVENTS = [
@@ -19,7 +19,7 @@ const EVENTS = [
   { date: '2026-12-18', endDate: '2026-12-31', title: '第二学期硕士课程选课时间(Course Selection)', type: 'adddrop', tentative: false },
   { date: '2026-12-24', endDate: '2027-01-17', title: '圣诞及新年学期假', type: 'holiday', tentative: false },
   { date: '2027-01-18', endDate: '', title: '第二学期开学 · 首日授课', type: 'teaching', tentative: false },
-  { date: '2027-01-18', endDate: '2027-01-31', title: '第二学期加退选(Add/Drop)', type: 'adddrop', tentative: false },
+  { date: '2027-01-18', endDate: '2027-01-31', title: '第二学期加退选(Add/Drop) · CDS 课程另有特定时间', type: 'adddrop', tentative: false },
   { date: '2027-02-05', endDate: '2027-02-11', title: '农历新年假期', type: 'holiday', tentative: true },
   { date: '2027-02-16', endDate: '2027-02-21', title: '第二学期选课状态核对(有异动须上报)', type: 'adddrop', tentative: false },
   { date: '2027-02-22', endDate: '', title: '选课记录确认 · 准予参加考试', type: 'adddrop', tentative: false },

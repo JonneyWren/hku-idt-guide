@@ -1,0 +1,162 @@
+{
+ "COMP7308": [
+  {
+   "section": "A",
+   "title": "Introduction to unmanned COMP7308A Introduction to unmanned systems",
+   "n": 10,
+   "venue": "MWT1",
+   "instructor": "Prof. Jia Pan",
+   "remark": "Add/drop period: January 18 – 31, 2027",
+   "days": {
+    "6": 10
+   },
+   "times": [
+    [
+     "2:00pm",
+     "5:00pm",
+     10
+    ]
+   ],
+   "dates": [
+    "2027-01-23",
+    "2027-01-30",
+    "2027-02-13",
+    "2027-02-20",
+    "2027-02-27",
+    "2027-03-06",
+    "2027-03-20",
+    "2027-04-03",
+    "2027-04-10",
+    "2027-04-17"
+   ]
+  }
+ ],
+ "COMP7503": [
+  {
+   "section": "B",
+   "title": "Multimedia technologies COMP7503B Multimedia technologies",
+   "n": 10,
+   "venue": "MWT1",
+   "instructor": "Dr. Chi Man Liu",
+   "remark": "Add/drop period: January 18 – 31, 2027",
+   "days": {
+    "1": 10
+   },
+   "times": [
+    [
+     "7:00pm",
+     "10:00pm",
+     10
+    ]
+   ],
+   "dates": [
+    "2027-01-18",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-15",
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-15",
+    "2027-03-22",
+    "2027-04-12",
+    "2027-04-19"
+   ]
+  }
+ ],
+ "COMP7507": [
+  {
+   "section": "B",
+   "title": "Visualization and Visual COMP7507B Visualization and Visual Analytics",
+   "n": 10,
+   "venue": "KK102",
+   "instructor": "Dr. Loretta Choi",
+   "remark": "Add/drop period: January 18 – February 13, 2027",
+   "days": {
+    "6": 10
+   },
+   "times": [
+    [
+     "2:00pm",
+     "5:00pm",
+     10
+    ]
+   ],
+   "dates": [
+    "2027-01-30",
+    "2027-02-13",
+    "2027-02-20",
+    "2027-02-27",
+    "2027-03-06",
+    "2027-03-20",
+    "2027-04-03",
+    "2027-04-10",
+    "2027-04-17",
+    "2027-04-24"
+   ]
+  }
+ ],
+ "COMP7901": [
+  {
+   "section": "A",
+   "title": "Legal protection of digital COMP7901A Legal protection of digital property",
+   "n": 10,
+   "venue": "CDP-3.28",
+   "instructor": "Dr. Kevin Pun",
+   "remark": "Add/drop period: January 11 – 18, 2027",
+   "days": {
+    "1": 10
+   },
+   "times": [
+    [
+     "7:00pm",
+     "10:00pm",
+     10
+    ]
+   ],
+   "dates": [
+    "2027-01-11",
+    "2027-01-18",
+    "2027-01-25",
+    "2027-02-01",
+    "2027-02-15",
+    "2027-02-22",
+    "2027-03-01",
+    "2027-03-08",
+    "2027-03-15",
+    "2027-03-22"
+   ]
+  }
+ ],
+ "COMP7903": [
+  {
+   "section": "A",
+   "title": "Digital investigation and COMP7903A Digital investigation and forensics Notes: 1. MSc(Eng) students should follow the course-specific add/drop periods indicated in the Remarks column. 2. Limited quota are reserved for MSc(Eng) students in the courses. Enrolment is subject to approval by the School of Computing and Data Science. 3 . Priority is given to MSc(CompSc)/MSc(ECom&IComp)/MSc(FTDA) students who have the courses listed as disciplinary courses in their syllabuses. No MSc(Eng) students may be approved to enroll if the quota could not meet the demand from MSc(CompSc)/MSc(ECom&IComp)/MSc(FTDA) students during the add/drop period. As of December 17, 2026",
+   "n": 10,
+   "venue": "LE4",
+   "instructor": "Dr. Michael Kwan",
+   "remark": "Add/drop period: January 18 – 31, 2027",
+   "days": {
+    "2": 10
+   },
+   "times": [
+    [
+     "7:00pm",
+     "10:00pm",
+     10
+    ]
+   ],
+   "dates": [
+    "2027-01-19",
+    "2027-01-26",
+    "2027-02-02",
+    "2027-02-16",
+    "2027-02-23",
+    "2027-03-02",
+    "2027-03-23",
+    "2027-03-30",
+    "2027-04-06",
+    "2027-04-13"
+   ]
+  }
+ ]
+}

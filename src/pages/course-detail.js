@@ -9,6 +9,8 @@ import { showToast } from '../components/toast.js';
 import { renderTabbar } from '../components/tabbar.js';
 
 let formRating = 5;
+// 工学院 2026-12-17 版第二学期课表未列出的密集课程,时间地点仍取 2026-09-02 版全校课表
+const SEM2_PROVISIONAL = ['DASE7154', 'DASE7155', 'DASE7212'];
 let formNickname = '';
 let formContent = '';
 
@@ -109,7 +111,7 @@ function render(code) {
           <span class="term-dot ${g.term === 1 ? 't1' : 't2'}"></span>
           <span class="term-name">${g.term === 1 ? '第一学期' : '第二学期'}</span>
           <span class="term-range">${g.sem.start} 至 ${g.sem.end}</span>
-          ${g.term === 2 ? '<span class="term-tbc">课表时间待定</span>' : ''}
+          ${g.term === 2 && SEM2_PROVISIONAL.includes(course.code) ? '<span class="term-tbc">工学院课表未列出,取 9.2 版全校课表</span>' : ''}
         </div>
         ${g.rows.map(s => `
         <div class="sec-item">
@@ -123,11 +125,11 @@ function render(code) {
         </div>`).join('')}
       `).join('')}
       ${course.note ? `<div class="note-box">${course.note}</div>` : ''}
-      <div style="margin-top:8px;font-size:10px;color:#8a8f99">${course.list === 'training' ? '数据取自学院公布的必修培训活动安排,场次日期与地点以学院最新通知为准' : `数据取自官方课表:第一学期为《MSc(Eng) Class Timetable 2026-27 Sem 1》(2026-08-28 版)${hasT2 ? ';第二学期课表时间待定,暂以 2026-09-02 版全校课表为准,正式课表公布后更新' : ''}。教师信息仅供参考且可能调整,以选课系统与开课院系公布为准`}</div>
+      <div style="margin-top:8px;font-size:10px;color:#8a8f99">${course.list === 'training' ? '数据取自学院公布的必修培训活动安排,场次日期与地点以学院最新通知为准' : `数据取自官方课表:${[hasT1 ? '第一学期为《MSc(Eng) Class Timetable 2026-27 Sem 1》(2026-08-28 版)' : '', hasT2 ? (SEM2_PROVISIONAL.includes(course.code) ? '第二学期未列入工学院课表,时间地点取 2026-09-02 版全校课表' : '第二学期为工学院与 CDS 学院 2026-12-17 版课表') : ''].filter(Boolean).join('; ')}。教师信息仅供参考且可能调整,以选课系统与开课院系公布为准`}</div>
     </div>` : `
     <div class="section-title">2026-27 开课安排</div>
     <div class="card">
-      <div style="font-size:12px;color:#5b5f66;line-height:1.8">${course.semester === '1' ? '官方第一学期课表未列出本课程的固定上课时段,请咨询开课院系。' : course.semester === 'full' ? '本课程为全年项目,无固定上课时段,安排以学院与导师通知为准。' : course.semester === '1&2' ? '官方课表未列出本课程的固定上课时段,请咨询开课院系。' : '2026-09-02 版课表未列出本课程的上课时段;第二学期课表时间待定,以官方第二学期课表公布为准。'}</div>
+      <div style="font-size:12px;color:#5b5f66;line-height:1.8">${course.semester === '1' ? '官方第一学期课表未列出本课程的固定上课时段,请咨询开课院系。' : course.semester === 'full' ? '本课程为全年项目,无固定上课时段,安排以学院与导师通知为准。' : course.semester === '1&2' ? '官方课表未列出本课程的固定上课时段,请咨询开课院系。' : '官方两学期课表均未列出本课程的固定上课时段,请咨询开课院系。'}</div>
       ${course.note ? `<div class="note-box">${course.note}</div>` : ''}
     </div>`}
     <div class="section-title">课程评价(${sum.count})</div>

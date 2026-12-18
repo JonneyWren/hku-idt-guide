@@ -1,0 +1,71 @@
+===== page 1 =====
+59 The University of Hong Kong
+73 School of Computing and Data Science
+103 Timetable of Courses offered to MSc(Eng) Students, 2026-27
+132 Second Semester, 2026-27
+151 Course code | Course name | Class | Venue | Professor | Remarks
+161 time
+171 COMP7308A Introduction to unmanned | MWT1 | Prof. Jia Pan
+172 23 Jan 2027 (Sat) 2:00pm - 5:00pm | Add/drop period:
+182 systems
+185 30 Jan 2027 (Sat) 2:00pm - 5:00pm | January 18 ? 31, 2027
+197 13 Feb 2027 (Sat) 2:00pm - 5:00pm
+210 20 Feb 2027 (Sat) 2:00pm - 5:00pm
+223 27 Feb 2027 (Sat) 2:00pm - 5:00pm
+235 6 Mar 2027 (Sat) 2:00pm - 5:00pm
+248 20 Mar 2027 (Sat) 2:00pm - 5:00pm
+261 3 Apr 2027 (Sat) 2:00pm - 5:00pm
+273 10 Apr 2027 (Sat) 2:00pm - 5:00pm
+285 17 Apr 2027 (Sat) 2:00pm - 5:00pm
+296 COMP7503B Multimedia technologies | MWT1 | Dr. Chi Man Liu
+297 18 Jan 2027 (Mon) 7:00pm - 10:00pm | Add/drop period:
+310 25 Jan 2027 (Mon) 7:00pm - 10:00pm | January 18 ? 31, 2027
+323 1 Feb 2027 (Mon) 7:00pm - 10:00pm
+335 15 Feb 2027 (Mon) 7:00pm - 10:00pm
+348 22 Feb 2027 (Mon) 7:00pm - 10:00pm
+361 1 Mar 2027 (Mon) 7:00pm - 10:00pm
+373 15 Mar 2027 (Mon) 7:00pm - 10:00pm
+386 22 Mar 2027 (Mon) 7:00pm - 10:00pm
+399 12 Apr 2027 (Mon) 7:00pm - 10:00pm
+411 19 Apr 2027 (Mon) 7:00pm - 10:00pm
+434 KK102
+435 COMP7507B Visualization and Visual | 30 Jan 2027 (Sat) 2:00pm - 5:00pm | Dr. Loretta Choi | Add/drop period:
+448 Analytics | 13 Feb 2027 (Sat) 2:00pm - 5:00pm | January 18 ?
+461 20 Feb 2027 (Sat) 2:00pm - 5:00pm | February 13, 2027
+473 27 Feb 2027 (Sat) 2:00pm - 5:00pm
+486 6 Mar 2027 (Sat) 2:00pm - 5:00pm
+499 20 Mar 2027 (Sat) 2:00pm - 5:00pm
+511 3 Apr 2027 (Sat) 2:00pm - 5:00pm
+524 10 Apr 2027 (Sat) 2:00pm - 5:00pm
+537 17 Apr 2027 (Sat) 2:00pm - 5:00pm
+549 24 Apr 2027 (Sat) 2:00pm - 5:00pm
+===== page 2 =====
+54 CDP-3.28
+56 COMP7901A Legal protection of digital | 11 Jan 2027 (Mon) 7:00pm - 10:00pm | Dr. Kevin Pun | Add/drop period:
+69 property | 18 Jan 2027 (Mon) 7:00pm - 10:00pm | January 11 ? 18, 2027
+81 25 Jan 2027 (Mon) 7:00pm - 10:00pm
+94 1 Feb 2027 (Mon) 7:00pm - 10:00pm
+106 15 Feb 2027 (Mon) 7:00pm - 10:00pm
+119 22 Feb 2027 (Mon) 7:00pm - 10:00pm
+132 1 Mar 2027 (Mon) 7:00pm - 10:00pm
+144 8 Mar 2027 (Mon) 7:00pm - 10:00pm
+157 15 Mar 2027 (Mon) 7:00pm - 10:00pm
+168 22 Mar 2027 (Mon) 7:00pm - 10:00pm
+179 LE4
+181 COMP7903A Digital investigation and | 19 Jan 2027 (Tue) 7:00pm - 10:00pm | Dr. Michael Kwan Add/drop period:
+194 forensics | 26 Jan 2027 (Tue) 7:00pm - 10:00pm | January 18 ? 31, 2027
+206 2 Feb 2027 (Tue) 7:00pm - 10:00pm
+219 16 Feb 2027 (Tue) 7:00pm - 10:00pm
+232 23 Feb 2027 (Tue) 7:00pm - 10:00pm
+244 2 Mar 2027 (Tue) 7:00pm - 10:00pm
+257 23 Mar 2027 (Tue) 7:00pm - 10:00pm
+270 30 Mar 2027 (Tue) 7:00pm - 10:00pm
+282 6 Apr 2027 (Tue) 7:00pm - 10:00pm
+294 13 Apr 2027 (Tue) 7:00pm - 10:00pm
+323 Notes:
+348 1. MSc(Eng) students should follow the course-specific add/drop periods indicated in the Remarks column.
+376 2. Limited quota are reserved for MSc(Eng) students in the courses. Enrolment is subject to approval by the School of Computing and Data Science.
+404 3 . Priority is given to MSc(CompSc)/MSc(ECom&IComp)/MSc(FTDA) students who have the courses listed as disciplinary courses in their syllabuses.
+421 No MSc(Eng) students may be approved to enroll if the quota could not meet the demand from MSc(CompSc)/MSc(ECom&IComp)/MSc(FTDA) students during
+436 the add/drop period.
+464 As of December 17, 2026
