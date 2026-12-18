@@ -26,6 +26,9 @@ function render(code) {
   const reviews = store.getReviews(code).map(r => ({ ...r, dateText: fmtDate(new Date(r.ts)) }));
   const sum = store.getRatingSummary(code);
   const selected = store.isSelected(code);
+  // 已加入课表的学期(取自课表时段),用于标出本课程实际选了哪个学期
+  const enrolledTerms = store.getSlots().filter(s => s.code === code && s.term)
+    .reduce((a, s) => (a.indexOf(s.term) < 0 ? a.concat(s.term) : a), []).sort();
   const semText = semesterText(course.semester);
   const sections = getSections(code);
   const stars = [1, 2, 3, 4, 5];
@@ -100,7 +103,7 @@ function render(code) {
         ${course.cef ? '<span class="hero-chip">CEF 可报销</span>' : ''}
         ${sum.count > 0 ? `<span class="hero-chip">★ ${sum.avg}(${sum.count})</span>` : ''}
       </div>
-      <div class="hero-btn ${selected ? 'selected' : ''}" id="toggle-select">${selected ? '已加入我的选课 ✓' : '+ 加入我的选课'}</div>
+      <div class="hero-btn ${selected ? 'selected' : ''}" id="toggle-select">${selected ? '已加入我的选课 ✓' + (enrolledTerms.length ? '(' + enrolledTerms.map(t => t === 1 ? '第一学期' : '第二学期').join('·') + ')' : '') : '+ 加入我的选课'}</div>
     </div>
     <div style="background:#fff;border-radius:12px;margin:12px 16px 0;padding:14px 16px;font-size:13px;font-weight:700;color:#8a8f99;line-height:1.4;box-shadow:0 2px 8px rgba(0,45,32,0.04)">· 课程信息中标 "TBC" 处为HKU未发布的待定项<br><span style="font-size:15px;font-weight:800;color:#8a8f99">· TBC = To Be Confirmed</span><br>· 如使用过程中发现timetable作出相应更新，烦请用户在群内告知开发人维护处理</div>
     ${sections.length ? `

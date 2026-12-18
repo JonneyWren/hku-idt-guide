@@ -110,7 +110,7 @@ function bindListEvents() {
       e.stopPropagation();
       const code = el.dataset.toggle;
       if (store.isSelected(code)) unenrollCourse(code, render);
-      else enrollCourse(code, render);
+      else enrollCourse(code, render, semFilter === 'all' ? null : Number(semFilter));
     };
   });
   listEl.querySelectorAll('.course-card').forEach(el => {
