@@ -27,15 +27,6 @@ function toSlot(code, sec) {
   };
 }
 
-// 班次文本:分组头已标明学期,行内只写班次;一个班次可能对应多条上课时段(密集课程的周一至周五、讲座与实验分场等)
-function groupText(g) {
-  return (g.section ? `班次 ${g.section}` : '不分班次') + g.secs.map(s => {
-    const dnt = datesText(s);
-    const dn = dnt ? ` · 指定日期 ${dnt}` : '';
-    return `<br>&nbsp;&nbsp;· ${dayText(s.day)} ${s.start}-${s.end}${s.venue ? ' · ' + s.venue : ''}${s.instructor ? ' · ' + s.instructor : ''}${dn}`;
-  }).join('');
-}
-
 // 与已有课表时段的冲突:同一天时间重叠,且学期兼容(手动添加的时段无 term,视为两学期都占用)
 function findClashes(newSlot) {
   return store.getSlots().filter(s =>
@@ -124,8 +115,8 @@ function commitEnroll(code, slots, onDone) {
 const WEEK_ZH_NUM = ['', '周一', '周二', '周三', '周四', '周五', '周六', '周日'];
 function dayTextNum(day) { return WEEK_ZH_NUM[day] || ''; }
 
-// 选课入口:按 (学期, 班次) 归组;每个班次独立勾选,学期头为该学期全选开关
-// onlyTerm: 页面当前的学期筛选,命中的学期默认勾选首个班次,其余学期默认不加入
+// 选课入口:学期 → 班次 → 上课时段三级勾选,同一班次在不同星期的场次也可单独加入课表
+// onlyTerm: 页面当前的学期筛选,命中的学期默认勾选首个班次的所有场次,其余学期默认不加入
 export function enrollCourse(code, onDone, onlyTerm) {
   const secs = timedSections(code);
   if (!secs.length) {
@@ -140,85 +131,107 @@ export function enrollCourse(code, onDone, onlyTerm) {
     if (g) g.secs.push(s);
     else groups.push({ term: s.term, section: s.section || '', secs: [s] });
   });
-  const slotsOf = (g) => g.secs.map(s => toSlot(code, s));
-  if (groups.length === 1) {
-    commitEnroll(code, slotsOf(groups[0]), onDone);
+  // 展平为可勾选的场次:同一班次在不同星期、不同时间的场次各算一条
+  const rows = [];
+  groups.forEach((g, gi) => g.secs.forEach(s => rows.push({ gi, term: g.term, sec: s })));
+  if (rows.length === 1) {
+    commitEnroll(code, [toSlot(code, rows[0].sec)], onDone);
     return;
   }
-  // 多班次:每学期一个全选开关 + 组内每个班次独立勾选,确认时只写入被勾选班次的时段
   const terms = [];
   groups.forEach(g => { if (terms.indexOf(g.term) < 0) terms.push(g.term); });
   const preset = terms.indexOf(Number(onlyTerm)) >= 0 ? Number(onlyTerm) : null;
   const on = {};
-  groups.forEach((g, i) => {
-    on[i] = groups.findIndex(x => x.term === g.term) === i && (!preset || preset === g.term);
+  rows.forEach((r, i) => {
+    on[i] = r.gi === groups.findIndex(g => g.term === r.term) && (!preset || preset === r.term);
   });
-  const checkedOf = (tm) => groups.reduce((a, g, i) => (g.term === tm && on[i] ? a + 1 : a), 0);
+  const idxOfGi = (gi) => rows.reduce((a, r, i) => (r.gi === gi ? a.concat(i) : a), []);
+  const idxOfTerm = (tm) => rows.reduce((a, r, i) => (r.term === tm ? a.concat(i) : a), []);
+  const cntOn = (list) => list.filter(i => on[i]).length;
+  const secName = (g) => (g.section ? '班次 ' + g.section : '不分班次');
+  const lineOf = (s) => {
+    const dnt = datesText(s);
+    return `${dayText(s.day)} ${s.start}-${s.end}${s.venue ? ' · ' + s.venue : ''}${s.instructor ? ' · ' + s.instructor : ''}${dnt ? ' · 指定日期 ' + dnt : ''}`;
+  };
+  const rowBox = (i) => `<label style="display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-bottom:1px solid #f0f1f4;cursor:pointer">
+        <input type="checkbox" data-enroll-row="${i}" ${on[i] ? 'checked' : ''} style="margin-top:2px" />
+        <span style="font-size:12px;color:#14312a;line-height:1.5">${lineOf(rows[i].sec)}</span>
+      </label>`;
   const body = terms.map(tm => {
-    const list = groups.map((g, i) => ({ g, i })).filter(x => x.g.term === tm);
-    const cnt = checkedOf(tm);
-    return `<div style="display:flex;align-items:center;gap:8px;margin:10px 0 0">
+    let html = `<div style="display:flex;align-items:center;gap:8px;margin:10px 0 0">
         <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:12px;font-weight:600;color:#14312a">
-          <input type="checkbox" data-enroll-term="${tm}" ${cnt ? 'checked' : ''} />第 ${tm} 学期
+          <input type="checkbox" data-enroll-term="${tm}" />第 ${tm} 学期
         </label>
-        <span style="font-size:10px;color:#8a8f99">勾选要加入的班次,可同时勾多个</span>
-      </div>
-      <div id="enroll-rows-${tm}" style="opacity:${cnt ? 1 : 0.45}">` + list.map(x =>
-      `<label style="display:flex;align-items:flex-start;gap:8px;padding:7px 0;border-bottom:1px solid #f0f1f4;cursor:pointer">
-        <input type="checkbox" data-enroll-group="${x.i}" ${on[x.i] ? 'checked' : ''} style="margin-top:2px" />
-        <span style="font-size:12px;color:#14312a;line-height:1.5">${groupText(x.g)}</span>
-      </label>`
-    ).join('') + `</div>`;
+        <span style="font-size:10px;color:#8a8f99">勾选要加入的上课时段,可同时勾多个</span>
+      </div>`;
+    groups.forEach((g, gi) => {
+      if (g.term !== tm) return;
+      const list = idxOfGi(gi);
+      if (list.length === 1) {
+        const i = list[0];
+        html += `<div style="padding-left:16px"><label style="display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-bottom:1px solid #f0f1f4;cursor:pointer">
+          <input type="checkbox" data-enroll-row="${i}" ${on[i] ? 'checked' : ''} style="margin-top:2px" />
+          <span style="font-size:12px;color:#14312a;line-height:1.5">${secName(g)}&nbsp;&nbsp;· ${lineOf(g.secs[0])}</span>
+        </label></div>`;
+        return;
+      }
+      html += `<div style="padding:6px 0 0 16px"><label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:12px;font-weight:600;color:#14312a">
+          <input type="checkbox" data-enroll-group="${gi}" />${secName(g)}
+        </label></div>
+        <div id="enroll-sessions-${gi}" style="padding-left:34px">${list.map(rowBox).join('')}</div>`;
+    });
+    return html;
   }).join('');
   showModal({
-    title: `选择 ${code} 的学期与班次`,
+    title: `选择 ${code} 要加入的上课时段`,
     content: `<div style="max-height:300px;overflow-y:auto">${body}</div>`,
     confirmText: '确定选课',
     cancelText: '取消',
     onConfirm: () => {
-      const slots = groups.reduce((a, g, i) => (on[i] ? a.concat(slotsOf(g)) : a), []);
-      if (!slots.length) { showToast('请至少勾选一个班次,课表未变动'); return; }
+      const slots = rows.reduce((a, r, i) => (on[i] ? a.concat([toSlot(code, r.sec)]) : a), []);
+      if (!slots.length) { showToast('请至少勾选一个上课时段,课表未变动'); return; }
       const inner = selfOverlaps(slots);
       if (!inner.length) { commitEnroll(code, slots, onDone); return; }
-      // 同学期同时勾选的班次自身重叠:先确认再写入,避免课表出现自冲突
+      // 勾选的场次之间自身重叠:先确认再写入,避免课表出现自冲突
+      const labelOf = (s) => `${s.section ? '班次 ' + s.section : '本班次'} ${dayTextNum(s.day)} ${minToTime(s.startMin)}-${minToTime(s.endMin)}`;
       showModal({
-        title: '所选班次时间重叠',
-        content: `<b>${code}</b> 勾选的班次中有同时段的安排:<div style="margin:8px 0">${inner.map(p =>
-          `<div style="padding:4px 0;color:#c0392b">· 班次 ${p[0].section || '-'} 与 班次 ${p[1].section || '-'} · ${dayTextNum(p[0].day)} ${minToTime(p[0].startMin)}-${minToTime(p[0].endMin)} 重叠</div>`).join('')}</div>确认后将一并写入课表,周课表上并排显示。`,
+        title: '所选时段重叠',
+        content: `<b>${code}</b> 勾选的场次中有重叠:<div style="margin:8px 0">${inner.map(p =>
+          `<div style="padding:4px 0;color:#c0392b">· ${labelOf(p[0])} 与 ${labelOf(p[1])} 重叠</div>`).join('')}</div>确认后将一并写入课表,周课表上并排显示。`,
         confirmText: '仍要加入',
         cancelText: '返回修改',
         onConfirm: () => commitEnroll(code, slots, onDone)
       });
     }
   });
-  const syncTerm = (tm) => {
-    const total = groups.filter(g => g.term === tm).length;
-    const cnt = checkedOf(tm);
-    const box = document.getElementById('enroll-rows-' + tm);
-    const head = document.querySelector(`[data-enroll-term="${tm}"]`);
-    if (box) box.style.opacity = cnt ? '1' : '0.45';
-    if (head) { head.checked = cnt > 0; head.indeterminate = cnt > 0 && cnt < total; }
+  const syncAll = () => {
+    document.querySelectorAll('[data-enroll-row]').forEach(el => { el.checked = !!on[el.dataset.enrollRow]; });
+    groups.forEach((g, gi) => {
+      const list = idxOfGi(gi);
+      const cnt = cntOn(list);
+      const box = document.getElementById('enroll-sessions-' + gi);
+      const head = document.querySelector(`[data-enroll-group="${gi}"]`);
+      if (box) box.style.opacity = cnt ? '1' : '0.45';
+      if (head) { head.checked = cnt > 0; head.indeterminate = cnt > 0 && cnt < list.length; }
+    });
+    terms.forEach(tm => {
+      const list = idxOfTerm(tm);
+      const cnt = cntOn(list);
+      const head = document.querySelector(`[data-enroll-term="${tm}"]`);
+      if (head) { head.checked = cnt > 0; head.indeterminate = cnt > 0 && cnt < list.length; }
+    });
   };
-  // indeterminate 无法用 HTML 属性表达,渲染后补一次状态
-  terms.forEach(syncTerm);
+  document.querySelectorAll('[data-enroll-row]').forEach(el => {
+    el.onchange = () => { on[el.dataset.enrollRow] = el.checked; syncAll(); };
+  });
   document.querySelectorAll('[data-enroll-group]').forEach(el => {
-    el.onchange = () => {
-      on[el.dataset.enrollGroup] = el.checked;
-      syncTerm(groups[Number(el.dataset.enrollGroup)].term);
-    };
+    el.onchange = () => { idxOfGi(Number(el.dataset.enrollGroup)).forEach(i => { on[i] = el.checked; }); syncAll(); };
   });
   document.querySelectorAll('[data-enroll-term]').forEach(el => {
-    el.onchange = () => {
-      const tm = Number(el.dataset.enrollTerm);
-      groups.forEach((g, i) => { if (g.term === tm) on[i] = el.checked; });
-      document.querySelectorAll('[data-enroll-group]').forEach(r => {
-        const i = Number(r.dataset.enrollGroup);
-        if (groups[i].term === tm) r.checked = el.checked;
-      });
-      syncTerm(tm);
-      if (el) el.indeterminate = false;
-    };
+    el.onchange = () => { idxOfTerm(Number(el.dataset.enrollTerm)).forEach(i => { on[i] = el.checked; }); syncAll(); };
   });
+  // indeterminate 无法用 HTML 属性表达,渲染后补一次状态
+  syncAll();
 }
 
 // 退课:同时移除选课与课表中该课程的全部时段
